@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:28:53Z",
+ "generated_at": "2026-12-02T22:27:34Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -115,6 +115,26 @@
     "none": 1033
    },
    "rate": 0.2144,
+   "own_column": false,
+   "lock_players": 275,
+   "ours_matched": 275,
+   "teams_covered": 18,
+   "teams": 18,
+   "teams_missing": []
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-02_all.tsv",
+   "slate": "2026-12-02_157583",
+   "rows": 283,
+   "matched": 282,
+   "slate_players": 282,
+   "how": {
+    "full": 282,
+    "name+salary": 0,
+    "none": 1
+   },
+   "rate": 0.9965,
    "own_column": false,
    "lock_players": 275,
    "ours_matched": 275,
@@ -8259,8 +8279,8 @@
     "status": "not final",
     "counts": {
      "G1": 36,
-     "G2": 35,
-     "G3": 33,
+     "G2": 36,
+     "G3": 32,
      "G4": 47,
      "G5": 18,
      "U": 0
@@ -14352,9 +14372,9 @@
     "dg": "157583",
     "dk_id": "45177460",
     "name": "Shelton Henderson",
-    "group": "G3",
+    "group": "G1",
     "minutes_outlier": "",
-    "ppm_outlier": "GJ"
+    "ppm_outlier": ""
    },
    {
     "date": "2026-12-02",
@@ -14757,9 +14777,9 @@
     "dg": "157583",
     "dk_id": "45177552",
     "name": "Logan Duncomb",
-    "group": "G2",
+    "group": "G4",
     "minutes_outlier": "RW",
-    "ppm_outlier": ""
+    "ppm_outlier": "GJ"
    },
    {
     "date": "2026-12-02",
@@ -15063,8 +15083,8 @@
     "dg": "157583",
     "dk_id": "45177625",
     "name": "Robert Miller III",
-    "group": "G1",
-    "minutes_outlier": "",
+    "group": "G2",
+    "minutes_outlier": "RW",
     "ppm_outlier": ""
    },
    {
@@ -15342,9 +15362,9 @@
     "dg": "157583",
     "dk_id": "45177692",
     "name": "Cole Cloer",
-    "group": "G4",
+    "group": "G2",
     "minutes_outlier": "US",
-    "ppm_outlier": "GJ"
+    "ppm_outlier": ""
    },
    {
     "date": "2026-12-02",
