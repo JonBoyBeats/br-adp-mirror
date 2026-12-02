@@ -1,24 +1,25 @@
 {
  "about": "VA ownership coefficients (battle-royale-research scripts/dk_own_va.py): coefficients only, no player numbers. The DK page applies them to the raw field ownership with Gajewski's value from the file loaded in the browser.",
  "current": {
-  "c0": -33.532405304028266,
+  "c0": -32.433291027357754,
   "b": {
-   "chalk_team": -0.9030177740085098,
+   "chalk_team": -0.24541658028604285,
    "big": 0.0,
-   "val_gj": 8.748552960855173
+   "val_gj": 7.691579358530012
   },
   "slates": [
    "157384",
    "157386",
+   "157388",
    "157547",
    "157555"
   ],
-  "rows": 417,
+  "rows": 562,
   "from": 10,
   "chalk": 15,
   "big_pts": 10.0,
   "version": "own-2026-12-01-va",
-  "fitted_at": "2026-12-01T11:27:31Z"
+  "fitted_at": "2026-12-02T16:28:54Z"
  },
  "history": [
   {
@@ -60,6 +61,48 @@
    "big_pts": 10.0,
    "version": "own-2026-12-01-va",
    "fitted_at": "2026-12-01T11:27:31Z"
+  },
+  {
+   "c0": -32.712389962348226,
+   "b": {
+    "chalk_team": -0.2319275812564061,
+    "big": 2.411100653025937,
+    "val_gj": 7.692866822596156
+   },
+   "slates": [
+    "157384",
+    "157386",
+    "157388",
+    "157547",
+    "157555"
+   ],
+   "rows": 562,
+   "from": 10,
+   "chalk": 15,
+   "big_pts": 10.0,
+   "version": "own-2026-12-01-va",
+   "fitted_at": "2026-12-02T14:55:19Z"
+  },
+  {
+   "c0": -32.433291027357754,
+   "b": {
+    "chalk_team": -0.24541658028604285,
+    "big": 0.0,
+    "val_gj": 7.691579358530012
+   },
+   "slates": [
+    "157384",
+    "157386",
+    "157388",
+    "157547",
+    "157555"
+   ],
+   "rows": 562,
+   "from": 10,
+   "chalk": 15,
+   "big_pts": 10.0,
+   "version": "own-2026-12-01-va",
+   "fitted_at": "2026-12-02T16:28:54Z"
   }
  ]
 }
