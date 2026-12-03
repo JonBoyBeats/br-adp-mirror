@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:25:28Z",
+ "generated_at": "2026-12-03T15:55:00Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -18804,5 +18804,374 @@
    "recency": 0,
    "other": 26
   }
+ },
+ "mixture": {
+  "status": "ok",
+  "slates": 4,
+  "latest": "2026-12-02_157583",
+  "skipped": {
+   "2026-12-01_157388": "no build with portfolios"
+  },
+  "prereg": "4d48bb61",
+  "summary": {
+   "d_rho": {
+    "mean": 0.19999999999999998,
+    "se": 0.17795130420052185,
+    "n": 4,
+    "pos": 2,
+    "neg": 1
+   },
+   "d_spread": {
+    "mean": 0.5576394195314572,
+    "se": 0.5571734291217636,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_gap": {
+    "mean": 9.985516055828555,
+    "se": 5.561544644379992,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_net": {
+    "mean": 127.57948369565219,
+    "se": 129.00908933506847,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_pct": {
+    "mean": 0.0691124483762244,
+    "se": 0.062036842451002244,
+    "n": 4,
+    "pos": 2,
+    "neg": 2
+   },
+   "live_rho": {
+    "mean": 0.45,
+    "se": 0.4856267428111155,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "mix_rho": {
+    "mean": 0.65,
+    "se": 0.31754264805429416,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_rho_tier": "NOISE",
+   "verdict": "pre-decision (4 of 10 source slates)"
+  },
+  "summary_w": {
+   "d_rho": {
+    "mean": 0.30000000000000004,
+    "se": 0.2738612787525831,
+    "n": 4,
+    "pos": 2,
+    "neg": 1
+   },
+   "d_spread": {
+    "mean": 0.5519545422245007,
+    "se": 0.4478516575161587,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_gap": {
+    "mean": 13.034110013878587,
+    "se": 3.8123035099965796,
+    "n": 4,
+    "pos": 4,
+    "neg": 0
+   },
+   "d_net": {
+    "mean": 47.185541360813104,
+    "se": 27.8127534092029,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_pct": {
+    "mean": 0.11399271062663817,
+    "se": 0.053427119794139506,
+    "n": 4,
+    "pos": 4,
+    "neg": 0
+   },
+   "live_rho": {
+    "mean": 0.45,
+    "se": 0.4856267428111155,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "wmix_rho": {
+    "mean": 0.75,
+    "se": 0.21794494717703367,
+    "n": 4,
+    "pos": 4,
+    "neg": 0
+   },
+   "d_rho_tier": "NOISE",
+   "verdict": "pre-decision (4 of 10 source slates)"
+  },
+  "w_vs_eq": {
+   "d_rho": {
+    "mean": 0.1,
+    "se": 0.1,
+    "n": 4,
+    "pos": 1,
+    "neg": 0
+   },
+   "d_spread": {
+    "mean": -0.005684877306956562,
+    "se": 0.19631237338829974,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_gap": {
+    "mean": 3.048593958050032,
+    "se": 3.21373445130888,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_net": {
+    "mean": -80.39394233483908,
+    "se": 107.66375398532212,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "d_pct": {
+    "mean": 0.04488026225041376,
+    "se": 0.0347147299513017,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "mix_rho": {
+    "mean": 0.65,
+    "se": 0.31754264805429416,
+    "n": 4,
+    "pos": 3,
+    "neg": 1
+   },
+   "wmix_rho": {
+    "mean": 0.75,
+    "se": 0.21794494717703367,
+    "n": 4,
+    "pos": 4,
+    "neg": 0
+   },
+   "d_rho_tier": "NOISE",
+   "verdict": "pre-decision (4 of 10 source slates)"
+  },
+  "prereg_w": "2d133964",
+  "rw_cover": {
+   "mean": 0.5784,
+   "min": 0.2693,
+   "slates": 4,
+   "by_slate": {
+    "2026-11-28_157555": 0.8294,
+    "2026-11-29_157384": 0.2693,
+    "2026-11-30_157386": 0.3496,
+    "2026-12-02_157583": 0.865
+   }
+  },
+  "per_slate": [
+   {
+    "slate": "2026-11-28_157555",
+    "cover_gj": 1,
+    "cover_rw": 0.8294,
+    "rho": 0.0,
+    "spread": 0.2824,
+    "gap": -0.4312,
+    "net": 4.65,
+    "pct": -0.0551,
+    "w_rho": 0.0,
+    "w_spread": 0.6116,
+    "w_gap": 6.4521,
+    "w_net": 71.4519,
+    "w_pct": 0.0603,
+    "live_rho": 1.0,
+    "mix_rho": 1.0,
+    "wmix_rho": 1.0
+   },
+   {
+    "slate": "2026-11-29_157384",
+    "cover_gj": 1,
+    "cover_rw": 0.2693,
+    "rho": 0.7,
+    "spread": 0.9121,
+    "gap": 14.4837,
+    "net": 5.9304,
+    "pct": 0.1795,
+    "w_rho": 1.1,
+    "w_spread": 1.0512,
+    "w_gap": 21.7311,
+    "w_net": 9.3152,
+    "w_pct": 0.2578,
+    "live_rho": -1.0,
+    "mix_rho": -0.3,
+    "wmix_rho": 0.1
+   },
+   {
+    "slate": "2026-11-30_157386",
+    "cover_gj": 1,
+    "cover_rw": 0.3496,
+    "rho": -0.1,
+    "spread": -0.8088,
+    "gap": 2.3403,
+    "net": -14.6125,
+    "pct": -0.0201,
+    "w_rho": -0.1,
+    "w_spread": -0.727,
+    "w_gap": 6.8187,
+    "w_net": -5.875,
+    "w_pct": 0.0114,
+    "live_rho": 1.0,
+    "mix_rho": 0.9,
+    "wmix_rho": 0.9
+   },
+   {
+    "slate": "2026-12-02_157583",
+    "cover_gj": 1,
+    "cover_rw": 0.865,
+    "rho": 0.2,
+    "spread": 1.8448,
+    "gap": 23.5493,
+    "net": 514.35,
+    "pct": 0.1721,
+    "w_rho": 0.2,
+    "w_spread": 1.272,
+    "w_gap": 17.1345,
+    "w_net": 113.85,
+    "w_pct": 0.1264,
+    "live_rho": 0.8,
+    "mix_rho": 1.0,
+    "wmix_rho": 1.0
+   }
+  ]
+ },
+ "shrink": {
+  "status": "ok",
+  "slates": 5,
+  "latest": "2026-12-02_157583",
+  "skipped": {
+   "2026-11-27_157545": "no build with portfolios",
+   "2026-12-01_157388": "no build with portfolios"
+  },
+  "lam": 1,
+  "consensus": "median of GJ / RW",
+  "prereg": "8ab1c0fe (re-test at 10 source slates)",
+  "summary": {
+   "d_gap": {
+    "mean": 19.866401349677293,
+    "se": 7.611696023757922,
+    "n": 5,
+    "pos": 5,
+    "neg": 0
+   },
+   "d_net": {
+    "mean": 311.75942028985503,
+    "se": 308.588094071223,
+    "n": 5,
+    "pos": 3,
+    "neg": 2
+   },
+   "d_pct": {
+    "mean": 0.10974175954636968,
+    "se": 0.07764837025807003,
+    "n": 5,
+    "pos": 3,
+    "neg": 2
+   },
+   "top1_err_ctl": {
+    "mean": 3.188611166435246,
+    "se": 7.111552265148817,
+    "n": 5,
+    "pos": 3,
+    "neg": 2
+   },
+   "top1_err_arm": {
+    "mean": 16.93201886641878,
+    "se": 9.55456849962786,
+    "n": 5,
+    "pos": 4,
+    "neg": 1
+   },
+   "d_gap_tier": "PROVEN",
+   "d_net_tier": "DIRECTIONAL",
+   "d_pct_tier": "DIRECTIONAL",
+   "verdict": "pre-decision (5 of 10 source slates)"
+  },
+  "per_slate": [
+   {
+    "slate": "2026-11-27_157547",
+    "sources": [
+     "GJ",
+     "RW"
+    ],
+    "gap": 39.47,
+    "net": 45,
+    "pct": 0.2264,
+    "top1_err_ctl": -20.0867,
+    "top1_err_arm": -9.6242
+   },
+   {
+    "slate": "2026-11-28_157555",
+    "sources": [
+     "GJ",
+     "RW"
+    ],
+    "gap": 2.3983,
+    "net": -7.4833,
+    "pct": -0.0272,
+    "top1_err_ctl": 18.6954,
+    "top1_err_arm": 29.5429
+   },
+   {
+    "slate": "2026-11-29_157384",
+    "sources": [
+     "GJ",
+     "RW"
+    ],
+    "gap": 26.8639,
+    "net": 8.1304,
+    "pct": 0.2933,
+    "top1_err_ctl": 16.8629,
+    "top1_err_arm": 46.0108
+   },
+   {
+    "slate": "2026-11-30_157386",
+    "sources": [
+     "GJ",
+     "RW"
+    ],
+    "gap": 1.5403,
+    "net": -31.95,
+    "pct": -0.1154,
+    "top1_err_ctl": 3.7611,
+    "top1_err_arm": 10.2133
+   },
+   {
+    "slate": "2026-12-02_157583",
+    "sources": [
+     "GJ",
+     "RW"
+    ],
+    "gap": 29.0595,
+    "net": 1545.1,
+    "pct": 0.1717,
+    "top1_err_ctl": -3.2896,
+    "top1_err_arm": 8.5172
+   }
+  ]
  }
 }
