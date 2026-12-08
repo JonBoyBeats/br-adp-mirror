@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:09:33Z",
+ "generated_at": "2026-12-08T22:17:35Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -250,6 +250,26 @@
    "ours_matched": 119,
    "teams_covered": 8,
    "teams": 8,
+   "teams_missing": []
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-08_all.csv",
+   "slate": "2026-12-08_157597",
+   "rows": 1315,
+   "matched": 178,
+   "slate_players": 178,
+   "how": {
+    "full": 178,
+    "name+salary": 0,
+    "none": 1137
+   },
+   "rate": 0.1354,
+   "own_column": false,
+   "lock_players": 175,
+   "ours_matched": 175,
+   "teams_covered": 12,
+   "teams": 12,
    "teams_missing": []
   },
   {
@@ -579,6 +599,29 @@
     "AAMU",
     "ALST",
     "W&M"
+   ]
+  },
+  {
+   "source": "rotowire",
+   "file": "2026-12-08_all.csv",
+   "slate": "2026-12-08_157597",
+   "rows": 251,
+   "matched": 95,
+   "slate_players": 178,
+   "how": {
+    "name+team": 95,
+    "last name + initial, team": 0,
+    "name only": 0,
+    "none": 156
+   },
+   "rate": 0.3785,
+   "own_column": false,
+   "lock_players": 175,
+   "ours_matched": 95,
+   "teams_covered": 11,
+   "teams": 12,
+   "teams_missing": [
+    "SD"
    ]
   }
  ],
@@ -1771,6 +1814,17 @@
        "bias_ours": 0.0057927681236916995,
        "bias_source": -0.11775895163547294
       }
+     }
+    },
+    {
+     "slate": "2026-12-08_157597",
+     "status": "not final",
+     "coverage": {
+      "ours_matched": 175,
+      "lock_players": 175,
+      "teams_covered": 12,
+      "teams": 12,
+      "teams_missing": []
      }
     }
    ]
@@ -3103,6 +3157,19 @@
        "bias_ours": 0.0824853856802292,
        "bias_source": 0.05271817293292546
       }
+     }
+    },
+    {
+     "slate": "2026-12-08_157597",
+     "status": "not final",
+     "coverage": {
+      "ours_matched": 95,
+      "lock_players": 175,
+      "teams_covered": 11,
+      "teams": 12,
+      "teams_missing": [
+       "SD"
+      ]
      }
     }
    ]
@@ -16482,6 +16549,49 @@
       }
      }
     }
+   },
+   {
+    "slate": "2026-12-08_157597",
+    "status": "not final",
+    "counts": {
+     "G1": 20,
+     "G2": 8,
+     "G3": 29,
+     "G4": 41,
+     "G5": 11,
+     "U": 0
+    },
+    "best_used": {
+     "G1": [
+      "RW",
+      "RW"
+     ],
+     "G2": [
+      "US",
+      "RW"
+     ],
+     "G3": [
+      "GJ",
+      "RW"
+     ],
+     "G4": [
+      "GJ",
+      "RW"
+     ],
+     "G5": [
+      "GJ",
+      "RW"
+     ],
+     "U": [
+      "US",
+      "US"
+     ]
+    },
+    "sources": [
+     "GJ",
+     "RW",
+     "US"
+    ]
    }
   ],
   "labels": [
@@ -29381,6 +29491,987 @@
     "group": "G4",
     "minutes_outlier": "tie",
     "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249304",
+    "name": "Ivan Juric",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249306",
+    "name": "Patrick Ngongba II",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249308",
+    "name": "Pryce Sandfort",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249462",
+    "name": "Alijah Arenas",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249464",
+    "name": "Mercy Miller",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249466",
+    "name": "Rodney Rice",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249468",
+    "name": "Quentin Coleman",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249470",
+    "name": "Amari Allen",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249472",
+    "name": "Andrej Stojakovic",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249474",
+    "name": "Isaac Asuma",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249310",
+    "name": "Jaylen Crocker-Johnson",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249476",
+    "name": "Kyan Evans",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249478",
+    "name": "Dedan Thomas Jr.",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249312",
+    "name": "Braden Frager",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249314",
+    "name": "Joseph Tugler",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249316",
+    "name": "Kanon Catchings",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249480",
+    "name": "Owen Foxwell",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249482",
+    "name": "Blue Cain",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249484",
+    "name": "Ethan Brown",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249318",
+    "name": "Josh Reed",
+    "group": "G4",
+    "minutes_outlier": "US",
+    "ppm_outlier": "RW"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249486",
+    "name": "Dusty Stromer",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249488",
+    "name": "Dasonte Bowen",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249320",
+    "name": "Tomislav Ivisic",
+    "group": "G2",
+    "minutes_outlier": "RW",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249490",
+    "name": "Cayden Boozer",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249322",
+    "name": "Daniel Jacobsen",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249324",
+    "name": "David Mirkovic",
+    "group": "G2",
+    "minutes_outlier": "US",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249492",
+    "name": "Stefan Vaaks",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249494",
+    "name": "Marcus Millender",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249326",
+    "name": "Roko Prkacin",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249328",
+    "name": "Nolan Winter",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249496",
+    "name": "Davion Hill",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249498",
+    "name": "Marqui Worthy Jr.",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249500",
+    "name": "Aden Holloway",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249330",
+    "name": "Delrecco Gillespie",
+    "group": "G5",
+    "minutes_outlier": "out: GJ",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249502",
+    "name": "Braeden Carrington",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249332",
+    "name": "Darius Ratliff",
+    "group": "G2",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249504",
+    "name": "KJ Lewis",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249334",
+    "name": "Sekou Konneh",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249506",
+    "name": "Antione West Jr.",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249642",
+    "name": "Dame Sarr",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249336",
+    "name": "Joaquim Boumtje Boumtje",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249508",
+    "name": "Cale Jacobsen",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249338",
+    "name": "Jacob Cofie",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249510",
+    "name": "John Blackwell",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249342",
+    "name": "Christian Collins",
+    "group": "G2",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249645",
+    "name": "Cade Tyson",
+    "group": "G4",
+    "minutes_outlier": "US",
+    "ppm_outlier": "RW"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249648",
+    "name": "Brant Byers",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249344",
+    "name": "London Jemison",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249346",
+    "name": "Bobby Durkin",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249512",
+    "name": "Luke Ertel",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249348",
+    "name": "Adonis Ratliff",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249350",
+    "name": "Brandon Garrison",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249514",
+    "name": "Chace Holley",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249651",
+    "name": "Terry McMorris",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249352",
+    "name": "Jose Roberto Tanchyn",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249516",
+    "name": "C.J. Cox",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249354",
+    "name": "Drew Fielder",
+    "group": "G4",
+    "minutes_outlier": "US",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249518",
+    "name": "Roberts Blums",
+    "group": "G2",
+    "minutes_outlier": "RW",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249356",
+    "name": "Chase McCarty",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249520",
+    "name": "Eian Elmer",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249358",
+    "name": "Austin Rapp",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249522",
+    "name": "Qayden Samuels",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249360",
+    "name": "Jevon Hill",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249362",
+    "name": "James Scott",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249364",
+    "name": "Boden Kapke",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249524",
+    "name": "Taj DeGourville",
+    "group": "G2",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249366",
+    "name": "Sam Orme",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249368",
+    "name": "Damon Wilkinson",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249526",
+    "name": "Gicarri Harris",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249370",
+    "name": "Will Garlock",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249372",
+    "name": "Grayson Grove",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249528",
+    "name": "Caleb Foster",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249530",
+    "name": "Chendall Weaver",
+    "group": "G2",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249654",
+    "name": "Sebastian Wilkins",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249374",
+    "name": "Keitenn Bristow",
+    "group": "G5",
+    "minutes_outlier": "out: GJ/RW",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249376",
+    "name": "Caden Pierce",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "US"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249532",
+    "name": "Thomas Allard",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249534",
+    "name": "Freddie Dilione V",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249378",
+    "name": "Kareem Stagg",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249536",
+    "name": "Trevan Leonhardt",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "RW"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249538",
+    "name": "Corey Hadnot II",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "RW"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249380",
+    "name": "Francois Wibaut",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249540",
+    "name": "Kai Shinholster",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249542",
+    "name": "Hayden Jones",
+    "group": "G4",
+    "minutes_outlier": "tie",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249544",
+    "name": "Cole Cloer",
+    "group": "G4",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249382",
+    "name": "Zavier Zens",
+    "group": "G4",
+    "minutes_outlier": "tie",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249384",
+    "name": "Malick Kordel",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249546",
+    "name": "Jay Rodgers",
+    "group": "G5",
+    "minutes_outlier": "out: US",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249548",
+    "name": "Jack Benter",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249386",
+    "name": "Jamarion Davis-Fleming",
+    "group": "G5",
+    "minutes_outlier": "out: GJ/RW",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249388",
+    "name": "Andrew Osasuyi",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249390",
+    "name": "Arafan Diane",
+    "group": "G2",
+    "minutes_outlier": "GJ",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249552",
+    "name": "Jadis Jones",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249394",
+    "name": "Jaxon Richardson",
+    "group": "G3",
+    "minutes_outlier": "",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249396",
+    "name": "Brady Dunlap",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249657",
+    "name": "Brannon Martinsen",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249398",
+    "name": "Cameron Williams",
+    "group": "G5",
+    "minutes_outlier": "out: GJ",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249400",
+    "name": "Victory Onuetu",
+    "group": "G5",
+    "minutes_outlier": "out: US",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249554",
+    "name": "Lincoln Williams",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249556",
+    "name": "Anderson Diaz",
+    "group": "G4",
+    "minutes_outlier": "tie",
+    "ppm_outlier": "tie"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249558",
+    "name": "Donovan Williams Jr.",
+    "group": "G5",
+    "minutes_outlier": "out: GJ/US",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249404",
+    "name": "Braden East",
+    "group": "G4",
+    "minutes_outlier": "US",
+    "ppm_outlier": "GJ"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249560",
+    "name": "Bryson Howard",
+    "group": "G5",
+    "minutes_outlier": "out: GJ/US",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249564",
+    "name": "Omer Mayer",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249410",
+    "name": "Mading Kuany",
+    "group": "G5",
+    "minutes_outlier": "out: US",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249566",
+    "name": "Zach Kinziger",
+    "group": "G1",
+    "minutes_outlier": "",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249568",
+    "name": "Jalen Cox",
+    "group": "G4",
+    "minutes_outlier": "RW",
+    "ppm_outlier": "RW"
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249574",
+    "name": "Malachi Palmer",
+    "group": "G5",
+    "minutes_outlier": "out: GJ/US",
+    "ppm_outlier": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dg": "157597",
+    "dk_id": "45249632",
+    "name": "Deron Rippey Jr.",
+    "group": "G5",
+    "minutes_outlier": "out: GJ/US",
+    "ppm_outlier": ""
    }
   ],
   "graded_slates": 13
@@ -32379,6 +33470,13 @@
       "played": 0
      }
     }
+   },
+   {
+    "slate": "2026-12-08_157597",
+    "status": "not final",
+    "players": 167,
+    "changed": 111,
+    "splits": 11
    }
   ],
   "graded_slates": 13
@@ -33851,6 +34949,7 @@
   "latest": "2026-12-02_157583",
   "skipped": {
    "2026-12-01_157388": "no build with portfolios",
+   "2026-12-08_157597": "no build with portfolios",
    "2026-12-03_157585": "no night record yet",
    "2026-12-04_157825": "no night record yet",
    "2026-12-05_157589": "no night record yet",

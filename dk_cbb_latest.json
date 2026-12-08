@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:04:44Z",
+ "generated_at": "2026-12-08T22:12:23Z",
  "slates": [
   {
    "draft_group_id": 157597,
@@ -2506,7 +2506,7 @@
      "name": "CBB $8K Pull Up Jumper [$2K to 1st]",
      "entry_fee": 15,
      "size": 627,
-     "entries": 607,
+     "entries": 614,
      "prizes": 8000.0,
      "max_per_user": 18,
      "payouts": [
@@ -2582,36 +2582,9 @@
      "name": "CBB $500 Pull Up Jumper",
      "entry_fee": 15,
      "size": 39,
-     "entries": 8,
+     "entries": 12,
      "prizes": 500.0,
-     "max_per_user": 3
-    },
-    {
-     "id": 198621858,
-     "name": "CBB $4K Slam Jam",
-     "entry_fee": 222,
-     "size": 20,
-     "entries": 17,
-     "prizes": 4000.0,
-     "max_per_user": 2
-    },
-    {
-     "id": 198621864,
-     "name": "CBB $1.5K Full Court Press [3 Entry Max]",
-     "entry_fee": 33,
-     "size": 53,
-     "entries": 47,
-     "prizes": 1500.0,
-     "max_per_user": 3
-    },
-    {
-     "id": 198621866,
-     "name": "CBB $1K High Five [Single Entry]",
-     "entry_fee": 5,
-     "size": 237,
-     "entries": 234,
-     "prizes": 1000.0,
-     "max_per_user": 1,
+     "max_per_user": 3,
      "payouts": [
       [
        1,
@@ -2621,47 +2594,109 @@
       [
        2,
        2,
-       100.0
+       80.0
       ],
       [
        3,
        3,
-       70.0
+       65.0
       ],
       [
        4,
        4,
-       45.0
+       50.0
       ],
       [
        5,
        5,
-       30.0
+       40.0
       ],
       [
        6,
+       6,
+       35.0
+      ],
+      [
        7,
-       25.0
+       7,
+       30.0
       ],
       [
        8,
-       10,
-       20.0
+       9,
+       25.0
+      ]
+     ]
+    },
+    {
+     "id": 198621858,
+     "name": "CBB $4K Slam Jam",
+     "entry_fee": 222,
+     "size": 20,
+     "entries": 18,
+     "prizes": 4000.0,
+     "max_per_user": 2,
+     "payouts": [
+      [
+       1,
+       1,
+       1500.0
       ],
       [
-       11,
-       15,
-       15.0
+       2,
+       2,
+       1000.0
       ],
       [
-       16,
-       25,
-       12.0
+       3,
+       3,
+       700.0
       ],
       [
-       26,
-       55,
-       10.0
+       4,
+       5,
+       400.0
+      ]
+     ]
+    },
+    {
+     "id": 198621864,
+     "name": "CBB $1.5K Full Court Press [3 Entry Max]",
+     "entry_fee": 33,
+     "size": 53,
+     "entries": 48,
+     "prizes": 1500.0,
+     "max_per_user": 3,
+     "payouts": [
+      [
+       1,
+       1,
+       500.0
+      ],
+      [
+       2,
+       2,
+       275.0
+      ],
+      [
+       3,
+       3,
+       150.0
+      ],
+      [
+       4,
+       4,
+       100.0
+      ],
+      [
+       5,
+       7,
+       75.0
+      ],
+      [
+       8,
+       12,
+       50.0
       ]
      ]
     },
@@ -2670,7 +2705,7 @@
      "name": "CBB $500 Big Five",
      "entry_fee": 5,
      "size": 118,
-     "entries": 105,
+     "entries": 108,
      "prizes": 500.0,
      "max_per_user": 3,
      "payouts": [
@@ -2753,6 +2788,15 @@
      "tickets": true
     },
     {
+     "id": 198621867,
+     "name": "CBB $5 Double Up",
+     "entry_fee": 5,
+     "size": 68,
+     "entries": 56,
+     "prizes": 300.0,
+     "max_per_user": 2
+    },
+    {
      "id": 198622209,
      "name": "CBB $1,060 Winner Take All [$3K to 1st, Must Fill]",
      "entry_fee": 1060,
@@ -2771,24 +2815,6 @@
      "max_per_user": 1
     },
     {
-     "id": 198621867,
-     "name": "CBB $5 Double Up",
-     "entry_fee": 5,
-     "size": 68,
-     "entries": 55,
-     "prizes": 300.0,
-     "max_per_user": 2
-    },
-    {
-     "id": 198643679,
-     "name": "CBB $10 Double Up",
-     "entry_fee": 10,
-     "size": 34,
-     "entries": 20,
-     "prizes": 300.0,
-     "max_per_user": 2
-    },
-    {
      "id": 198622212,
      "name": "CBB $150 King of the Bracket Qualifier Satellite [Must Fill]",
      "entry_fee": 188,
@@ -2804,6 +2830,15 @@
       ]
      ],
      "tickets": true
+    },
+    {
+     "id": 198643679,
+     "name": "CBB $10 Double Up",
+     "entry_fee": 10,
+     "size": 34,
+     "entries": 20,
+     "prizes": 300.0,
+     "max_per_user": 2
     },
     {
      "id": 198621945,
@@ -2835,6 +2870,22 @@
        1,
        1,
        25.0
+      ]
+     ]
+    },
+    {
+     "id": 198622210,
+     "name": "CBB $30 King of the Bracket Qualifier Satellite [Must Fill]",
+     "entry_fee": 11,
+     "size": 3,
+     "entries": 0,
+     "prizes": 30.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
       ]
      ],
      "tickets": true
@@ -2880,7 +2931,7 @@
      "name": "CBB $300 And-One",
      "entry_fee": 1,
      "size": 356,
-     "entries": 247,
+     "entries": 258,
      "prizes": 300.0,
      "max_per_user": 10,
      "payouts": [
@@ -2936,26 +2987,51 @@
      "name": "CBB $20 Quarter Jukebox [Just $0.25!]",
      "entry_fee": 0.25,
      "size": 95,
-     "entries": 4,
+     "entries": 5,
      "prizes": 20.0,
-     "max_per_user": 2
-    },
-    {
-     "id": 198622210,
-     "name": "CBB $30 King of the Bracket Qualifier Satellite [Must Fill]",
-     "entry_fee": 11,
-     "size": 3,
-     "entries": 0,
-     "prizes": 30.0,
-     "max_per_user": 1,
+     "max_per_user": 2,
      "payouts": [
       [
        1,
        1,
-       30.0
+       5.0
+      ],
+      [
+       2,
+       2,
+       3.0
+      ],
+      [
+       3,
+       3,
+       2.0
+      ],
+      [
+       4,
+       4,
+       1.4
+      ],
+      [
+       5,
+       6,
+       0.8
+      ],
+      [
+       7,
+       9,
+       0.6
+      ],
+      [
+       10,
+       13,
+       0.5
+      ],
+      [
+       14,
+       21,
+       0.4
       ]
-     ],
-     "tickets": true
+     ]
     },
     {
      "id": 198645458,
@@ -3022,8 +3098,7 @@
        1,
        222.0
       ]
-     ],
-     "tickets": true
+     ]
     },
     {
      "id": 198621952,
@@ -3039,15 +3114,14 @@
        1,
        5.0
       ]
-     ],
-     "tickets": true
+     ]
     },
     {
      "id": 198621951,
      "name": "CBB Satellite to NHL 2-19 $5 Poke Check",
      "entry_fee": 0.1,
      "size": 59,
-     "entries": 33,
+     "entries": 34,
      "prizes": 5.0,
      "max_per_user": 1,
      "payouts": [
@@ -3056,15 +3130,14 @@
        1,
        5.0
       ]
-     ],
-     "tickets": true
+     ]
     },
     {
      "id": 198646862,
      "name": "CBB $150 King of the Bracket Qualifier Satellite",
      "entry_fee": 11,
      "size": 16,
-     "entries": 6,
+     "entries": 7,
      "prizes": 150.0,
      "max_per_user": 2,
      "payouts": [
@@ -3107,8 +3180,7 @@
        1,
        30.0
       ]
-     ],
-     "tickets": true
+     ]
     },
     {
      "id": 198621948,
@@ -3124,8 +3196,7 @@
        1,
        150.0
       ]
-     ],
-     "tickets": true
+     ]
     },
     {
      "id": 198621946,
@@ -3149,7 +3220,7 @@
      "name": "CBB $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 6,
+     "entries": 7,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -3158,7 +3229,7 @@
      "name": "CBB $10 Double Up",
      "entry_fee": 10,
      "size": 11,
-     "entries": 8,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -3212,7 +3283,7 @@
      "name": "CBB $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 17,
+     "entries": 18,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -3230,7 +3301,7 @@
      "name": "CBB FREE 200-Player",
      "entry_fee": 0,
      "size": 200,
-     "entries": 26,
+     "entries": 27,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -3242,7 +3313,8 @@
      "size": 30,
      "entries": 18,
      "prizes": 0,
-     "max_per_user": 1
+     "max_per_user": 1,
+     "payouts": null
     },
     {
      "id": 198622155,
@@ -3879,7 +3951,7 @@
      "name": "CBB $1 6-Player (Winner Takes All)",
      "entry_fee": 1,
      "size": 6,
-     "entries": 4,
+     "entries": 5,
      "prizes": 5.4,
      "max_per_user": 1
     },
@@ -4972,6 +5044,68 @@
      "max_per_user": 1
     },
     {
+     "id": 198621866,
+     "name": "CBB $1K High Five [Single Entry]",
+     "entry_fee": 5,
+     "size": 237,
+     "entries": 237,
+     "prizes": 1000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       150.0
+      ],
+      [
+       2,
+       2,
+       100.0
+      ],
+      [
+       3,
+       3,
+       70.0
+      ],
+      [
+       4,
+       4,
+       45.0
+      ],
+      [
+       5,
+       5,
+       30.0
+      ],
+      [
+       6,
+       7,
+       25.0
+      ],
+      [
+       8,
+       10,
+       20.0
+      ],
+      [
+       11,
+       15,
+       15.0
+      ],
+      [
+       16,
+       25,
+       12.0
+      ],
+      [
+       26,
+       55,
+       10.0
+      ]
+     ],
+     "full": true
+    },
+    {
      "id": 198621862,
      "name": "CBB $1.25K And-One",
      "entry_fee": 1,
@@ -5465,7 +5599,7 @@
      "full": true
     }
    ],
-   "contests_at": "2026-12-08T22:04:44+00:00"
+   "contests_at": "2026-12-08T22:12:23+00:00"
   }
  ]
 }
