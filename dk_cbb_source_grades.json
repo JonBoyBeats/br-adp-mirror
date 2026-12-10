@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:25:56Z",
+ "generated_at": "2026-12-10T22:25:56Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -39432,17 +39432,11 @@
   "status": "ok",
   "file": "dk_cbb_own_shown.json",
   "slates": {
-   "2026-12-09_157973": {
-    "model": "VA",
-    "players": 148,
-    "as_of": "2026-12-09T22:25:49Z",
-    "stale_note": "locked: backfilled after lock from the 22:25Z mirror (the last before the 23:00Z lock)"
-   },
    "2026-12-10_157975": {
     "model": "V0",
     "players": 89,
-    "as_of": "2026-12-10T16:26:04Z",
-    "stale_note": "a later heavy run (22:00Z) comes before lock (00:00Z); this is refreshed then"
+    "as_of": "2026-12-10T22:26:03Z",
+    "stale_note": "a later heavy run (23:00Z) comes before lock (00:00Z); this is refreshed then"
    }
   },
   "skipped": {}
@@ -39506,7 +39500,7 @@
   "latest": "2026-12-08_157597",
   "skipped": {
    "2026-12-01_157388": "no build with portfolios",
-   "2026-12-09_157973": "node: at require (node:internal/modules/helpers:157:16)\n    at Object.<anonymous> (/home/runner/work/battle-royale-research/battle-royale-research/scripts/dk_mixture.js:11:11)\n    at Module._compile (node:internal/modules/cjs/loader:1941:14) {\n  code: 'MODULE_NOT_FOUND',\n  requireStack: [\n    '/home/runner/work/battle-royale-research/battle-royale-research/scripts/dk_mixture.js'\n  ]\n}\n\nNode.js v24.23.0\n"
+   "2026-12-09_157973": "node: at require (node:internal/modules/helpers:157:16)\n    at Object.<anonymous> (/home/runner/work/battle-royale-research/battle-royale-research/scripts/dk_mixture.js:11:11)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14) {\n  code: 'MODULE_NOT_FOUND',\n  requireStack: [\n    '/home/runner/work/battle-royale-research/battle-royale-research/scripts/dk_mixture.js'\n  ]\n}\n\nNode.js v24.22.3\n"
   },
   "prereg": "4d48bb61",
   "summary": {
