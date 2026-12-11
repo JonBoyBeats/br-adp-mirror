@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:26:08Z",
+ "generated_at": "2026-12-11T16:27:22Z",
  "since": "2026-12-10",
  "miss_min": 15.0,
  "about": "Ownership-miss review queue (battle-royale-research scripts/dk_own_queue.py). Every player whose real ownership in the night's biggest-field contest was 15+ points from our projection at lock. Per-player Gajewski / RotoWire FP and minutes are published for this queue only (the owner's override, 2026-12-09). Our projection: from 2026-12-10 the page's live ownership at lock (VA + the 12-10 stack, capped at 80, rebuilt from the mirror at lock); before, the night record's (the field file's); each slate's our_own says which.",
@@ -9,8 +9,143 @@
   "RW": "RotoWire"
  },
  "pending": [
-  "2026-12-10_157975",
   "2026-12-11_157993"
  ],
- "slates": []
+ "slates": [
+  {
+   "slate": "2026-12-10_157975",
+   "date": "2026-12-10",
+   "contest": "$1K And-One",
+   "entries": 1189,
+   "puj": "$4K Pull Up Jumper [$1K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45279695",
+     "player": "Lee Dort",
+     "team": "CAL",
+     "game": "SELA@CAL",
+     "salary": 4500.0,
+     "status": "",
+     "our_own": 3.84,
+     "real_own": 32.3,
+     "miss": 28.46,
+     "puj_real_own": 40.26,
+     "offset": {
+      "player": "Sammie Yeanay",
+      "miss": -20.28
+     },
+     "team_net_miss": -28.2,
+     "fp": {
+      "US": 13.0,
+      "GJ": 18.11,
+      "RW": 18.2
+     },
+     "min": {
+      "US": 19.4,
+      "GJ": 25.0,
+      "RW": 29.0
+     },
+     "act_min": 27.0,
+     "gj_value": 4.02,
+     "cause": "chalk concentration"
+    },
+    {
+     "dk_id": "45279709",
+     "player": "Leon Bond III",
+     "team": "ISU",
+     "game": "ISU@IOWA",
+     "salary": 4100.0,
+     "status": "",
+     "our_own": 1.09,
+     "real_own": 28.26,
+     "miss": 27.17,
+     "puj_real_own": 38.28,
+     "offset": {
+      "player": "Tre Singleton",
+      "miss": -13.61
+     },
+     "team_net_miss": 19.0,
+     "fp": {
+      "US": 11.4,
+      "GJ": 14.64,
+      "RW": 6.42
+     },
+     "min": {
+      "US": 21.3,
+      "GJ": 22.0,
+      "RW": 10.0
+     },
+     "act_min": 34.0,
+     "gj_value": 3.57,
+     "cause": "minutes role change; chalk concentration"
+    },
+    {
+     "dk_id": "45279681",
+     "player": "Sammie Yeanay",
+     "team": "CAL",
+     "game": "SELA@CAL",
+     "salary": 5100.0,
+     "status": "",
+     "our_own": 50.47,
+     "real_own": 30.19,
+     "miss": -20.28,
+     "puj_real_own": 15.18,
+     "offset": {
+      "player": "Lee Dort",
+      "miss": 28.46
+     },
+     "team_net_miss": -28.2,
+     "fp": {
+      "US": 17.9,
+      "GJ": 21.4,
+      "RW": null
+     },
+     "min": {
+      "US": 18.1,
+      "GJ": 20.0,
+      "RW": null
+     },
+     "act_min": 27.0,
+     "gj_value": 4.2,
+     "cause": "salary-value spot"
+    },
+    {
+     "dk_id": "45279693",
+     "player": "Semetri Carr",
+     "team": "CAL",
+     "game": "SELA@CAL",
+     "salary": 4500.0,
+     "status": "",
+     "our_own": 22.39,
+     "real_own": 6.48,
+     "miss": -15.91,
+     "puj_real_own": 5.61,
+     "offset": {
+      "player": "Lee Dort",
+      "miss": 28.46
+     },
+     "team_net_miss": -28.2,
+     "fp": {
+      "US": 17.3,
+      "GJ": 17.17,
+      "RW": 16.12
+     },
+     "min": {
+      "US": 19.6,
+      "GJ": 18.0,
+      "RW": 19.0
+     },
+     "act_min": 21.0,
+     "gj_value": 3.82,
+     "cause": ""
+    }
+   ]
+  }
+ ]
 }
