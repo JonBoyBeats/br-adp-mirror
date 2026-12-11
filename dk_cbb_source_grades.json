@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:30:20Z",
+ "generated_at": "2026-12-11T23:33:30Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -20374,9 +20374,9 @@
     "slate": "2026-12-11_157993",
     "status": "not final",
     "counts": {
-     "G1": 6,
+     "G1": 5,
      "G2": 2,
-     "G3": 39,
+     "G3": 40,
      "G4": 19,
      "G5": 5,
      "U": 0
@@ -36098,9 +36098,9 @@
     "dg": "157993",
     "dk_id": "45291370",
     "name": "Renars Sondors",
-    "group": "G1",
+    "group": "G3",
     "minutes_outlier": "",
-    "ppm_outlier": ""
+    "ppm_outlier": "tie"
    },
    {
     "date": "2026-12-11",
@@ -40467,7 +40467,7 @@
   "status": "ok",
   "slates": 1,
   "players": 2,
-  "pending": 2,
+  "pending": 3,
   "counts": {
    "start_short": 0,
    "out_played": 1,
@@ -40638,7 +40638,7 @@
   "status": "ok",
   "slates": 1,
   "players": 4,
-  "pending": 2
+  "pending": 3
  },
  "component": {
   "prereg": "battle-royale-research analysis/cbb/dk/component_blend_prereg_2026-12-08.md (arm f)",
@@ -42260,14 +42260,20 @@
    "2026-12-11_157993": {
     "model": "VA",
     "players": 121,
-    "as_of": "2026-12-11T22:30:27Z",
-    "stale_note": "a later heavy run (23:00Z) comes before lock (01:00Z); this is refreshed then"
+    "as_of": "2026-12-11T23:33:40Z",
+    "stale_note": "the last heavy run before lock (2026-12-12 01:00Z): news after 23:33Z is not in this file (heavy runs 11/14/16/22/23 UTC)"
    },
    "2026-12-12_157995": {
     "model": "V0",
     "players": 298,
-    "as_of": "2026-12-11T22:30:27Z",
-    "stale_note": "a later heavy run (23:00Z) comes before lock (17:00Z); this is refreshed then"
+    "as_of": "2026-12-11T23:33:40Z",
+    "stale_note": "a later heavy run (11:00Z) comes before lock (17:00Z); this is refreshed then"
+   },
+   "2026-12-12_157997": {
+    "model": "V0",
+    "players": 273,
+    "as_of": "2026-12-11T23:33:40Z",
+    "stale_note": "a later heavy run (11:00Z) comes before lock (22:30Z); this is refreshed then"
    }
   },
   "skipped": {}

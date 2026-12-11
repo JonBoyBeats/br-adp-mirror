@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:23:36Z",
+ "generated_at": "2026-12-11T23:23:37Z",
  "slates": [
   {
    "draft_group_id": 157993,
@@ -1774,6 +1774,57 @@
    ],
    "contests": [
     {
+     "id": 198723124,
+     "name": "CBB $500 Pull Up Jumper",
+     "entry_fee": 15,
+     "size": 39,
+     "entries": 15,
+     "prizes": 500.0,
+     "max_per_user": 3,
+     "payouts": [
+      [
+       1,
+       1,
+       150.0
+      ],
+      [
+       2,
+       2,
+       80.0
+      ],
+      [
+       3,
+       3,
+       65.0
+      ],
+      [
+       4,
+       4,
+       50.0
+      ],
+      [
+       5,
+       5,
+       40.0
+      ],
+      [
+       6,
+       6,
+       35.0
+      ],
+      [
+       7,
+       7,
+       30.0
+      ],
+      [
+       8,
+       9,
+       25.0
+      ]
+     ]
+    },
+    {
      "id": 198695020,
      "name": "CBB $2.6K Slam Jam [2 Entry Max]",
      "entry_fee": 222,
@@ -1783,65 +1834,22 @@
      "max_per_user": 2
     },
     {
-     "id": 198719298,
-     "name": "CBB $1K Pull Up Jumper [$200 to 1st]",
-     "entry_fee": 15,
-     "size": 78,
-     "entries": 48,
-     "prizes": 1000.0,
-     "max_per_user": 3,
-     "payouts": [
-      [
-       1,
-       1,
-       200.0
-      ],
-      [
-       2,
-       2,
-       125.0
-      ],
-      [
-       3,
-       3,
-       100.0
-      ],
-      [
-       4,
-       4,
-       75.0
-      ],
-      [
-       5,
-       5,
-       60.0
-      ],
-      [
-       6,
-       6,
-       45.0
-      ],
-      [
-       7,
-       8,
-       35.0
-      ],
-      [
-       9,
-       11,
-       30.0
-      ],
-      [
-       12,
-       15,
-       25.0
-      ],
-      [
-       16,
-       21,
-       22.5
-      ]
-     ]
+     "id": 198722889,
+     "name": "CBB $540 Swish [Single Entry, Top 2 Win]",
+     "entry_fee": 100,
+     "size": 6,
+     "entries": 3,
+     "prizes": 540.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198720874,
+     "name": "CBB $200 Full Court Press",
+     "entry_fee": 33,
+     "size": 7,
+     "entries": 4,
+     "prizes": 200.0,
+     "max_per_user": 1
     },
     {
      "id": 198695342,
@@ -1861,30 +1869,21 @@
      "tickets": true
     },
     {
+     "id": 198718183,
+     "name": "CBB $10 Double Up",
+     "entry_fee": 10,
+     "size": 23,
+     "entries": 22,
+     "prizes": 200.0,
+     "max_per_user": 2
+    },
+    {
      "id": 198695338,
      "name": "CBB $1,060 Winner Take All [$3K to 1st, Must Fill]",
      "entry_fee": 1060,
      "size": 3,
      "entries": 1,
      "prizes": 3000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198720428,
-     "name": "CBB $25 Winner Take All [$110 to 1st]",
-     "entry_fee": 25,
-     "size": 5,
-     "entries": 3,
-     "prizes": 110.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198695309,
-     "name": "CBB $267 Winner Take All [$1K to 1st, Must Fill]",
-     "entry_fee": 267,
-     "size": 4,
-     "entries": 2,
-     "prizes": 1000.0,
      "max_per_user": 1
     },
     {
@@ -1905,6 +1904,15 @@
      "tickets": true
     },
     {
+     "id": 198723043,
+     "name": "CBB $100 Winner Take All [$460 to 1st, Must Fill]",
+     "entry_fee": 100,
+     "size": 5,
+     "entries": 0,
+     "prizes": 460.0,
+     "max_per_user": 1
+    },
+    {
      "id": 198695337,
      "name": "CBB $100 Winner Take All [$460 to 1st, Must Fill]",
      "entry_fee": 100,
@@ -1914,47 +1922,62 @@
      "max_per_user": 1
     },
     {
-     "id": 198722585,
-     "name": "CBB $100 Big Five",
-     "entry_fee": 5,
-     "size": 23,
-     "entries": 2,
-     "prizes": 100.0,
-     "max_per_user": 2,
+     "id": 198695089,
+     "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off",
+     "entry_fee": 4,
+     "size": 7,
+     "entries": 1,
+     "prizes": 25.0,
+     "max_per_user": 1,
      "payouts": [
       [
        1,
        1,
-       35.0
-      ],
-      [
-       2,
-       2,
        25.0
-      ],
-      [
-       3,
-       3,
-       17.5
-      ],
-      [
-       4,
-       4,
-       12.5
-      ],
-      [
-       5,
-       5,
-       10.0
       ]
-     ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198695088,
+     "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off",
+     "entry_fee": 1,
+     "size": 29,
+     "entries": 12,
+     "prizes": 25.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       25.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198695339,
+     "name": "CBB $30 King of the Bracket Qualifier Satellite [Must Fill]",
+     "entry_fee": 11,
+     "size": 3,
+     "entries": 0,
+     "prizes": 30.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ]
+     ],
+     "tickets": true
     },
     {
      "id": 198720295,
      "name": "CBB $300 And-One",
      "entry_fee": 1,
      "size": 356,
-     "entries": 123,
+     "entries": 330,
      "prizes": 300.0,
      "max_per_user": 10,
      "payouts": [
@@ -2006,91 +2029,64 @@
      ]
     },
     {
-     "id": 198718183,
-     "name": "CBB $10 Double Up",
-     "entry_fee": 10,
-     "size": 23,
-     "entries": 15,
-     "prizes": 200.0,
-     "max_per_user": 2
-    },
-    {
-     "id": 198695089,
-     "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off",
-     "entry_fee": 4,
-     "size": 7,
-     "entries": 1,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198695088,
-     "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off",
+     "id": 198723323,
+     "name": "CBB $100 And-One",
      "entry_fee": 1,
-     "size": 29,
-     "entries": 9,
-     "prizes": 25.0,
-     "max_per_user": 1,
+     "size": 118,
+     "entries": 3,
+     "prizes": 100.0,
+     "max_per_user": 3,
      "payouts": [
       [
        1,
        1,
-       25.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198695339,
-     "name": "CBB $30 King of the Bracket Qualifier Satellite [Must Fill]",
-     "entry_fee": 11,
-     "size": 3,
-     "entries": 0,
-     "prizes": 30.0,
-     "max_per_user": 1,
-     "payouts": [
+       12.0
+      ],
       [
-       1,
-       1,
-       30.0
+       2,
+       2,
+       10.0
+      ],
+      [
+       3,
+       3,
+       8.0
+      ],
+      [
+       4,
+       4,
+       6.0
+      ],
+      [
+       5,
+       6,
+       5.0
+      ],
+      [
+       7,
+       9,
+       4.0
+      ],
+      [
+       10,
+       15,
+       3.0
+      ],
+      [
+       16,
+       27,
+       2.0
       ]
-     ],
-     "tickets": true
+     ]
     },
     {
-     "id": 198720874,
-     "name": "CBB $200 Full Court Press",
-     "entry_fee": 33,
-     "size": 7,
-     "entries": 2,
-     "prizes": 200.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198695021,
-     "name": "CBB $265 Fadeaway [Single Entry]",
-     "entry_fee": 50,
-     "size": 6,
-     "entries": 4,
-     "prizes": 265.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198719059,
-     "name": "CBB $20 Quarter Jukebox [Just $0.25!]",
+     "id": 198722894,
+     "name": "CBB $50 Quarter Jukebox [Just $0.25!]",
      "entry_fee": 0.25,
-     "size": 95,
-     "entries": 69,
-     "prizes": 20.0,
-     "max_per_user": 2,
+     "size": 237,
+     "entries": 115,
+     "prizes": 50.0,
+     "max_per_user": 7,
      "payouts": [
       [
        1,
@@ -2100,37 +2096,37 @@
       [
        2,
        2,
+       4.0
+      ],
+      [
+       3,
+       3,
        3.0
       ],
       [
-       3,
-       3,
+       4,
+       5,
        2.0
       ],
       [
-       4,
-       4,
-       1.4
-      ],
-      [
-       5,
        6,
-       0.8
+       8,
+       1.5
       ],
       [
-       7,
        9,
-       0.6
-      ],
-      [
-       10,
-       13,
-       0.5
-      ],
-      [
        14,
-       21,
-       0.4
+       1.0
+      ],
+      [
+       15,
+       26,
+       0.75
+      ],
+      [
+       27,
+       55,
+       0.5
       ]
      ]
     },
@@ -2167,6 +2163,66 @@
       ]
      ],
      "tickets": true
+    },
+    {
+     "id": 198723353,
+     "name": "CBB $50 Quarter Jukebox [Just $0.25!]",
+     "entry_fee": 0.25,
+     "size": 237,
+     "entries": 0,
+     "prizes": 50.0,
+     "max_per_user": 7,
+     "payouts": [
+      [
+       1,
+       1,
+       5.0
+      ],
+      [
+       2,
+       2,
+       4.0
+      ],
+      [
+       3,
+       3,
+       3.0
+      ],
+      [
+       4,
+       5,
+       2.0
+      ],
+      [
+       6,
+       8,
+       1.5
+      ],
+      [
+       9,
+       14,
+       1.0
+      ],
+      [
+       15,
+       26,
+       0.75
+      ],
+      [
+       27,
+       55,
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": 198723354,
+     "name": "CBB $267 Winner Take All [$1K to 1st, Must Fill]",
+     "entry_fee": 267,
+     "size": 4,
+     "entries": 0,
+     "prizes": 1000.0,
+     "max_per_user": 1
     },
     {
      "id": 198695096,
@@ -2207,7 +2263,7 @@
      "name": "CBB Satellite to NHL 2-19 $5 Poke Check",
      "entry_fee": 0.25,
      "size": 23,
-     "entries": 13,
+     "entries": 14,
      "prizes": 5.0,
      "max_per_user": 1,
      "payouts": [
@@ -2224,7 +2280,7 @@
      "name": "CBB $30 King of the Bracket Qualifier Satellite",
      "entry_fee": 1,
      "size": 35,
-     "entries": 19,
+     "entries": 23,
      "prizes": 30.0,
      "max_per_user": 2,
      "payouts": [
@@ -2241,7 +2297,7 @@
      "name": "CBB $150 King of the Bracket Qualifier Satellite",
      "entry_fee": 11,
      "size": 16,
-     "entries": 10,
+     "entries": 12,
      "prizes": 150.0,
      "max_per_user": 2,
      "payouts": [
@@ -2271,11 +2327,11 @@
      "tickets": true
     },
     {
-     "id": 198695084,
+     "id": 198722952,
      "name": "CBB $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 28,
+     "entries": 7,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -2284,7 +2340,7 @@
      "name": "CBB $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 9,
+     "entries": 10,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -2293,7 +2349,7 @@
      "name": "CBB $10 Double Up",
      "entry_fee": 10,
      "size": 11,
-     "entries": 1,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -2302,16 +2358,16 @@
      "name": "CBB $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 7,
+     "entries": 16,
      "prizes": 100.0,
      "max_per_user": 1
     },
     {
-     "id": 198695081,
+     "id": 198723207,
      "name": "CBB $3 Double Up",
      "entry_fee": 3,
      "size": 23,
-     "entries": 21,
+     "entries": 3,
      "prizes": 60.0,
      "max_per_user": 1
     },
@@ -2320,7 +2376,7 @@
      "name": "CBB $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 11,
+     "entries": 21,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -2329,7 +2385,7 @@
      "name": "CBB $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 15,
+     "entries": 22,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -2338,7 +2394,7 @@
      "name": "CBB FREE 200-Player",
      "entry_fee": 0,
      "size": 200,
-     "entries": 14,
+     "entries": 18,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -2348,7 +2404,7 @@
      "name": "CBB FREE 150-Player",
      "entry_fee": 0,
      "size": 150,
-     "entries": 25,
+     "entries": 26,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -2529,7 +2585,7 @@
      "name": "CBB $20 5-Player (Winner Takes All)",
      "entry_fee": 20,
      "size": 5,
-     "entries": 2,
+     "entries": 4,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -2714,24 +2770,6 @@
      "max_per_user": 1
     },
     {
-     "id": 198709769,
-     "name": "CBB $5 5-Player (Winner Takes All)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 3,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198695231,
-     "name": "CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 2,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
      "id": 198695232,
      "name": "CBB $5 3-Player",
      "entry_fee": 5,
@@ -2799,7 +2837,7 @@
      "name": "CBB $2 5-Player",
      "entry_fee": 2,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 9.0,
      "max_per_user": 1
     },
@@ -2808,7 +2846,7 @@
      "name": "CBB $2 5-Player",
      "entry_fee": 2,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 9.0,
      "max_per_user": 1
     },
@@ -2835,7 +2873,7 @@
      "name": "CBB $2 3-Player",
      "entry_fee": 2,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 5.4,
      "max_per_user": 1
     },
@@ -2927,15 +2965,6 @@
      "size": 5,
      "entries": 1,
      "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198695225,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 2,
-     "prizes": 2.7,
      "max_per_user": 1
     },
     {
@@ -3964,6 +3993,237 @@
      "max_per_user": 1
     },
     {
+     "id": 198719298,
+     "name": "CBB $1K Pull Up Jumper [$200 to 1st]",
+     "entry_fee": 15,
+     "size": 78,
+     "entries": 78,
+     "prizes": 1000.0,
+     "max_per_user": 3,
+     "payouts": [
+      [
+       1,
+       1,
+       200.0
+      ],
+      [
+       2,
+       2,
+       125.0
+      ],
+      [
+       3,
+       3,
+       100.0
+      ],
+      [
+       4,
+       4,
+       75.0
+      ],
+      [
+       5,
+       5,
+       60.0
+      ],
+      [
+       6,
+       6,
+       45.0
+      ],
+      [
+       7,
+       8,
+       35.0
+      ],
+      [
+       9,
+       11,
+       30.0
+      ],
+      [
+       12,
+       15,
+       25.0
+      ],
+      [
+       16,
+       21,
+       22.5
+      ]
+     ],
+     "full": true
+    },
+    {
+     "id": 198720428,
+     "name": "CBB $25 Winner Take All [$110 to 1st]",
+     "entry_fee": 25,
+     "size": 5,
+     "entries": 5,
+     "prizes": 110.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198695309,
+     "name": "CBB $267 Winner Take All [$1K to 1st, Must Fill]",
+     "entry_fee": 267,
+     "size": 4,
+     "entries": 4,
+     "prizes": 1000.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198722585,
+     "name": "CBB $100 Big Five",
+     "entry_fee": 5,
+     "size": 23,
+     "entries": 23,
+     "prizes": 100.0,
+     "max_per_user": 2,
+     "payouts": [
+      [
+       1,
+       1,
+       35.0
+      ],
+      [
+       2,
+       2,
+       25.0
+      ],
+      [
+       3,
+       3,
+       17.5
+      ],
+      [
+       4,
+       4,
+       12.5
+      ],
+      [
+       5,
+       5,
+       10.0
+      ]
+     ],
+     "full": true
+    },
+    {
+     "id": 198695021,
+     "name": "CBB $265 Fadeaway [Single Entry]",
+     "entry_fee": 50,
+     "size": 6,
+     "entries": 6,
+     "prizes": 265.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198719059,
+     "name": "CBB $20 Quarter Jukebox [Just $0.25!]",
+     "entry_fee": 0.25,
+     "size": 95,
+     "entries": 95,
+     "prizes": 20.0,
+     "max_per_user": 2,
+     "payouts": [
+      [
+       1,
+       1,
+       5.0
+      ],
+      [
+       2,
+       2,
+       3.0
+      ],
+      [
+       3,
+       3,
+       2.0
+      ],
+      [
+       4,
+       4,
+       1.4
+      ],
+      [
+       5,
+       6,
+       0.8
+      ],
+      [
+       7,
+       9,
+       0.6
+      ],
+      [
+       10,
+       13,
+       0.5
+      ],
+      [
+       14,
+       21,
+       0.4
+      ]
+     ],
+     "full": true
+    },
+    {
+     "id": 198695084,
+     "name": "CBB $1 Triple Up [Top 9 Win $3]",
+     "entry_fee": 1,
+     "size": 31,
+     "entries": 31,
+     "prizes": 27.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198695081,
+     "name": "CBB $3 Double Up",
+     "entry_fee": 3,
+     "size": 23,
+     "entries": 23,
+     "prizes": 60.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198709769,
+     "name": "CBB $5 5-Player (Winner Takes All)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 5,
+     "prizes": 22.5,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198695231,
+     "name": "CBB $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 3,
+     "prizes": 13.5,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198695225,
+     "name": "CBB $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 3,
+     "prizes": 2.7,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
      "id": 198695022,
      "name": "CBB $600 Full Court Press [2 Entry Max]",
      "entry_fee": 33,
@@ -4578,7 +4838,7 @@
      "full": true
     }
    ],
-   "contests_at": "2026-12-11T22:23:36+00:00"
+   "contests_at": "2026-12-11T23:23:37+00:00"
   },
   {
    "draft_group_id": 157995,
@@ -8877,7 +9137,7 @@
      "name": "CBB $20K Slam Jam Special [$5K to 1st]",
      "entry_fee": 222,
      "size": 100,
-     "entries": 49,
+     "entries": 52,
      "prizes": 20000.0,
      "max_per_user": 3,
      "payouts": [
@@ -8938,7 +9198,7 @@
      "name": "CBB $12K Pull Up Jumper [$3K to 1st]",
      "entry_fee": 15,
      "size": 941,
-     "entries": 136,
+     "entries": 141,
      "prizes": 12000.0,
      "max_per_user": 28,
      "payouts": [
@@ -9077,7 +9337,7 @@
      "name": "CBB $750 High Five [Single Entry]",
      "entry_fee": 5,
      "size": 178,
-     "entries": 15,
+     "entries": 17,
      "prizes": 750.0,
      "max_per_user": 1,
      "payouts": [
@@ -9128,7 +9388,7 @@
      "name": "CBB $1.5K And-One",
      "entry_fee": 1,
      "size": 1783,
-     "entries": 210,
+     "entries": 221,
      "prizes": 1500.0,
      "max_per_user": 20,
      "payouts": [
@@ -9429,7 +9689,7 @@
      "name": "CBB $250 Quarter Jukebox [Just $0.25!] ",
      "entry_fee": 0.25,
      "size": 1189,
-     "entries": 77,
+     "entries": 78,
      "prizes": 250.0,
      "max_per_user": 20,
      "payouts": [
@@ -9500,7 +9760,7 @@
      "name": "CBB $100 Dime Time [Just $0.10!]",
      "entry_fee": 0.1,
      "size": 1189,
-     "entries": 117,
+     "entries": 134,
      "prizes": 100.0,
      "max_per_user": 20,
      "payouts": [
@@ -11367,7 +11627,5609 @@
      "max_per_user": 1
     }
    ],
-   "contests_at": "2026-12-11T22:23:36+00:00"
+   "contests_at": "2026-12-11T23:23:37+00:00"
+  },
+  {
+   "draft_group_id": 157997,
+   "start": "2026-12-12T22:30:00+00:00",
+   "games": 9,
+   "day": "2026-12-12",
+   "players": [
+    {
+     "dk_id": "45298969",
+     "name": "Roman Domon",
+     "team": "MURR",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 10300,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 38.9,
+     "status": null
+    },
+    {
+     "dk_id": "45298972",
+     "name": "Pryce Sandfort",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 9500,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 35.0,
+     "status": null
+    },
+    {
+     "dk_id": "45298974",
+     "name": "Jason Crowe Jr.",
+     "team": "MIZZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 9400,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 31.7,
+     "status": null
+    },
+    {
+     "dk_id": "45298976",
+     "name": "Silas Demary Jr.",
+     "team": "UCONN",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 9200,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 33.6,
+     "status": null
+    },
+    {
+     "dk_id": "45298978",
+     "name": "Jake Hall",
+     "team": "UNM",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 9100,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 39.1,
+     "status": null
+    },
+    {
+     "dk_id": "45298980",
+     "name": "Braylon Mullins",
+     "team": "UCONN",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 9000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 27.9,
+     "status": null
+    },
+    {
+     "dk_id": "45298982",
+     "name": "BJ Davis",
+     "team": "CRE",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 8900,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 34.8,
+     "status": null
+    },
+    {
+     "dk_id": "45298984",
+     "name": "Shelton Henderson",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 8800,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 33.7,
+     "status": null
+    },
+    {
+     "dk_id": "45298986",
+     "name": "Mantas Juzenas",
+     "team": "STMRY",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 8700,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 34.9,
+     "status": null
+    },
+    {
+     "dk_id": "45298989",
+     "name": "Matas Vokietaitis",
+     "team": "TEX",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 8600,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 33.9,
+     "status": null
+    },
+    {
+     "dk_id": "45298991",
+     "name": "Josh Hubbard",
+     "team": "MSST",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 8500,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 28.3,
+     "status": null
+    },
+    {
+     "dk_id": "45298993",
+     "name": "Tyran Stokes",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 8400,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 32.2,
+     "status": null
+    },
+    {
+     "dk_id": "45298995",
+     "name": "Colben Landrew",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 8300,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 27.4,
+     "status": null
+    },
+    {
+     "dk_id": "45298997",
+     "name": "Braden Huff",
+     "team": "GONZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 8200,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 27.9,
+     "status": null
+    },
+    {
+     "dk_id": "45298999",
+     "name": "Sonny Wilson",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 8100,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 33.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299001",
+     "name": "Davis Fogle",
+     "team": "GONZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 8000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 30.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299003",
+     "name": "Mark Mitchell",
+     "team": "MIZZ",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 7900,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 23.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299006",
+     "name": "Braden Frager",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 7800,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 26.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299008",
+     "name": "Zayden High",
+     "team": "USF",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 7800,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 31.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299010",
+     "name": "Quentin Jones",
+     "team": "STL",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7700,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 28.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299012",
+     "name": "Mikey Lewis",
+     "team": "TEX",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7700,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299014",
+     "name": "Amari McCottry",
+     "team": "STL",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7600,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 28.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299016",
+     "name": "Nik Khamenia",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 7600,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 17.8,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299018",
+     "name": "Aiden Derkack",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7500,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 29.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299020",
+     "name": "David Punch",
+     "team": "TEX",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 7400,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 26.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299022",
+     "name": "Tre White",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7400,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 26.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299024",
+     "name": "Trey Kaufman-Renn",
+     "team": "KU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 7300,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 26.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299026",
+     "name": "Hudson Mayes",
+     "team": "UNM",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7300,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 29.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299028",
+     "name": "Bryson Tiller",
+     "team": "MIZZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 7200,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 30.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299030",
+     "name": "Na'jai Hines",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 7200,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 28.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299032",
+     "name": "Xaivian Lee",
+     "team": "GONZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7100,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 25.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299034",
+     "name": "Wes Enis",
+     "team": "CRE",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7100,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 27.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299036",
+     "name": "Acaden Lewis",
+     "team": "MIA",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 7000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 27.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299038",
+     "name": "Amael L'Etang",
+     "team": "DAY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 7000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 26.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299040",
+     "name": "Darius Bivins",
+     "team": "STMRY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6900,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 28.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299042",
+     "name": "Vangelis Zougris",
+     "team": "STMRY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6900,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 27.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299044",
+     "name": "Isaiah Johnson",
+     "team": "TEX",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6900,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 26.9,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45299046",
+     "name": "Tunde Vahlberg Fasasi",
+     "team": "UNM",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6800,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 22.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299048",
+     "name": "Layden Blocker",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6800,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 24.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299050",
+     "name": "Royce Parham",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6700,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 27.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299052",
+     "name": "Dante Allen",
+     "team": "MIA",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6700,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 27.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299054",
+     "name": "Kellen Thames",
+     "team": "STL",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6600,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 26.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299056",
+     "name": "Malik Reneau",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6600,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 22.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299058",
+     "name": "Magoon Gwath",
+     "team": "DPU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6500,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 24.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299060",
+     "name": "Nigel James Jr.",
+     "team": "MARQ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6500,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 25.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299062",
+     "name": "Jayden Ross",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6400,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 19.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299064",
+     "name": "Joshua Dent",
+     "team": "STMRY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6400,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 26.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299066",
+     "name": "Toni Bryant",
+     "team": "MIZZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6300,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 25.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299068",
+     "name": "Noah Meeusen",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6300,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 23.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299070",
+     "name": "Keanu Dawes",
+     "team": "KU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6200,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 21.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299072",
+     "name": "Massamba Diop",
+     "team": "GONZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6200,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 19.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299074",
+     "name": "Sash Gavalyugov",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6100,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 26.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299076",
+     "name": "Leroy Blyden Jr.",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6100,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 21.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299078",
+     "name": "Talis Soulhac",
+     "team": "MURR",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 6000,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 20.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299080",
+     "name": "Sananda Fru",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 6000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 23.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299082",
+     "name": "Jeremy Dent-Smith",
+     "team": "STMRY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5900,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 21.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299084",
+     "name": "King Grace",
+     "team": "MSST",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5900,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 22.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299086",
+     "name": "Brigham Rogers",
+     "team": "MURR",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5800,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 22.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299088",
+     "name": "Trey Green",
+     "team": "STL",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5800,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 21.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299090",
+     "name": "Chris Davis Jr.",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5700,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 24.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299092",
+     "name": "Tristan Reed",
+     "team": "MSST",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5700,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 20.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299094",
+     "name": "Melvin Council Jr.",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5700,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 24.1,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299096",
+     "name": "RJ Johnson",
+     "team": "MSST",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5600,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 19.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299098",
+     "name": "Isiah Harwell",
+     "team": "GONZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5600,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 19.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299100",
+     "name": "Izan Almansa",
+     "team": "GONZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5500,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 19.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299102",
+     "name": "Tristian Ford",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5500,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 21.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299104",
+     "name": "Elyjah Freeman",
+     "team": "TEX",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 5500,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 20.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299107",
+     "name": "Kruz McClure",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5400,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 18.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299109",
+     "name": "Elijah Mahi",
+     "team": "STC",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5400,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 22.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299111",
+     "name": "Uriah Tenette",
+     "team": "UNM",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5400,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 22.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299113",
+     "name": "Adrien Stevens",
+     "team": "MARQ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5300,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 23.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299115",
+     "name": "Grant Randall",
+     "team": "DAY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5300,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 20.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299117",
+     "name": "Cale Jacobsen",
+     "team": "NEB",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5300,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 21.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299119",
+     "name": "Trent Pierce",
+     "team": "MIZZ",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 5200,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 20.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299122",
+     "name": "Ishan Sharma",
+     "team": "STL",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5200,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 20.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299124",
+     "name": "Kimani Hamilton",
+     "team": "MSST",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5200,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 19.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299126",
+     "name": "Austin Goosby",
+     "team": "TEX",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5100,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 21.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299128",
+     "name": "Garrett Johnson",
+     "team": "USF",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5100,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 19.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299130",
+     "name": "Boden Kapke",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5100,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 18.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299132",
+     "name": "Ade Popoola",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 19.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299134",
+     "name": "Caleb Gaskins",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 5000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 22.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299136",
+     "name": "Brayden Shorter",
+     "team": "MURR",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 5000,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 19.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299138",
+     "name": "Kahmare Holmes",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4900,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 15.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299140",
+     "name": "David Castillo",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4900,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 17.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299142",
+     "name": "Landen Joseph",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4900,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 21.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299144",
+     "name": "Mike James",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4900,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 18.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299146",
+     "name": "Jackson McAndrew",
+     "team": "CRE",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4800,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 15.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299148",
+     "name": "Marcus Spears Jr.",
+     "team": "TEX",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4800,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 20.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299150",
+     "name": "Koree Cotton",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4800,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 19.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299152",
+     "name": "Chauncey Wiggins",
+     "team": "GONZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4800,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 16.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299154",
+     "name": "Thomas Bassong",
+     "team": "MSST",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4700,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 19.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299156",
+     "name": "Zaide Lowery",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4700,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 20.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299158",
+     "name": "Brad Longcor III",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4700,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 19.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299160",
+     "name": "Sam Orme",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4700,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 13.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299162",
+     "name": "Chris Tadjo",
+     "team": "STC",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4600,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 19.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299164",
+     "name": "Jake Ensminger",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4600,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 21.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299166",
+     "name": "Somto Cyril",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4600,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 19.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299168",
+     "name": "Austin Swartz",
+     "team": "CRE",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4600,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 18.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299170",
+     "name": "Taylen Kinney",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4500,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 14.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299172",
+     "name": "Kennard Davis Jr.",
+     "team": "MIZZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4500,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 19.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299174",
+     "name": "Robert Miller III",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4500,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 15.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299176",
+     "name": "Josh Omojafo",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4500,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 17.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299178",
+     "name": "Jamier Jones",
+     "team": "MIZZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4400,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 19.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299180",
+     "name": "Dax Hall",
+     "team": "UNM",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4400,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 16.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299182",
+     "name": "Damon Wilkinson",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4400,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 20.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299184",
+     "name": "Jax Kerr",
+     "team": "STL",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4300,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 13.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299186",
+     "name": "Nolan Minessale",
+     "team": "MARQ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4300,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 15.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299188",
+     "name": "Taj DeGourville",
+     "team": "NEB",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4300,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 14.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299190",
+     "name": "Joshua Clark",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4300,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 14.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299192",
+     "name": "Fredrick King",
+     "team": "CRE",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4200,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 14.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299194",
+     "name": "Shon Tupuola",
+     "team": "MURR",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4200,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 6.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299196",
+     "name": "Nathan De Sousa",
+     "team": "GONZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4200,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 14.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299198",
+     "name": "Fynn Lastring",
+     "team": "UNM",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4200,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 12.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299200",
+     "name": "Thierry Darlan",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4100,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 17.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299202",
+     "name": "Fedor Zugic",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4100,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 18.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299204",
+     "name": "Pavle Nikolic",
+     "team": "MURR",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4100,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 12.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299206",
+     "name": "Alon Michaeli",
+     "team": "STL",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4100,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 14.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299208",
+     "name": "Katrelle Harmon",
+     "team": "CRE",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 16.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299210",
+     "name": "Trevan Leonhardt",
+     "team": "NEB",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 12.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299212",
+     "name": "Jasen Green",
+     "team": "CRE",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 14.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299214",
+     "name": "Fabian Flores",
+     "team": "DPU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 4000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 13.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299216",
+     "name": "Tajuan Simpkins",
+     "team": "MSST",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 4000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 14.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299218",
+     "name": "Christian Jones",
+     "team": "MURR",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3900,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 17.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299220",
+     "name": "Lachlan Crate",
+     "team": "MURR",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 3900,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 14.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299223",
+     "name": "Christian Reeves",
+     "team": "KU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3900,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 11.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299225",
+     "name": "Theo Pierre-Justin",
+     "team": "DPU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3900,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 8.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299227",
+     "name": "Amari Evans",
+     "team": "TEX",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3900,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 13.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299229",
+     "name": "Jaylen Carey",
+     "team": "MIZZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3800,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45299231",
+     "name": "Kaden Magwood",
+     "team": "MURR",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3800,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 13.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299233",
+     "name": "Damarius Owens",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3800,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 12.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299235",
+     "name": "Oskar Giltay",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3800,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 10.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299237",
+     "name": "KJ Cochran",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3800,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 27.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299239",
+     "name": "Chris Howell",
+     "team": "UNM",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3800,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 15.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299241",
+     "name": "Cam Hutson",
+     "team": "STL",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 3700,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 9.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299244",
+     "name": "Sheek Pearson",
+     "team": "STL",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3700,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 9.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299246",
+     "name": "ND Okafor",
+     "team": "MSST",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3700,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 11.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299248",
+     "name": "Hudson Greer",
+     "team": "CRE",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3700,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 16.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299250",
+     "name": "Junior County",
+     "team": "UCONN",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3700,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 11.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299252",
+     "name": "Colin Porter",
+     "team": "MARQ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3700,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 13.5,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45299254",
+     "name": "Jonas Boulefaa",
+     "team": "MURR",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3600,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 10.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299256",
+     "name": "Rytis Petraitis",
+     "team": "UNM",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3600,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 9.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299258",
+     "name": "Nick Dorn",
+     "team": "MIA",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3600,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 14.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299260",
+     "name": "Ben Shtolzberg",
+     "team": "MURR",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3600,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 9.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299262",
+     "name": "Salih Altuntas",
+     "team": "STMRY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3600,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 7.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299264",
+     "name": "Solo Ball",
+     "team": "UCONN",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3600,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 15.1,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299266",
+     "name": "Jacob Lanier",
+     "team": "NEB",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3600,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 12.7,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299268",
+     "name": "Federico Grani",
+     "team": "UNM",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3500,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 8.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299270",
+     "name": "Alex Egbuonu",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3500,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 9.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299272",
+     "name": "Andrej Shoshkikj",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3500,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 12.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299274",
+     "name": "Brent Bland",
+     "team": "MIA",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3500,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 11.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299276",
+     "name": "Oswin Erhunmwunse",
+     "team": "CRE",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3500,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 10.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299278",
+     "name": "Kendyl Sanders",
+     "team": "MSST",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3500,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 6.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299280",
+     "name": "Sidi Gueye",
+     "team": "STC",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3400,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 10.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299282",
+     "name": "Trent Perry",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3400,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 8.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299284",
+     "name": "Joe Sterling",
+     "team": "TEX",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3400,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 12.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299286",
+     "name": "Egor Amosov",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3400,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 6.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299288",
+     "name": "Jalen Haynes",
+     "team": "DAY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3400,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 8.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299290",
+     "name": "Michael Phillips II",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3400,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 8.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299292",
+     "name": "Caedin Hamilton",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3400,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 4.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299294",
+     "name": "Ethan Johnston",
+     "team": "MARQ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3300,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 7.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299296",
+     "name": "Mark Padjen",
+     "team": "MURR",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3300,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 4.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299298",
+     "name": "Juwan Ekanga",
+     "team": "GONZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3300,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 8.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299300",
+     "name": "Mathis Courbon",
+     "team": "MURR",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 3300,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 8.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299303",
+     "name": "Jamison White",
+     "team": "STL",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3300,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 7.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299305",
+     "name": "Benjamin Schuch",
+     "team": "UNM",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3300,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 11.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299307",
+     "name": "Lewis Obiorah",
+     "team": "TEX",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3300,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 4.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299309",
+     "name": "Javon Bennett",
+     "team": "GONZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3300,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 12.6,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45299311",
+     "name": "Luca Foster",
+     "team": "GONZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3200,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 8.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299313",
+     "name": "Elijah Strong",
+     "team": "STL",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3200,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 6.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299315",
+     "name": "Willie Burnett III",
+     "team": "MSST",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3200,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 6.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299317",
+     "name": "Travis Perry",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3200,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 6.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299319",
+     "name": "Cord Stansberry",
+     "team": "MIZZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3200,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 6.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299321",
+     "name": "Julian Washington",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3200,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 4.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299323",
+     "name": "Ian Miletic",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3200,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 5.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299325",
+     "name": "Alex Ensor",
+     "team": "STC",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3200,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 3.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299327",
+     "name": "Trent Burns",
+     "team": "MIZZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3100,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 6.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299329",
+     "name": "Paul Mbiya",
+     "team": "KU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3100,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 6.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299331",
+     "name": "Tiefing Diawara",
+     "team": "USF",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3100,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 7.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299333",
+     "name": "Jazz Gardner",
+     "team": "STMRY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3100,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 9.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299335",
+     "name": "Kohl Rosario",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3100,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 4.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299337",
+     "name": "Jordan Crawford",
+     "team": "MIZZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3100,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 3.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299339",
+     "name": "Nils Machowski",
+     "team": "UCONN",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3100,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 5.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299341",
+     "name": "Connor Essegian",
+     "team": "NEB",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3100,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 7.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299343",
+     "name": "Bo Ogden",
+     "team": "TEX",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3100,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 5.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299345",
+     "name": "John Clark",
+     "team": "TEX",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 3.8,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299347",
+     "name": "Malcolm Thomas",
+     "team": "DAY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 4.6,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45299349",
+     "name": "Joshua Lewis",
+     "team": "USF",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45299351",
+     "name": "Grant Mordini",
+     "team": "KU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299353",
+     "name": "Marcus Allen",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299355",
+     "name": "Dennis Parker Jr.",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 10.6,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299357",
+     "name": "Mason Lockett IV",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45299359",
+     "name": "Aidan Chronister",
+     "team": "MIZZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45299361",
+     "name": "Annor Boateng",
+     "team": "MIZZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299363",
+     "name": "Amsal Delalic",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299365",
+     "name": "AJ Dancler",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299367",
+     "name": "L.J. Cason",
+     "team": "MIA",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45299369",
+     "name": "Jalen Lewis",
+     "team": "STMRY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299371",
+     "name": "AJ Pierre-Jerome",
+     "team": "UNM",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 2.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299373",
+     "name": "Trevor Reed",
+     "team": "MSST",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299375",
+     "name": "Tee Bartlett",
+     "team": "MSST",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 4.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299377",
+     "name": "Luke Northweather",
+     "team": "MIZZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 0.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299379",
+     "name": "Elmir Dzafic",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 1.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299381",
+     "name": "Wesly Rosa",
+     "team": "CRE",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 1.1,
+     "status": null
+    },
+    {
+     "dk_id": "45299383",
+     "name": "Henry Burt",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 0.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299385",
+     "name": "Gai Chol",
+     "team": "MSST",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 0.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299387",
+     "name": "Jake Feldhaus",
+     "team": "USF",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 5.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299389",
+     "name": "Badara Diakite",
+     "team": "STL",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 3.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299391",
+     "name": "Imran Suljanovic",
+     "team": "UNM",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 0.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299393",
+     "name": "Braeden Brenn",
+     "team": "MARQ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 1.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299395",
+     "name": "Isaiah Shaw",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299397",
+     "name": "Coleman Elkins",
+     "team": "TEX",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 1.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299399",
+     "name": "Jonas Johnson",
+     "team": "DPU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 1.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299401",
+     "name": "Will Cooper",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 0.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299403",
+     "name": "Sam Funches",
+     "team": "GONZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 2.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299405",
+     "name": "Parker Jefferson",
+     "team": "GONZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 3.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299407",
+     "name": "Cody Peck",
+     "team": "DAY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 4.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299409",
+     "name": "Jacob Ross",
+     "team": "UCONN",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 0.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299411",
+     "name": "Andrew Jensen",
+     "team": "DPU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 3.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299413",
+     "name": "Reph Stevenson",
+     "team": "USF",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 1.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299415",
+     "name": "Trent MacLean",
+     "team": "STMRY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 3.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299417",
+     "name": "Flynn Pavely",
+     "team": "STMRY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 1.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299419",
+     "name": "Richard Goods",
+     "team": "USF",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 1.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299421",
+     "name": "Nicholas Randall",
+     "team": "MIZZ",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 1.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299423",
+     "name": "Isaac Traudt",
+     "team": "CRE",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 1.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299425",
+     "name": "Kadyn Betts",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 2.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299427",
+     "name": "Atticus Richmond",
+     "team": "KU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 0.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299429",
+     "name": "Davion Adkins",
+     "team": "KU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 6.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299431",
+     "name": "Christopher Birden Jr.",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 0.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299433",
+     "name": "Damon Friery",
+     "team": "DAY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 4.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299435",
+     "name": "Leo Curtis",
+     "team": "NEB",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 4.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299437",
+     "name": "Noah Badibanga",
+     "team": "STC",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 3.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299439",
+     "name": "Wilson Jacques",
+     "team": "DPU",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 5.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299441",
+     "name": "Jaiun Simon",
+     "team": "DAY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 7.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299443",
+     "name": "Trevon Carter-Givens",
+     "team": "CRE",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 7.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299445",
+     "name": "Egor Ryzhov",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 4.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299447",
+     "name": "DeSean Goode",
+     "team": "MIA",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 2.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299449",
+     "name": "Francis Chukwudebelu",
+     "team": "STC",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 5.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299451",
+     "name": "Kevin Gad",
+     "team": "STMRY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 5.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299453",
+     "name": "Thomas Ndong",
+     "team": "STMRY",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 7.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299455",
+     "name": "Nate Muriithi",
+     "team": "UNM",
+     "position": "F",
+     "roster": "F/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STMRY",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299457",
+     "name": "Isaac Holmes",
+     "team": "STL",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 1.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299459",
+     "name": "Makai Grant",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299461",
+     "name": "Brandon Maclin",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": -0.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299463",
+     "name": "Evan Dickey",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 0.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299465",
+     "name": "Will Maxwell",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 1.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299467",
+     "name": "Shane Thomas",
+     "team": "CRE",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299469",
+     "name": "Eli Jolin",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 0.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299471",
+     "name": "Cooper Lewis",
+     "team": "STMRY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 3.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299473",
+     "name": "Sam Curvy",
+     "team": "STMRY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299475",
+     "name": "Yousaf Ahmad",
+     "team": "STL",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 2.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299477",
+     "name": "Nash Walker",
+     "team": "MARQ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 0.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299479",
+     "name": "Colton Crowdis",
+     "team": "MARQ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MSST",
+     "home": true,
+     "dk_avg": 1.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299481",
+     "name": "Brody Robinson",
+     "team": "CRE",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 5.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299483",
+     "name": "Noah Smith",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 2.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299485",
+     "name": "Donovan Waleskowski",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 1.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299487",
+     "name": "Alonzo Metz",
+     "team": "GONZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 2.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299489",
+     "name": "Jermel Thomas",
+     "team": "STL",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 3.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299491",
+     "name": "Brayde Kuykendall",
+     "team": "STC",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MURR",
+     "home": true,
+     "dk_avg": 2.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299493",
+     "name": "Jaron McKie",
+     "team": "DAY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "USF",
+     "home": true,
+     "dk_avg": 0.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299495",
+     "name": "Mantas Laurencikas",
+     "team": "TEX",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 1.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299497",
+     "name": "Anthon McDermott",
+     "team": "TEX",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "MIA",
+     "home": true,
+     "dk_avg": 1.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299499",
+     "name": "Kayden Edwards",
+     "team": "CRE",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "GONZ",
+     "home": true,
+     "dk_avg": 2.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299501",
+     "name": "Jayden Johnson",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 1.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299503",
+     "name": "Ashton Magee",
+     "team": "MSST",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 1.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299505",
+     "name": "Quin Berger",
+     "team": "MIA",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MIA@TEX",
+     "game_start": "2026-12-12T22:30Z",
+     "opp": "TEX",
+     "home": false,
+     "dk_avg": 0.3,
+     "status": null
+    },
+    {
+     "dk_id": "45299507",
+     "name": "Navon Shabazz",
+     "team": "MURR",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 1.4,
+     "status": null
+    },
+    {
+     "dk_id": "45299509",
+     "name": "Dillon Butler",
+     "team": "MURR",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MURR@STC",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "STC",
+     "home": false,
+     "dk_avg": 0.2,
+     "status": null
+    },
+    {
+     "dk_id": "45299511",
+     "name": "Nate Kasher",
+     "team": "DPU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "STL",
+     "home": false,
+     "dk_avg": 1.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299513",
+     "name": "Will Thengvall",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 1.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299515",
+     "name": "Luke Barnett",
+     "team": "KU",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "UCONN",
+     "home": false,
+     "dk_avg": 1.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299517",
+     "name": "Darren Moore",
+     "team": "USF",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "USF@DAY",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "DAY",
+     "home": false,
+     "dk_avg": 2.6,
+     "status": null
+    },
+    {
+     "dk_id": "45299519",
+     "name": "Jaye Nash",
+     "team": "UCONN",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "KU@UCONN",
+     "game_start": "2026-12-13T01:00Z",
+     "opp": "KU",
+     "home": true,
+     "dk_avg": 0.8,
+     "status": null
+    },
+    {
+     "dk_id": "45299521",
+     "name": "Jalyn Collingwood",
+     "team": "MSST",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 6.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299523",
+     "name": "Aaron Rowe",
+     "team": "MIZZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "NEB",
+     "home": true,
+     "dk_avg": 4.7,
+     "status": null
+    },
+    {
+     "dk_id": "45299525",
+     "name": "Rory Hawke",
+     "team": "STMRY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 5.9,
+     "status": null
+    },
+    {
+     "dk_id": "45299527",
+     "name": "Luke Fennell",
+     "team": "STMRY",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "STMRY@UNM",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "UNM",
+     "home": false,
+     "dk_avg": 4.5,
+     "status": null
+    },
+    {
+     "dk_id": "45299529",
+     "name": "Luke Laczkowski",
+     "team": "STL",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "DPU@STL",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "DPU",
+     "home": true,
+     "dk_avg": 4.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299531",
+     "name": "Cameren Paul",
+     "team": "MSST",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "MSST@MARQ",
+     "game_start": "2026-12-12T23:30Z",
+     "opp": "MARQ",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299533",
+     "name": "Carter Nilson",
+     "team": "GONZ",
+     "position": "G",
+     "roster": "G/UTIL",
+     "salary": 3000,
+     "game": "GONZ@CRE",
+     "game_start": "2026-12-13T03:00Z",
+     "opp": "CRE",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45299535",
+     "name": "Colin Rice",
+     "team": "NEB",
+     "position": "G/F",
+     "roster": "G/F/UTIL",
+     "salary": 3000,
+     "game": "NEB@MIZZ",
+     "game_start": "2026-12-13T00:00Z",
+     "opp": "MIZZ",
+     "home": false,
+     "dk_avg": 2.0,
+     "status": null
+    }
+   ],
+   "contests": [
+    {
+     "id": 198717102,
+     "name": "CBB $3K Pull Up Jumper [$1K to 1st] (Night)",
+     "entry_fee": 15,
+     "size": 235,
+     "entries": 23,
+     "prizes": 3000.0,
+     "max_per_user": 7,
+     "payouts": [
+      [
+       1,
+       1,
+       1000.0
+      ],
+      [
+       2,
+       2,
+       300.0
+      ],
+      [
+       3,
+       3,
+       200.0
+      ],
+      [
+       4,
+       4,
+       150.0
+      ],
+      [
+       5,
+       5,
+       125.0
+      ],
+      [
+       6,
+       6,
+       100.0
+      ],
+      [
+       7,
+       7,
+       80.0
+      ],
+      [
+       8,
+       8,
+       70.0
+      ],
+      [
+       9,
+       9,
+       60.0
+      ],
+      [
+       10,
+       11,
+       50.0
+      ],
+      [
+       12,
+       14,
+       40.0
+      ],
+      [
+       15,
+       21,
+       25.0
+      ],
+      [
+       22,
+       47,
+       20.0
+      ]
+     ]
+    },
+    {
+     "id": 198717104,
+     "name": "CBB $750 And-One (Night)",
+     "entry_fee": 1,
+     "size": 891,
+     "entries": 82,
+     "prizes": 750.0,
+     "max_per_user": 20,
+     "payouts": [
+      [
+       1,
+       1,
+       100.0
+      ],
+      [
+       2,
+       2,
+       75.0
+      ],
+      [
+       3,
+       3,
+       50.0
+      ],
+      [
+       4,
+       5,
+       25.0
+      ],
+      [
+       6,
+       7,
+       15.0
+      ],
+      [
+       8,
+       11,
+       10.0
+      ],
+      [
+       12,
+       16,
+       7.5
+      ],
+      [
+       17,
+       26,
+       5.0
+      ],
+      [
+       27,
+       51,
+       2.5
+      ],
+      [
+       52,
+       102,
+       2.0
+      ],
+      [
+       103,
+       204,
+       1.5
+      ]
+     ]
+    },
+    {
+     "id": 198717106,
+     "name": "CBB $540 Swish [Single Entry, Top 2 Win] (Night)",
+     "entry_fee": 100,
+     "size": 6,
+     "entries": 2,
+     "prizes": 540.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717596,
+     "name": "CBB Satellite to NFL 1-3 Ultimate Main Event [Must Fill] (Night)",
+     "entry_fee": 1413,
+     "size": 3,
+     "entries": 0,
+     "prizes": 4000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       4000.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198717107,
+     "name": "CBB $300 High Five [Single Entry] (Night)",
+     "entry_fee": 5,
+     "size": 71,
+     "entries": 4,
+     "prizes": 300.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       60.0
+      ],
+      [
+       2,
+       2,
+       39.0
+      ],
+      [
+       3,
+       3,
+       27.0
+      ],
+      [
+       4,
+       4,
+       21.0
+      ],
+      [
+       5,
+       5,
+       18.0
+      ],
+      [
+       6,
+       10,
+       15.0
+      ],
+      [
+       11,
+       15,
+       12.0
+      ]
+     ]
+    },
+    {
+     "id": 198717592,
+     "name": "CBB $1,060 Winner Take All [$3K to 1st, Must Fill] (Night)",
+     "entry_fee": 1060,
+     "size": 3,
+     "entries": 0,
+     "prizes": 3000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717564,
+     "name": "CBB $267 Winner Take All [$1K to 1st, Must Fill] (Night)",
+     "entry_fee": 267,
+     "size": 4,
+     "entries": 0,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717226,
+     "name": "CBB $25 Winner Take All [$110 to 1st] (Night)",
+     "entry_fee": 25,
+     "size": 5,
+     "entries": 2,
+     "prizes": 110.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717595,
+     "name": "CBB $520 King of the Bracket Qualifier Satellite [Must Fill] (Night)",
+     "entry_fee": 188,
+     "size": 3,
+     "entries": 0,
+     "prizes": 520.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       520.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198717591,
+     "name": "CBB $100 Winner Take All [$460 to 1st, Must Fill] (Night)",
+     "entry_fee": 100,
+     "size": 5,
+     "entries": 0,
+     "prizes": 460.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717109,
+     "name": "CBB $5 Double Up (Night)",
+     "entry_fee": 5,
+     "size": 46,
+     "entries": 6,
+     "prizes": 200.0,
+     "max_per_user": 3
+    },
+    {
+     "id": 198717108,
+     "name": "CBB $10 Double Up (Night)",
+     "entry_fee": 10,
+     "size": 23,
+     "entries": 4,
+     "prizes": 200.0,
+     "max_per_user": 2
+    },
+    {
+     "id": 198717227,
+     "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off (Night)",
+     "entry_fee": 4,
+     "size": 7,
+     "entries": 1,
+     "prizes": 25.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       25.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198717593,
+     "name": "CBB $30 King of the Bracket Qualifier Satellite [Must Fill] (Night)",
+     "entry_fee": 11,
+     "size": 3,
+     "entries": 0,
+     "prizes": 30.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198717597,
+     "name": "CBB Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill] (Night)",
+     "entry_fee": 9,
+     "size": 3,
+     "entries": 0,
+     "prizes": 25.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       5,
+       5.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198717103,
+     "name": "CBB $100 Buzzer Beater (Night)",
+     "entry_fee": 3,
+     "size": 39,
+     "entries": 6,
+     "prizes": 100.0,
+     "max_per_user": 3,
+     "payouts": [
+      [
+       1,
+       1,
+       25.0
+      ],
+      [
+       2,
+       2,
+       18.0
+      ],
+      [
+       3,
+       3,
+       15.0
+      ],
+      [
+       4,
+       4,
+       12.0
+      ],
+      [
+       5,
+       5,
+       10.0
+      ],
+      [
+       6,
+       6,
+       8.0
+      ],
+      [
+       7,
+       8,
+       6.0
+      ]
+     ]
+    },
+    {
+     "id": 198717101,
+     "name": "CBB $400 Full Court Press [2 Entry Max] (Night)",
+     "entry_fee": 33,
+     "size": 14,
+     "entries": 3,
+     "prizes": 400.0,
+     "max_per_user": 2
+    },
+    {
+     "id": 198717100,
+     "name": "CBB $265 Fadeaway [Single Entry] (Night)",
+     "entry_fee": 50,
+     "size": 6,
+     "entries": 2,
+     "prizes": 265.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717105,
+     "name": "CBB $100 Quarter Jukebox [Just $0.25!] (Night)",
+     "entry_fee": 0.25,
+     "size": 475,
+     "entries": 37,
+     "prizes": 100.0,
+     "max_per_user": 14,
+     "payouts": [
+      [
+       1,
+       1,
+       10.0
+      ],
+      [
+       2,
+       2,
+       6.0
+      ],
+      [
+       3,
+       3,
+       5.0
+      ],
+      [
+       4,
+       4,
+       4.0
+      ],
+      [
+       5,
+       6,
+       3.0
+      ],
+      [
+       7,
+       8,
+       2.0
+      ],
+      [
+       9,
+       11,
+       1.5
+      ],
+      [
+       12,
+       21,
+       1.0
+      ],
+      [
+       22,
+       45,
+       0.75
+      ],
+      [
+       46,
+       110,
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": 198717225,
+     "name": "CBB $50 Dime Time [Just $0.10!] (Night)",
+     "entry_fee": 0.1,
+     "size": 594,
+     "entries": 57,
+     "prizes": 50.0,
+     "max_per_user": 17,
+     "payouts": [
+      [
+       1,
+       1,
+       5.0
+      ],
+      [
+       2,
+       2,
+       3.0
+      ],
+      [
+       3,
+       3,
+       2.0
+      ],
+      [
+       4,
+       4,
+       1.5
+      ],
+      [
+       5,
+       6,
+       1.0
+      ],
+      [
+       7,
+       10,
+       0.75
+      ],
+      [
+       11,
+       17,
+       0.5
+      ],
+      [
+       18,
+       32,
+       0.4
+      ],
+      [
+       33,
+       62,
+       0.3
+      ],
+      [
+       63,
+       137,
+       0.2
+      ]
+     ]
+    },
+    {
+     "id": 198717594,
+     "name": "CBB $150 King of the Bracket Qualifier Satellite [Must Fill] (Night)",
+     "entry_fee": 55,
+     "size": 3,
+     "entries": 0,
+     "prizes": 150.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       150.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198717229,
+     "name": "CBB Satellite to NHL 2-19 $5 Poke Check (Night)",
+     "entry_fee": 0.25,
+     "size": 23,
+     "entries": 0,
+     "prizes": 5.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       5.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198717228,
+     "name": "CBB $30 King of the Bracket Qualifier Satellite (Night)",
+     "entry_fee": 5,
+     "size": 7,
+     "entries": 1,
+     "prizes": 30.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198717224,
+     "name": "CBB $10 Double Up (Night)",
+     "entry_fee": 10,
+     "size": 11,
+     "entries": 2,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717223,
+     "name": "CBB $5 Double Up (Night)",
+     "entry_fee": 5,
+     "size": 23,
+     "entries": 2,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717222,
+     "name": "CBB $1 Double Up (Night)",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 1,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717221,
+     "name": "CBB $1 Double Up (Night)",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 2,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717538,
+     "name": "CBB $270 3-Player (Night)",
+     "entry_fee": 270,
+     "size": 3,
+     "entries": 1,
+     "prizes": 750.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717510,
+     "name": "CBB $215 3-Player (Night)",
+     "entry_fee": 215,
+     "size": 3,
+     "entries": 1,
+     "prizes": 600.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717540,
+     "name": "CBB $162 3-Player (Night)",
+     "entry_fee": 162,
+     "size": 3,
+     "entries": 1,
+     "prizes": 450.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717496,
+     "name": "CBB $109 3-Player (Night)",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 1,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717498,
+     "name": "CBB $50 3-Player (Night)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 1,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717492,
+     "name": "CBB $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717489,
+     "name": "CBB $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717486,
+     "name": "CBB $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717573,
+     "name": "Beginner CBB $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717567,
+     "name": "Beginner CBB $10 50-50 (Night)",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717574,
+     "name": "Beginner CBB $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717568,
+     "name": "Beginner CBB $5 50-50 (Night)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717569,
+     "name": "Beginner CBB $5 50-50 (Night)",
+     "entry_fee": 5,
+     "size": 4,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717575,
+     "name": "Beginner CBB $5 5-Player (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717576,
+     "name": "Beginner CBB $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717570,
+     "name": "Beginner CBB $3 50-50 (Night)",
+     "entry_fee": 3,
+     "size": 10,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717571,
+     "name": "Beginner CBB $3 50-50 (Night)",
+     "entry_fee": 3,
+     "size": 4,
+     "entries": 0,
+     "prizes": 10.8,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717577,
+     "name": "Beginner CBB $2 5-Player (Night)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717578,
+     "name": "Beginner CBB $2 3-Player (Night)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717572,
+     "name": "Beginner CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717581,
+     "name": "Beginner CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 4,
+     "entries": 0,
+     "prizes": 3.6,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717579,
+     "name": "Beginner CBB $1 5-Player (Night)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 0,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717580,
+     "name": "Beginner CBB $1 3-Player (Night)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717547,
+     "name": "Casual CBB $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717541,
+     "name": "Casual CBB $10 50-50 (Night)",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717548,
+     "name": "Casual CBB $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717551,
+     "name": "Casual CBB $5 50-50 (Night)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717542,
+     "name": "Casual CBB $5 50-50 (Night)",
+     "entry_fee": 5,
+     "size": 4,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717543,
+     "name": "Casual CBB $5 5-Player (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717544,
+     "name": "Casual CBB $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717552,
+     "name": "Casual CBB $3 50-50 (Night)",
+     "entry_fee": 3,
+     "size": 10,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717565,
+     "name": "Casual CBB $3 50-50 (Night)",
+     "entry_fee": 3,
+     "size": 4,
+     "entries": 0,
+     "prizes": 10.8,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717549,
+     "name": "Casual CBB $2 5-Player (Night)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717550,
+     "name": "Casual CBB $2 3-Player (Night)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717553,
+     "name": "Casual CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717566,
+     "name": "Casual CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 4,
+     "entries": 0,
+     "prizes": 3.6,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717545,
+     "name": "Casual CBB $1 5-Player (Night)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 0,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717546,
+     "name": "Casual CBB $1 3-Player (Night)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717529,
+     "name": "CBB $10,600 3-Player (Night)",
+     "entry_fee": 10600,
+     "size": 3,
+     "entries": 0,
+     "prizes": 30000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717555,
+     "name": "CBB $5,300 50-50 (Night)",
+     "entry_fee": 5300,
+     "size": 4,
+     "entries": 0,
+     "prizes": 20000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717554,
+     "name": "CBB $5,300 5-Player (Night)",
+     "entry_fee": 5300,
+     "size": 5,
+     "entries": 0,
+     "prizes": 25000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717528,
+     "name": "CBB $5,300 3-Player (Night)",
+     "entry_fee": 5300,
+     "size": 3,
+     "entries": 0,
+     "prizes": 15000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717534,
+     "name": "CBB $2,120 50-50 (Night)",
+     "entry_fee": 2120,
+     "size": 4,
+     "entries": 0,
+     "prizes": 8000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717556,
+     "name": "CBB $2,120 5-Player (Night)",
+     "entry_fee": 2120,
+     "size": 5,
+     "entries": 0,
+     "prizes": 10000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717535,
+     "name": "CBB $2,120 3-Player (Night)",
+     "entry_fee": 2120,
+     "size": 3,
+     "entries": 0,
+     "prizes": 6000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717508,
+     "name": "CBB $1,060 50-50 (Night)",
+     "entry_fee": 1060,
+     "size": 4,
+     "entries": 0,
+     "prizes": 4000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717536,
+     "name": "CBB $1,060 5-Player (Night)",
+     "entry_fee": 1060,
+     "size": 5,
+     "entries": 0,
+     "prizes": 5000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717500,
+     "name": "CBB $1,060 3-Player (Night)",
+     "entry_fee": 1060,
+     "size": 3,
+     "entries": 0,
+     "prizes": 3000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717509,
+     "name": "CBB $530 50-50 (Night)",
+     "entry_fee": 530,
+     "size": 4,
+     "entries": 0,
+     "prizes": 2000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717557,
+     "name": "CBB $530 5-Player (Night)",
+     "entry_fee": 530,
+     "size": 5,
+     "entries": 0,
+     "prizes": 2500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717495,
+     "name": "CBB $530 3-Player (Night)",
+     "entry_fee": 530,
+     "size": 3,
+     "entries": 0,
+     "prizes": 1500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717537,
+     "name": "CBB $270 50-50 (Night)",
+     "entry_fee": 270,
+     "size": 4,
+     "entries": 0,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717558,
+     "name": "CBB $270 5-Player (Night)",
+     "entry_fee": 270,
+     "size": 5,
+     "entries": 0,
+     "prizes": 1250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198718643,
+     "name": "CBB $270 3-Player (Night)",
+     "entry_fee": 270,
+     "size": 3,
+     "entries": 0,
+     "prizes": 750.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717502,
+     "name": "CBB $215 50-50 (Night)",
+     "entry_fee": 215,
+     "size": 4,
+     "entries": 0,
+     "prizes": 800.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198718640,
+     "name": "CBB $215 3-Player (Night)",
+     "entry_fee": 215,
+     "size": 3,
+     "entries": 0,
+     "prizes": 600.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717539,
+     "name": "CBB $162 50-50 (Night)",
+     "entry_fee": 162,
+     "size": 4,
+     "entries": 0,
+     "prizes": 600.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198718641,
+     "name": "CBB $162 3-Player (Night)",
+     "entry_fee": 162,
+     "size": 3,
+     "entries": 0,
+     "prizes": 450.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717501,
+     "name": "CBB $109 50-50 (Night)",
+     "entry_fee": 109,
+     "size": 4,
+     "entries": 0,
+     "prizes": 400.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717512,
+     "name": "CBB $109 5-Player (Night)",
+     "entry_fee": 109,
+     "size": 5,
+     "entries": 0,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198718638,
+     "name": "CBB $109 3-Player (Night)",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 0,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717511,
+     "name": "CBB $50 50-50 (Night)",
+     "entry_fee": 50,
+     "size": 4,
+     "entries": 0,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717590,
+     "name": "CBB $50 5-Player (Night)",
+     "entry_fee": 50,
+     "size": 5,
+     "entries": 0,
+     "prizes": 225.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717497,
+     "name": "CBB $50 3-Player (Night)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 0,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717499,
+     "name": "CBB $50 3-Player (Night)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 0,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198718639,
+     "name": "CBB $50 3-Player (Night)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 0,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717563,
+     "name": "CBB $50 Double Up (Night)",
+     "entry_fee": 50,
+     "size": 22,
+     "entries": 0,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717562,
+     "name": "CBB $50 Double Up (Night)",
+     "entry_fee": 50,
+     "size": 11,
+     "entries": 0,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717561,
+     "name": "CBB $25 Double Up (Night)",
+     "entry_fee": 25,
+     "size": 22,
+     "entries": 0,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717560,
+     "name": "CBB $25 Double Up (Night)",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 0,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717505,
+     "name": "CBB $20 50-50 (Night)",
+     "entry_fee": 20,
+     "size": 10,
+     "entries": 0,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717533,
+     "name": "CBB $20 50-50 (Night)",
+     "entry_fee": 20,
+     "size": 4,
+     "entries": 0,
+     "prizes": 72.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717525,
+     "name": "CBB $20 5-Player (Night)",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717526,
+     "name": "CBB $20 5-Player (Night)",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717527,
+     "name": "CBB $20 5-Player (Night)",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717493,
+     "name": "CBB $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717494,
+     "name": "CBB $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198718636,
+     "name": "CBB $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717504,
+     "name": "CBB $10 50-50 (Night)",
+     "entry_fee": 10,
+     "size": 10,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717582,
+     "name": "CBB $10 50-50 (Night)",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717583,
+     "name": "CBB $10 50-50 (Night)",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717522,
+     "name": "CBB $10 5-Player (Night)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717523,
+     "name": "CBB $10 5-Player (Night)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717524,
+     "name": "CBB $10 5-Player (Night)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717490,
+     "name": "CBB $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717491,
+     "name": "CBB $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198718635,
+     "name": "CBB $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717559,
+     "name": "CBB $10 Double Up (Night)",
+     "entry_fee": 10,
+     "size": 11,
+     "entries": 0,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717503,
+     "name": "CBB $5 50-50 (Night)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717584,
+     "name": "CBB $5 50-50 (Night)",
+     "entry_fee": 5,
+     "size": 4,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717585,
+     "name": "CBB $5 50-50 (Night)",
+     "entry_fee": 5,
+     "size": 4,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717519,
+     "name": "CBB $5 5-Player (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717520,
+     "name": "CBB $5 5-Player (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717521,
+     "name": "CBB $5 5-Player (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717487,
+     "name": "CBB $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717488,
+     "name": "CBB $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198718634,
+     "name": "CBB $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717507,
+     "name": "CBB $2 50-50 (Night)",
+     "entry_fee": 2,
+     "size": 20,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717532,
+     "name": "CBB $2 50-50 (Night)",
+     "entry_fee": 2,
+     "size": 10,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717588,
+     "name": "CBB $2 50-50 (Night)",
+     "entry_fee": 2,
+     "size": 4,
+     "entries": 0,
+     "prizes": 7.2,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717589,
+     "name": "CBB $2 50-50 (Night)",
+     "entry_fee": 2,
+     "size": 4,
+     "entries": 0,
+     "prizes": 7.2,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717516,
+     "name": "CBB $2 5-Player (Night)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717517,
+     "name": "CBB $2 5-Player (Night)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717518,
+     "name": "CBB $2 5-Player (Night)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717483,
+     "name": "CBB $2 3-Player (Night)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717484,
+     "name": "CBB $2 3-Player (Night)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717485,
+     "name": "CBB $2 3-Player (Night)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717506,
+     "name": "CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 20,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717530,
+     "name": "CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717531,
+     "name": "CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717586,
+     "name": "CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 4,
+     "entries": 0,
+     "prizes": 3.6,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717587,
+     "name": "CBB $1 50-50 (Night)",
+     "entry_fee": 1,
+     "size": 4,
+     "entries": 0,
+     "prizes": 3.6,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717513,
+     "name": "CBB $1 5-Player (Night)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 0,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717514,
+     "name": "CBB $1 5-Player (Night)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 0,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717515,
+     "name": "CBB $1 5-Player (Night)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 0,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717480,
+     "name": "CBB $1 3-Player (Night)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717481,
+     "name": "CBB $1 3-Player (Night)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717482,
+     "name": "CBB $1 3-Player (Night)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2.7,
+     "max_per_user": 1
+    }
+   ],
+   "contests_at": "2026-12-11T23:23:37+00:00"
   }
  ]
 }
