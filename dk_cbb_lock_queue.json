@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:27:15Z",
+ "generated_at": "2026-12-11T11:26:38Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -14,12 +14,70 @@
  },
  "counts": {
   "start_short": 0,
-  "out_played": 0,
-  "low_played": 0,
-  "rw_not_listed": 0
+  "out_played": 1,
+  "low_played": 2,
+  "rw_not_listed": 1
  },
  "pending": [
-  "2026-12-10_157975"
+  "2026-12-11_157993"
  ],
- "slates": []
+ "slates": [
+  {
+   "slate": "2026-12-10_157975",
+   "date": "2026-12-10",
+   "players": [
+    {
+     "dk_id": "45279717",
+     "player": "Cam Manyawu",
+     "team": "IOWA",
+     "proj": {
+      "US": 4.6,
+      "GJ": 8.0,
+      "RW": 8.0
+     },
+     "actual": 21.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45279793",
+     "player": "Haki Muhammad II",
+     "team": "SELA",
+     "proj": {
+      "US": 1.0,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      },
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  }
+ ]
 }
