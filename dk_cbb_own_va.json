@@ -1,5 +1,5 @@
 {
- "about": "VA ownership coefficients (battle-royale-research scripts/dk_own_va.py): coefficients only, no player numbers. The DK page applies them to the raw field ownership with Gajewski's value from the file loaded in the browser. current is frozen at the 12-09 set (the owner, 2026-12-09); later nightly fits are in history, recorded only (live: false).",
+ "about": "VA ownership coefficients (battle-royale-research scripts/dk_own_va.py): coefficients only, no player numbers. The DK page applies them to the raw field ownership with Gajewski's value from the file loaded in the browser. current is frozen at the 12-09 set (the owner, 2026-12-09); later nightly fits are in history, recorded only (live: false). fv: the field's-view set (FV_COEF), used by the page only on a slate whose field file has params.fv.on.",
  "current": {
   "c0": -34.81728327986356,
   "b": {
@@ -511,5 +511,25 @@
    "fitted_at": "2026-12-11T16:28:13Z",
    "live": false
   }
- ]
+ ],
+ "fv": {
+  "c0": -26.704,
+  "b": {
+   "chalk_team": 0.498,
+   "big": 4.124,
+   "val_gj": 5.219,
+   "ou_c": 0.1318
+  },
+  "from": 10,
+  "chalk": 15,
+  "big_pts": 10.0,
+  "layers": {
+   "gap": false,
+   "outlier": true,
+   "keep": 0.4,
+   "floor_from": 3.0,
+   "floor_coef": 1.5
+  },
+  "version": "own-2026-12-12-field-view"
+ }
 }
