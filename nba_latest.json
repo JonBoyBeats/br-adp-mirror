@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:23:24Z",
+ "generated_at": "2026-12-12T01:23:26Z",
  "baseline_cutoff": "2026-12-11T17:00:00Z",
  "slates": [
   {
@@ -8,7 +8,7 @@
    "slate_id": "183e8ad8-94b8-4cc7-b80c-e9d79c92c5cb",
    "title": "Sat Main Slate",
    "cutoff": "2026-12-12T23:52:00Z",
-   "snapshot_utc": "2026-12-12T002300Z",
+   "snapshot_utc": "2026-12-12T012302Z",
    "players": [],
    "tagged": [
     {
@@ -379,7 +379,7 @@
      "team": "POR",
      "team_id": "0b3fe726-7730-492a-aa50-20413a5c8dae",
      "position": "PG",
-     "injury": "Questionable"
+     "injury": "Out"
     },
     {
      "appearance_id": null,
@@ -399,7 +399,7 @@
      "team": "POR",
      "team_id": "0b3fe726-7730-492a-aa50-20413a5c8dae",
      "position": "PG",
-     "injury": "Questionable"
+     "injury": "Doubtful"
     },
     {
      "appearance_id": null,
@@ -492,7 +492,27 @@
      "injury": "Out"
     }
    ],
-   "contests": [],
+   "contests": [
+    {
+     "contest_style_id": "600d4716-261c-4c4e-9c17-1771a4334696",
+     "counts": [
+      [
+       "2026-12-12T01:23Z",
+       23
+      ]
+     ],
+     "cutoff_at": "2026-12-12T23:41:00Z",
+     "description": "6 person drafts - $500 to first!",
+     "entry_count": 23,
+     "first_seen": "2026-12-12T01:23:02.288796+00:00",
+     "last_seen": "2026-12-12T01:23:02.288796+00:00",
+     "max_entries": 20,
+     "slug": "the-layup-line-12-12-2026",
+     "status": "unfilled",
+     "title": "The Layup Line",
+     "id": "b53af5fb-235a-4d2f-9571-da5084ede362"
+    }
+   ],
    "baseline": null,
    "pool": "pool/183e8ad8-94b8-4cc7-b80c-e9d79c92c5cb.json"
   }
