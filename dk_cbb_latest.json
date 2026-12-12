@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:23:27Z",
+ "generated_at": "2026-12-12T22:23:38Z",
  "slates": [
   {
    "draft_group_id": 157995,
@@ -11144,6 +11144,57 @@
    ],
    "contests": [
     {
+     "id": 198746370,
+     "name": "CBB $500 Pull Up Jumper (Night)",
+     "entry_fee": 15,
+     "size": 39,
+     "entries": 15,
+     "prizes": 500.0,
+     "max_per_user": 3,
+     "payouts": [
+      [
+       1,
+       1,
+       150.0
+      ],
+      [
+       2,
+       2,
+       80.0
+      ],
+      [
+       3,
+       3,
+       65.0
+      ],
+      [
+       4,
+       4,
+       50.0
+      ],
+      [
+       5,
+       5,
+       40.0
+      ],
+      [
+       6,
+       6,
+       35.0
+      ],
+      [
+       7,
+       7,
+       30.0
+      ],
+      [
+       8,
+       9,
+       25.0
+      ]
+     ]
+    },
+    {
      "id": 198717596,
      "name": "CBB Satellite to NFL 1-3 Ultimate Main Event [Must Fill] (Night)",
      "entry_fee": 1413,
@@ -11170,20 +11221,57 @@
      "max_per_user": 1
     },
     {
-     "id": 198717100,
-     "name": "CBB $265 Fadeaway [Single Entry] (Night)",
-     "entry_fee": 50,
-     "size": 6,
-     "entries": 4,
-     "prizes": 265.0,
-     "max_per_user": 1
+     "id": 198746371,
+     "name": "CBB $75 And-One (Night)",
+     "entry_fee": 1,
+     "size": 89,
+     "entries": 53,
+     "prizes": 75.0,
+     "max_per_user": 3,
+     "payouts": [
+      [
+       1,
+       1,
+       7.5
+      ],
+      [
+       2,
+       2,
+       6.0
+      ],
+      [
+       3,
+       4,
+       5.0
+      ],
+      [
+       5,
+       7,
+       4.0
+      ],
+      [
+       8,
+       10,
+       3.0
+      ],
+      [
+       11,
+       15,
+       2.5
+      ],
+      [
+       16,
+       24,
+       2.0
+      ]
+     ]
     },
     {
      "id": 198717564,
      "name": "CBB $267 Winner Take All [$1K to 1st, Must Fill] (Night)",
      "entry_fee": 267,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 1000.0,
      "max_per_user": 1
     },
@@ -11286,7 +11374,7 @@
      "name": "CBB Satellite to NHL 2-19 $5 Poke Check (Night)",
      "entry_fee": 0.25,
      "size": 23,
-     "entries": 12,
+     "entries": 17,
      "prizes": 5.0,
      "max_per_user": 1,
      "payouts": [
@@ -11299,29 +11387,11 @@
      "tickets": true
     },
     {
-     "id": 198717223,
-     "name": "CBB $5 Double Up (Night)",
-     "entry_fee": 5,
-     "size": 23,
-     "entries": 20,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198745363,
-     "name": "CBB $1 Double Up (Night)",
-     "entry_fee": 1,
-     "size": 23,
-     "entries": 10,
-     "prizes": 20.0,
-     "max_per_user": 1
-    },
-    {
      "id": 198728832,
      "name": "CBB FREE 200-Player (Night)",
      "entry_fee": 0,
      "size": 200,
-     "entries": 36,
+     "entries": 40,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -11367,8 +11437,17 @@
      "name": "CBB $50 3-Player (Night)",
      "entry_fee": 50,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198717560,
+     "name": "CBB $25 Double Up (Night)",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 1,
+     "prizes": 250.0,
      "max_per_user": 1
     },
     {
@@ -11381,16 +11460,42 @@
      "max_per_user": 1
     },
     {
-     "id": 198717489,
-     "name": "CBB $10 3-Player (Night)",
+     "id": 198746356,
+     "name": "CBB $10 20-Player (Top 3 Win) (Night)",
      "entry_fee": 10,
-     "size": 3,
-     "entries": 2,
-     "prizes": 27.0,
+     "size": 20,
+     "entries": 1,
+     "prizes": 180.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       90.0
+      ],
+      [
+       2,
+       2,
+       54.0
+      ],
+      [
+       3,
+       3,
+       36.0
+      ]
+     ]
+    },
+    {
+     "id": 198717503,
+     "name": "CBB $5 50-50 (Night)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 1,
+     "prizes": 45.0,
      "max_per_user": 1
     },
     {
-     "id": 198717486,
+     "id": 198717488,
      "name": "CBB $5 3-Player (Night)",
      "entry_fee": 5,
      "size": 3,
@@ -11417,6 +11522,15 @@
      "max_per_user": 1
     },
     {
+     "id": 198717518,
+     "name": "CBB $2 5-Player (Night)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
      "id": 198717485,
      "name": "CBB $2 3-Player (Night)",
      "entry_fee": 2,
@@ -11430,7 +11544,7 @@
      "name": "CBB $1 50-50 (Night)",
      "entry_fee": 1,
      "size": 20,
-     "entries": 1,
+     "entries": 2,
      "prizes": 18.0,
      "max_per_user": 1
     },
@@ -11444,29 +11558,11 @@
      "max_per_user": 1
     },
     {
-     "id": 198726852,
-     "name": "CBB $1 6-Player (Winner Takes All) (Night)",
-     "entry_fee": 1,
-     "size": 6,
-     "entries": 4,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
      "id": 198717513,
      "name": "CBB $1 5-Player (Night)",
      "entry_fee": 1,
      "size": 5,
-     "entries": 1,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198717514,
-     "name": "CBB $1 5-Player (Night)",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 4,
+     "entries": 2,
      "prizes": 4.5,
      "max_per_user": 1
     },
@@ -12002,6 +12098,15 @@
      "max_per_user": 1
     },
     {
+     "id": 198746549,
+     "name": "CBB $50 3-Player (Night)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 0,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
      "id": 198717563,
      "name": "CBB $50 Double Up (Night)",
      "entry_fee": 50,
@@ -12029,7 +12134,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198717560,
+     "id": 198746410,
      "name": "CBB $25 Double Up (Night)",
      "entry_fee": 25,
      "size": 11,
@@ -12200,7 +12305,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198717503,
+     "id": 198747140,
      "name": "CBB $5 50-50 (Night)",
      "entry_fee": 5,
      "size": 10,
@@ -12263,7 +12368,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198717488,
+     "id": 198718634,
      "name": "CBB $5 3-Player (Night)",
      "entry_fee": 5,
      "size": 3,
@@ -12272,7 +12377,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198718634,
+     "id": 198746308,
      "name": "CBB $5 3-Player (Night)",
      "entry_fee": 5,
      "size": 3,
@@ -12335,7 +12440,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198717518,
+     "id": 198747063,
      "name": "CBB $2 5-Player (Night)",
      "entry_fee": 2,
      "size": 5,
@@ -12468,6 +12573,76 @@
      "entries": 0,
      "prizes": 2.7,
      "max_per_user": 1
+    },
+    {
+     "id": 198717100,
+     "name": "CBB $265 Fadeaway [Single Entry] (Night)",
+     "entry_fee": 50,
+     "size": 6,
+     "entries": 6,
+     "prizes": 265.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198717223,
+     "name": "CBB $5 Double Up (Night)",
+     "entry_fee": 5,
+     "size": 23,
+     "entries": 23,
+     "prizes": 100.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198745363,
+     "name": "CBB $1 Double Up (Night)",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 23,
+     "prizes": 20.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198717489,
+     "name": "CBB $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 3,
+     "prizes": 27.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198717486,
+     "name": "CBB $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 3,
+     "prizes": 13.5,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198726852,
+     "name": "CBB $1 6-Player (Winner Takes All) (Night)",
+     "entry_fee": 1,
+     "size": 6,
+     "entries": 6,
+     "prizes": 5.4,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198717514,
+     "name": "CBB $1 5-Player (Night)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 5,
+     "prizes": 4.5,
+     "max_per_user": 1,
+     "full": true
     },
     {
      "id": 198717102,
@@ -12970,7 +13145,7 @@
      "full": true
     }
    ],
-   "contests_at": "2026-12-12T21:23:27+00:00"
+   "contests_at": "2026-12-12T22:23:38+00:00"
   },
   {
    "draft_group_id": 157999,
@@ -14189,7 +14364,7 @@
      "name": "CBB $1.5K Pull Up Jumper",
      "entry_fee": 15,
      "size": 117,
-     "entries": 7,
+     "entries": 11,
      "prizes": 1500.0,
      "max_per_user": 3,
      "payouts": [
@@ -14255,7 +14430,7 @@
      "name": "CBB $600 And-One",
      "entry_fee": 1,
      "size": 713,
-     "entries": 51,
+     "entries": 73,
      "prizes": 600.0,
      "max_per_user": 20,
      "payouts": [
@@ -14357,7 +14532,7 @@
      "name": "CBB $250 High Five [Single Entry]",
      "entry_fee": 5,
      "size": 59,
-     "entries": 6,
+     "entries": 7,
      "prizes": 250.0,
      "max_per_user": 1,
      "payouts": [
@@ -14557,7 +14732,7 @@
      "name": "CBB $100 Quarter Jukebox [Just $0.25!]",
      "entry_fee": 0.25,
      "size": 475,
-     "entries": 38,
+     "entries": 41,
      "prizes": 100.0,
      "max_per_user": 14,
      "payouts": [
@@ -14618,7 +14793,7 @@
      "name": "CBB $50 Dime Time [Just $0.10!]",
      "entry_fee": 0.1,
      "size": 594,
-     "entries": 62,
+     "entries": 76,
      "prizes": 50.0,
      "max_per_user": 17,
      "payouts": [
@@ -15752,7 +15927,7 @@
      "max_per_user": 1
     }
    ],
-   "contests_at": "2026-12-12T21:23:27+00:00"
+   "contests_at": "2026-12-12T22:23:38+00:00"
   }
  ]
 }
