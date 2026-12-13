@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:25:44Z",
+ "generated_at": "2026-12-13T11:25:58Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,14 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 0,
-  "out_played": 1,
-  "low_played": 2,
-  "rw_not_listed": 1
+  "start_short": 3,
+  "out_played": 4,
+  "low_played": 14,
+  "rw_not_listed": 8
  },
  "pending": [
-  "2026-12-12_157995",
-  "2026-12-12_157997",
   "2026-12-13_157999"
  ],
  "slates": [
@@ -85,6 +83,377 @@
    "slate": "2026-12-11_157993",
    "date": "2026-12-11",
    "players": [],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-12_157995",
+   "date": "2026-12-12",
+   "players": [
+    {
+     "dk_id": "45300081",
+     "player": "Jasen Lopez",
+     "team": "FSU",
+     "proj": {
+      "US": 0.6,
+      "GJ": "no file",
+      "RW": "not listed"
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45300053",
+     "player": "Jackson McVey",
+     "team": "GT",
+     "proj": {
+      "US": 1.2,
+      "GJ": "no file",
+      "RW": "not listed"
+     },
+     "actual": 16.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45299840",
+     "player": "Kaiden Bailey",
+     "team": "GT",
+     "proj": {
+      "US": 6.4,
+      "GJ": "no file",
+      "RW": "not listed"
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45299683",
+     "player": "Kam Craft",
+     "team": "GT",
+     "proj": {
+      "US": 29.9,
+      "GJ": "no file",
+      "RW": 0.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299904",
+     "player": "Kayden Allen",
+     "team": "GT",
+     "proj": {
+      "US": 6.2,
+      "GJ": "no file",
+      "RW": 8.0
+     },
+     "actual": 16.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299558",
+     "player": "Andrej Stojakovic",
+     "team": "IL",
+     "proj": {
+      "US": 28.5,
+      "GJ": "no file",
+      "RW": 0.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299962",
+     "player": "Curtis Givens III",
+     "team": "OSU",
+     "proj": {
+      "US": 6.1,
+      "GJ": "no file",
+      "RW": 12.0
+     },
+     "actual": 25.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45300037",
+     "player": "Lee Aaliya",
+     "team": "OSU",
+     "proj": {
+      "US": 0.1,
+      "GJ": "no file",
+      "RW": 4.0
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299600",
+     "player": "Seth Trimble",
+     "team": "UL",
+     "proj": {
+      "US": 24.4,
+      "GJ": "no file",
+      "RW": 28.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-12_157997",
+   "date": "2026-12-12",
+   "players": [
+    {
+     "dk_id": "45299192",
+     "player": "Fredrick King",
+     "team": "CRE",
+     "proj": {
+      "US": 16.1,
+      "GJ": 20.0,
+      "RW": 0.0
+     },
+     "actual": 23.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299461",
+     "player": "Brandon Maclin",
+     "team": "DPU",
+     "proj": {
+      "US": 0.1,
+      "GJ": 0.0,
+      "RW": 5.0
+     },
+     "actual": 22.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      },
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299252",
+     "player": "Colin Porter",
+     "team": "MARQ",
+     "proj": {
+      "US": 12.6,
+      "GJ": 8.0,
+      "RW": 0.0
+     },
+     "actual": 18.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299319",
+     "player": "Cord Stansberry",
+     "team": "MIZZ",
+     "proj": {
+      "US": 3.0,
+      "GJ": 5.0,
+      "RW": "not listed"
+     },
+     "actual": 25.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45299278",
+     "player": "Kendyl Sanders",
+     "team": "MSST",
+     "proj": {
+      "US": 7.7,
+      "GJ": 12.0,
+      "RW": 10.0
+     },
+     "actual": 18.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299231",
+     "player": "Kaden Magwood",
+     "team": "MURR",
+     "proj": {
+      "US": 6.7,
+      "GJ": 8.0,
+      "RW": "not listed"
+     },
+     "actual": 21.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45299453",
+     "player": "Thomas Ndong",
+     "team": "STMRY",
+     "proj": {
+      "US": 2.4,
+      "GJ": 3.0,
+      "RW": "not listed"
+     },
+     "actual": 15.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45299331",
+     "player": "Tiefing Diawara",
+     "team": "USF",
+     "proj": {
+      "US": 9.0,
+      "GJ": 6.0,
+      "RW": "not listed"
+     },
+     "actual": 22.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    }
+   ],
    "sources": [
     "ours",
     "Gajewski",
