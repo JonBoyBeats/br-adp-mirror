@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:23:28Z",
+ "generated_at": "2026-12-13T07:24:44Z",
  "baseline_cutoff": "2026-12-10T02:00:00Z",
  "slates": [
   {
@@ -8,23 +8,8 @@
    "slate_id": "1aa1ef1f-b56b-4d59-b693-fe7c8b5c49c4",
    "title": "Sun Early Slate",
    "cutoff": "2026-12-13T17:52:00Z",
-   "snapshot_utc": "2026-12-13T032255Z",
+   "snapshot_utc": "2026-12-13T072311Z",
    "players": [
-    {
-     "appearance_id": "37e07d4d-7c5c-41a9-ab18-2d7170c2cbf2",
-     "player_id": "ae8f738f-a91d-4ee1-b13c-d0228fdb5016",
-     "first_name": "Jahmyr",
-     "last_name": "Gibbs",
-     "team": "DET",
-     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
-     "position": "RB",
-     "adp": 2.0,
-     "injury": "Questionable",
-     "pre_tag_adp": 1.0,
-     "pre_tag_at": "2026-12-06T172255Z",
-     "pre_tag_src": "previous slate",
-     "pre_tag_passed": 0
-    },
     {
      "appearance_id": "cd103997-ea42-4f17-a6c5-693f1284a518",
      "player_id": "4ccbad89-b2df-4502-9944-eedc4ec9060a",
@@ -33,8 +18,23 @@
      "team": "KC",
      "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
      "position": "RB",
-     "adp": 2.2,
+     "adp": 1.9,
      "injury": null
+    },
+    {
+     "appearance_id": "37e07d4d-7c5c-41a9-ab18-2d7170c2cbf2",
+     "player_id": "ae8f738f-a91d-4ee1-b13c-d0228fdb5016",
+     "first_name": "Jahmyr",
+     "last_name": "Gibbs",
+     "team": "DET",
+     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
+     "position": "RB",
+     "adp": 2.3,
+     "injury": "Questionable",
+     "pre_tag_adp": 1.0,
+     "pre_tag_at": "2026-12-06T172255Z",
+     "pre_tag_src": "previous slate",
+     "pre_tag_passed": 0
     },
     {
      "appearance_id": "daca9441-9993-4945-8624-c96a0a72272a",
@@ -44,7 +44,7 @@
      "team": "CAR",
      "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
      "position": "RB",
-     "adp": 2.7,
+     "adp": 2.9,
      "injury": null
     },
     {
@@ -66,7 +66,7 @@
      "team": "ATL",
      "team_id": "8699a914-7d44-5a36-b7a6-2063d3ea761f",
      "position": "RB",
-     "adp": 5.3,
+     "adp": 5.2,
      "injury": null
     },
     {
@@ -77,7 +77,7 @@
      "team": "CIN",
      "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
      "position": "WR",
-     "adp": 6.3,
+     "adp": 5.8,
      "injury": null
     },
     {
@@ -88,7 +88,7 @@
      "team": "TB",
      "team_id": "1a20f1da-c502-5224-9c4a-bc363174cd21",
      "position": "RB",
-     "adp": 6.6,
+     "adp": 6.9,
      "injury": null
     },
     {
@@ -99,7 +99,7 @@
      "team": "TEN",
      "team_id": "f96aa8db-21c2-5b86-b49d-7e64b4eda61d",
      "position": "WR",
-     "adp": 9.0,
+     "adp": 8.4,
      "injury": null
     },
     {
@@ -110,18 +110,7 @@
      "team": "IND",
      "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
      "position": "RB",
-     "adp": 10.6,
-     "injury": null
-    },
-    {
-     "appearance_id": "9e5a0f00-1f7d-4ab1-9c63-71d08fa0aa24",
-     "player_id": "c496a8a9-1391-4db5-9089-909053dde90d",
-     "first_name": "Caleb",
-     "last_name": "Williams",
-     "team": "CHI",
-     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
-     "position": "QB",
-     "adp": 11.9,
+     "adp": 10.2,
      "injury": null
     },
     {
@@ -132,18 +121,7 @@
      "team": "BAL",
      "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
      "position": "WR",
-     "adp": 12.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "3ec6e081-cced-490b-97f2-274d6c280eca",
-     "player_id": "121cdd7c-b594-425c-864a-365b5e653747",
-     "first_name": "Tony",
-     "last_name": "Pollard",
-     "team": "TEN",
-     "team_id": "f96aa8db-21c2-5b86-b49d-7e64b4eda61d",
-     "position": "RB",
-     "adp": 12.7,
+     "adp": 11.6,
      "injury": null
     },
     {
@@ -154,7 +132,29 @@
      "team": "PHI",
      "team_id": "de7219e5-92f1-5989-804a-68479055ba42",
      "position": "WR",
-     "adp": 12.9,
+     "adp": 12.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "9e5a0f00-1f7d-4ab1-9c63-71d08fa0aa24",
+     "player_id": "c496a8a9-1391-4db5-9089-909053dde90d",
+     "first_name": "Caleb",
+     "last_name": "Williams",
+     "team": "CHI",
+     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
+     "position": "QB",
+     "adp": 12.8,
+     "injury": null
+    },
+    {
+     "appearance_id": "3ec6e081-cced-490b-97f2-274d6c280eca",
+     "player_id": "121cdd7c-b594-425c-864a-365b5e653747",
+     "first_name": "Tony",
+     "last_name": "Pollard",
+     "team": "TEN",
+     "team_id": "f96aa8db-21c2-5b86-b49d-7e64b4eda61d",
+     "position": "RB",
+     "adp": 14.3,
      "injury": null
     },
     {
@@ -165,29 +165,7 @@
      "team": "HOU",
      "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
      "position": "WR",
-     "adp": 14.7,
-     "injury": null
-    },
-    {
-     "appearance_id": "5d56a6e0-955c-49bd-ad2a-24659bce544c",
-     "player_id": "f1766f00-503b-4b13-a5d1-cd4347423121",
-     "first_name": "Patrick",
-     "last_name": "Mahomes",
-     "team": "KC",
-     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
-     "position": "QB",
-     "adp": 16.7,
-     "injury": null
-    },
-    {
-     "appearance_id": "66ca5bbf-ef28-4af7-9780-28a2489efac5",
-     "player_id": "d4af82a6-7aea-4dd8-8d40-912051b1d2b8",
-     "first_name": "Tetairoa",
-     "last_name": "McMillan",
-     "team": "CAR",
-     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
-     "position": "WR",
-     "adp": 18.0,
+     "adp": 14.4,
      "injury": null
     },
     {
@@ -198,18 +176,29 @@
      "team": "CIN",
      "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
      "position": "WR",
-     "adp": 18.0,
+     "adp": 17.2,
      "injury": null
     },
     {
-     "appearance_id": "3ba93b00-f930-4c4d-a3b8-38a72450d974",
-     "player_id": "df2846af-31b4-4939-b773-8b58def0fc58",
-     "first_name": "Sam",
-     "last_name": "LaPorta",
-     "team": "DET",
-     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
-     "position": "TE",
-     "adp": 18.6,
+     "appearance_id": "5d56a6e0-955c-49bd-ad2a-24659bce544c",
+     "player_id": "f1766f00-503b-4b13-a5d1-cd4347423121",
+     "first_name": "Patrick",
+     "last_name": "Mahomes",
+     "team": "KC",
+     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
+     "position": "QB",
+     "adp": 17.7,
+     "injury": null
+    },
+    {
+     "appearance_id": "66ca5bbf-ef28-4af7-9780-28a2489efac5",
+     "player_id": "d4af82a6-7aea-4dd8-8d40-912051b1d2b8",
+     "first_name": "Tetairoa",
+     "last_name": "McMillan",
+     "team": "CAR",
+     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
+     "position": "WR",
+     "adp": 18.3,
      "injury": null
     },
     {
@@ -220,7 +209,7 @@
      "team": "DEN",
      "team_id": "7b3b21be-a209-5dee-a3f7-3fae61f52a1e",
      "position": "RB",
-     "adp": 19.3,
+     "adp": 18.7,
      "injury": null
     },
     {
@@ -231,7 +220,18 @@
      "team": "KC",
      "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
      "position": "TE",
-     "adp": 19.5,
+     "adp": 19.2,
+     "injury": null
+    },
+    {
+     "appearance_id": "3ba93b00-f930-4c4d-a3b8-38a72450d974",
+     "player_id": "df2846af-31b4-4939-b773-8b58def0fc58",
+     "first_name": "Sam",
+     "last_name": "LaPorta",
+     "team": "DET",
+     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
+     "position": "TE",
+     "adp": 20.0,
      "injury": null
     },
     {
@@ -242,7 +242,7 @@
      "team": "DET",
      "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
      "position": "QB",
-     "adp": 19.7,
+     "adp": 20.6,
      "injury": null
     },
     {
@@ -253,40 +253,7 @@
      "team": "CHI",
      "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
      "position": "WR",
-     "adp": 22.4,
-     "injury": null
-    },
-    {
-     "appearance_id": "5fc6ddc7-7c41-41d5-8242-184f2cce1073",
-     "player_id": "a0fa2a74-640b-4cc1-a5d8-841ab9557fe0",
-     "first_name": "Joe",
-     "last_name": "Burrow",
-     "team": "CIN",
-     "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
-     "position": "QB",
-     "adp": 24.4,
-     "injury": null
-    },
-    {
-     "appearance_id": "156991ea-6f34-444d-9c3e-a7001fc5030a",
-     "player_id": "45cb8445-7d55-49b1-915d-23f631d8b760",
-     "first_name": "Luther",
-     "last_name": "Burden",
-     "team": "CHI",
-     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
-     "position": "WR",
-     "adp": 25.5,
-     "injury": null
-    },
-    {
-     "appearance_id": "d8ae536b-f089-43eb-97a2-6440b1e098a1",
-     "player_id": "991d546e-1d68-4cc6-977e-62286356f087",
-     "first_name": "Jameson",
-     "last_name": "Williams",
-     "team": "DET",
-     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
-     "position": "WR",
-     "adp": 26.0,
+     "adp": 22.2,
      "injury": null
     },
     {
@@ -297,18 +264,40 @@
      "team": "CLE",
      "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
      "position": "TE",
-     "adp": 26.4,
+     "adp": 24.5,
      "injury": null
     },
     {
-     "appearance_id": "9c3781fa-afc8-4c9f-a896-ace57fd2c42b",
-     "player_id": "59614625-f243-4cb9-8038-146619f12e70",
-     "first_name": "C.J.",
-     "last_name": "Stroud",
-     "team": "HOU",
-     "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
+     "appearance_id": "5fc6ddc7-7c41-41d5-8242-184f2cce1073",
+     "player_id": "a0fa2a74-640b-4cc1-a5d8-841ab9557fe0",
+     "first_name": "Joe",
+     "last_name": "Burrow",
+     "team": "CIN",
+     "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
      "position": "QB",
-     "adp": 27.4,
+     "adp": 24.6,
+     "injury": null
+    },
+    {
+     "appearance_id": "156991ea-6f34-444d-9c3e-a7001fc5030a",
+     "player_id": "45cb8445-7d55-49b1-915d-23f631d8b760",
+     "first_name": "Luther",
+     "last_name": "Burden",
+     "team": "CHI",
+     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
+     "position": "WR",
+     "adp": 25.1,
+     "injury": null
+    },
+    {
+     "appearance_id": "d8ae536b-f089-43eb-97a2-6440b1e098a1",
+     "player_id": "991d546e-1d68-4cc6-977e-62286356f087",
+     "first_name": "Jameson",
+     "last_name": "Williams",
+     "team": "DET",
+     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
+     "position": "WR",
+     "adp": 25.3,
      "injury": null
     },
     {
@@ -319,18 +308,7 @@
      "team": "PHI",
      "team_id": "de7219e5-92f1-5989-804a-68479055ba42",
      "position": "RB",
-     "adp": 27.7,
-     "injury": null
-    },
-    {
-     "appearance_id": "74ecd0d4-67a5-481d-b222-ddecc7becf58",
-     "player_id": "e9fdd9a9-7652-4f39-b790-071e2839f862",
-     "first_name": "Derrick",
-     "last_name": "Henry",
-     "team": "BAL",
-     "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
-     "position": "RB",
-     "adp": 30.0,
+     "adp": 27.2,
      "injury": null
     },
     {
@@ -341,23 +319,30 @@
      "team": "IND",
      "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
      "position": "TE",
-     "adp": 30.6,
+     "adp": 29.6,
      "injury": null
     },
     {
-     "appearance_id": "c825d4db-cccd-4750-82b7-4986900baba2",
-     "player_id": "81ab025b-6000-4620-b4a8-db6c18b98a7c",
-     "first_name": "D'Andre",
-     "last_name": "Swift",
-     "team": "CHI",
-     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
+     "appearance_id": "9c3781fa-afc8-4c9f-a896-ace57fd2c42b",
+     "player_id": "59614625-f243-4cb9-8038-146619f12e70",
+     "first_name": "C.J.",
+     "last_name": "Stroud",
+     "team": "HOU",
+     "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
+     "position": "QB",
+     "adp": 29.6,
+     "injury": null
+    },
+    {
+     "appearance_id": "74ecd0d4-67a5-481d-b222-ddecc7becf58",
+     "player_id": "e9fdd9a9-7652-4f39-b790-071e2839f862",
+     "first_name": "Derrick",
+     "last_name": "Henry",
+     "team": "BAL",
+     "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
      "position": "RB",
-     "adp": 31.2,
-     "injury": "Questionable",
-     "pre_tag_adp": 21.2,
-     "pre_tag_at": "2026-12-11T182251Z",
-     "pre_tag_src": "this slate",
-     "pre_tag_passed": null
+     "adp": 30.6,
+     "injury": null
     },
     {
      "appearance_id": "77814ce2-c558-4ef7-8fc2-486c27c37377",
@@ -367,7 +352,7 @@
      "team": "ATL",
      "team_id": "8699a914-7d44-5a36-b7a6-2063d3ea761f",
      "position": "WR",
-     "adp": 31.6,
+     "adp": 30.6,
      "injury": null
     },
     {
@@ -378,7 +363,7 @@
      "team": "TEN",
      "team_id": "f96aa8db-21c2-5b86-b49d-7e64b4eda61d",
      "position": "QB",
-     "adp": 32.3,
+     "adp": 32.0,
      "injury": null
     },
     {
@@ -389,7 +374,18 @@
      "team": "NO",
      "team_id": "530518ed-91db-57c4-9077-27cc0dd9a293",
      "position": "WR",
-     "adp": 33.0,
+     "adp": 32.4,
+     "injury": null
+    },
+    {
+     "appearance_id": "3149e756-5d5e-4de9-b9fd-10ae96cfca53",
+     "player_id": "74718924-044a-4783-b786-4ed943de66cb",
+     "first_name": "KC",
+     "last_name": "Concepcion",
+     "team": "CLE",
+     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
+     "position": "WR",
+     "adp": 33.4,
      "injury": null
     },
     {
@@ -400,7 +396,7 @@
      "team": "WAS",
      "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
      "position": "TE",
-     "adp": 33.4,
+     "adp": 33.5,
      "injury": null
     },
     {
@@ -415,61 +411,17 @@
      "injury": null
     },
     {
-     "appearance_id": "3149e756-5d5e-4de9-b9fd-10ae96cfca53",
-     "player_id": "74718924-044a-4783-b786-4ed943de66cb",
-     "first_name": "KC",
-     "last_name": "Concepcion",
-     "team": "CLE",
-     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
-     "position": "WR",
-     "adp": 33.8,
-     "injury": null
-    },
-    {
-     "appearance_id": "8309a5ec-4614-4c19-87a4-5db89088a095",
-     "player_id": "87b71b64-5182-4dbf-a04d-10b3a68ec2a6",
-     "first_name": "Rashee",
-     "last_name": "Rice",
-     "team": "KC",
-     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
-     "position": "WR",
-     "adp": 34.3,
-     "injury": null
-    },
-    {
-     "appearance_id": "72c4e892-aefd-4b18-92cf-4544180d0968",
-     "player_id": "818c7c7e-8c31-4b4b-b204-6dac4097ddde",
-     "first_name": "Dylan",
-     "last_name": "Sampson",
-     "team": "CLE",
-     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
+     "appearance_id": "c825d4db-cccd-4750-82b7-4986900baba2",
+     "player_id": "81ab025b-6000-4620-b4a8-db6c18b98a7c",
+     "first_name": "D'Andre",
+     "last_name": "Swift",
+     "team": "CHI",
+     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
      "position": "RB",
-     "adp": 34.4,
-     "injury": null
-    },
-    {
-     "appearance_id": "09912685-82ac-4afa-9aad-f7aa0f0de4db",
-     "player_id": "1edbae01-fd1f-408a-8b46-7365d293ee71",
-     "first_name": "Josh",
-     "last_name": "Downs",
-     "team": "KC",
-     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
-     "position": "WR",
-     "adp": 34.5,
-     "injury": null
-    },
-    {
-     "appearance_id": "5c05c9c1-1dd8-486f-9677-1e7bb1fa553d",
-     "player_id": "a843724e-65ce-429f-8ca8-0c3107a64c47",
-     "first_name": "Darren",
-     "last_name": "Waller",
-     "team": "CAR",
-     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
-     "position": "TE",
-     "adp": 35.2,
+     "adp": 34.1,
      "injury": "Questionable",
-     "pre_tag_adp": 35.6,
-     "pre_tag_at": "2026-12-09T192256Z",
+     "pre_tag_adp": 21.2,
+     "pre_tag_at": "2026-12-11T182251Z",
      "pre_tag_src": "this slate",
      "pre_tag_passed": null
     },
@@ -481,29 +433,51 @@
      "team": "CAR",
      "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
      "position": "QB",
-     "adp": 35.3,
+     "adp": 34.2,
      "injury": null
     },
     {
-     "appearance_id": "8c6dc434-f390-45e2-8870-0ceb4c45d794",
-     "player_id": "5a3633f7-36fb-425a-aaed-15fd24ecc5b0",
-     "first_name": "Jalen",
-     "last_name": "Coker",
-     "team": "CAR",
-     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
+     "appearance_id": "09912685-82ac-4afa-9aad-f7aa0f0de4db",
+     "player_id": "1edbae01-fd1f-408a-8b46-7365d293ee71",
+     "first_name": "Josh",
+     "last_name": "Downs",
+     "team": "KC",
+     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
      "position": "WR",
-     "adp": 35.4,
+     "adp": 34.6,
      "injury": null
     },
     {
-     "appearance_id": "e3ee0750-3b69-47a5-9155-11cf178c93f0",
-     "player_id": "98f32b6f-5f4a-45d6-bc4e-88b81edc0850",
-     "first_name": "Pat",
-     "last_name": "Bryant",
-     "team": "DEN",
-     "team_id": "7b3b21be-a209-5dee-a3f7-3fae61f52a1e",
+     "appearance_id": "72c4e892-aefd-4b18-92cf-4544180d0968",
+     "player_id": "818c7c7e-8c31-4b4b-b204-6dac4097ddde",
+     "first_name": "Dylan",
+     "last_name": "Sampson",
+     "team": "CLE",
+     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
+     "position": "RB",
+     "adp": 34.9,
+     "injury": null
+    },
+    {
+     "appearance_id": "8d77ce94-897a-4fa3-83db-31234c745c82",
+     "player_id": "2475b4f9-d810-400a-b463-41b80c7cbd23",
+     "first_name": "Shedeur",
+     "last_name": "Sanders",
+     "team": "CLE",
+     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
+     "position": "QB",
+     "adp": 35.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "8309a5ec-4614-4c19-87a4-5db89088a095",
+     "player_id": "87b71b64-5182-4dbf-a04d-10b3a68ec2a6",
+     "first_name": "Rashee",
+     "last_name": "Rice",
+     "team": "KC",
+     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
      "position": "WR",
-     "adp": 35.5,
+     "adp": 35.1,
      "injury": null
     },
     {
@@ -514,34 +488,67 @@
      "team": "CIN",
      "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
      "position": "TE",
-     "adp": 35.5,
+     "adp": 35.3,
      "injury": null
     },
     {
-     "appearance_id": "4099ca94-fc03-4408-9cbb-029e84a46972",
-     "player_id": "63729550-4edb-4bb9-8a4f-2fa66c107b31",
-     "first_name": "Garrett",
-     "last_name": "Wilson",
-     "team": "NYJ",
-     "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74",
-     "position": "WR",
-     "adp": 35.5,
-     "injury": null
-    },
-    {
-     "appearance_id": "d39ef91f-09bc-4d9d-b77e-4a6727122384",
-     "player_id": "2e423f4b-b5a8-4564-bd49-8e4295a94364",
-     "first_name": "Kyle",
-     "last_name": "Pitts",
-     "team": "ATL",
-     "team_id": "8699a914-7d44-5a36-b7a6-2063d3ea761f",
+     "appearance_id": "5c05c9c1-1dd8-486f-9677-1e7bb1fa553d",
+     "player_id": "a843724e-65ce-429f-8ca8-0c3107a64c47",
+     "first_name": "Darren",
+     "last_name": "Waller",
+     "team": "CAR",
+     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
      "position": "TE",
-     "adp": 35.7,
+     "adp": 35.4,
      "injury": "Questionable",
-     "pre_tag_adp": 35.2,
-     "pre_tag_at": "2026-12-06T172255Z",
-     "pre_tag_src": "previous slate",
-     "pre_tag_passed": 11
+     "pre_tag_adp": 35.6,
+     "pre_tag_at": "2026-12-09T192256Z",
+     "pre_tag_src": "this slate",
+     "pre_tag_passed": null
+    },
+    {
+     "appearance_id": "c9c887f5-6a83-46e9-85e2-2b8fe60f9ede",
+     "player_id": "fd3dce46-3c38-4ad4-bfc1-b72fad7ef755",
+     "first_name": "Cade",
+     "last_name": "Otton",
+     "team": "TB",
+     "team_id": "1a20f1da-c502-5224-9c4a-bc363174cd21",
+     "position": "TE",
+     "adp": 35.4,
+     "injury": null
+    },
+    {
+     "appearance_id": "9c832e4a-c3ef-43dd-a669-22e91696fab4",
+     "player_id": "0e487aba-7a3e-4c33-a217-7b8214164f68",
+     "first_name": "Denzel",
+     "last_name": "Boston",
+     "team": "CLE",
+     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
+     "position": "WR",
+     "adp": 35.6,
+     "injury": null
+    },
+    {
+     "appearance_id": "8c6dc434-f390-45e2-8870-0ceb4c45d794",
+     "player_id": "5a3633f7-36fb-425a-aaed-15fd24ecc5b0",
+     "first_name": "Jalen",
+     "last_name": "Coker",
+     "team": "CAR",
+     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
+     "position": "WR",
+     "adp": 35.6,
+     "injury": null
+    },
+    {
+     "appearance_id": "e3ee0750-3b69-47a5-9155-11cf178c93f0",
+     "player_id": "98f32b6f-5f4a-45d6-bc4e-88b81edc0850",
+     "first_name": "Pat",
+     "last_name": "Bryant",
+     "team": "DEN",
+     "team_id": "7b3b21be-a209-5dee-a3f7-3fae61f52a1e",
+     "position": "WR",
+     "adp": 35.6,
+     "injury": null
     },
     {
      "appearance_id": "9f309575-4304-4afa-994b-362b609c64d8",
@@ -555,24 +562,24 @@
      "injury": null
     },
     {
-     "appearance_id": "8d77ce94-897a-4fa3-83db-31234c745c82",
-     "player_id": "2475b4f9-d810-400a-b463-41b80c7cbd23",
-     "first_name": "Shedeur",
-     "last_name": "Sanders",
-     "team": "CLE",
-     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
-     "position": "QB",
+     "appearance_id": "5539b510-b456-4a48-9d90-1af8a81e204a",
+     "player_id": "25ea41e7-0529-48c6-ba65-7648bb7f9ed2",
+     "first_name": "Stefon",
+     "last_name": "Diggs",
+     "team": "WAS",
+     "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
+     "position": "WR",
      "adp": 35.8,
      "injury": null
     },
     {
-     "appearance_id": "c9c887f5-6a83-46e9-85e2-2b8fe60f9ede",
-     "player_id": "fd3dce46-3c38-4ad4-bfc1-b72fad7ef755",
-     "first_name": "Cade",
-     "last_name": "Otton",
-     "team": "TB",
-     "team_id": "1a20f1da-c502-5224-9c4a-bc363174cd21",
-     "position": "TE",
+     "appearance_id": "626aad5d-fb99-4968-aa71-138d2d98bf56",
+     "player_id": "efa72299-559b-4b2c-99e2-bf8ade2d28de",
+     "first_name": "Jayden",
+     "last_name": "Daniels",
+     "team": "WAS",
+     "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
+     "position": "QB",
      "adp": 35.8,
      "injury": null
     },
@@ -584,17 +591,28 @@
      "team": "NYJ",
      "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74",
      "position": "RB",
+     "adp": 35.8,
+     "injury": null
+    },
+    {
+     "appearance_id": "75a99fc3-357d-40ca-8b02-bef917af8f31",
+     "player_id": "65f31977-db08-47a5-818f-ae5c9365bcfa",
+     "first_name": "Mark",
+     "last_name": "Andrews",
+     "team": "BAL",
+     "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
+     "position": "TE",
      "adp": 35.9,
      "injury": null
     },
     {
-     "appearance_id": "5539b510-b456-4a48-9d90-1af8a81e204a",
-     "player_id": "25ea41e7-0529-48c6-ba65-7648bb7f9ed2",
-     "first_name": "Stefon",
-     "last_name": "Diggs",
-     "team": "WAS",
-     "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
-     "position": "WR",
+     "appearance_id": "a99daf7f-7535-437d-a1cc-291419ed9bb2",
+     "player_id": "2deeea66-db9c-437b-b599-b02ef161300a",
+     "first_name": "Woody",
+     "last_name": "Marks",
+     "team": "HOU",
+     "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
+     "position": "RB",
      "adp": 35.9,
      "injury": null
     },
@@ -621,6 +639,39 @@
      "injury": null
     },
     {
+     "appearance_id": "ac4bb0e3-6e0f-4ac9-a95b-61d753771330",
+     "player_id": "7fb56078-28d6-4b57-bd5a-866abdaed3dc",
+     "first_name": "Jacory",
+     "last_name": "Croskey-Merritt",
+     "team": "WAS",
+     "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
+     "position": "RB",
+     "adp": 35.9,
+     "injury": null
+    },
+    {
+     "appearance_id": "7265f850-1cc8-4d7d-a6db-9091e240935d",
+     "player_id": "e861f743-837a-47dd-a2a9-de23d4e7e363",
+     "first_name": "Dalton",
+     "last_name": "Schultz",
+     "team": "HOU",
+     "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
+     "position": "TE",
+     "adp": 35.9,
+     "injury": null
+    },
+    {
+     "appearance_id": "f63349d0-769e-4eb1-bb55-3ce1af97d3c9",
+     "player_id": "d151802e-d9d3-4a79-ba11-e50f25fcf6f8",
+     "first_name": "Sione",
+     "last_name": "Vaki",
+     "team": "DET",
+     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
+     "position": "RB",
+     "adp": 35.9,
+     "injury": null
+    },
+    {
      "appearance_id": "62327385-52ae-4697-98fd-a83beb15bc8f",
      "player_id": "a1f12aed-71f4-48b3-b719-30631f9972b8",
      "first_name": "Gunnar",
@@ -632,13 +683,13 @@
      "injury": null
     },
     {
-     "appearance_id": "75a99fc3-357d-40ca-8b02-bef917af8f31",
-     "player_id": "65f31977-db08-47a5-818f-ae5c9365bcfa",
-     "first_name": "Mark",
-     "last_name": "Andrews",
-     "team": "BAL",
-     "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
-     "position": "TE",
+     "appearance_id": "93392f2d-2b03-426b-a884-65d55565740c",
+     "player_id": "22b7ee23-cb3a-4d47-af90-a369c693e934",
+     "first_name": "Anthony",
+     "last_name": "Richardson",
+     "team": "IND",
+     "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
+     "position": "QB",
      "adp": 36.0,
      "injury": null
     },
@@ -650,17 +701,6 @@
      "team": "DEN",
      "team_id": "7b3b21be-a209-5dee-a3f7-3fae61f52a1e",
      "position": "RB",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "7265f850-1cc8-4d7d-a6db-9091e240935d",
-     "player_id": "e861f743-837a-47dd-a2a9-de23d4e7e363",
-     "first_name": "Dalton",
-     "last_name": "Schultz",
-     "team": "HOU",
-     "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
-     "position": "TE",
      "adp": 36.0,
      "injury": null
     },
@@ -796,6 +836,16 @@
      "team_id": "8699a914-7d44-5a36-b7a6-2063d3ea761f",
      "position": "QB",
      "injury": "Out"
+    },
+    {
+     "appearance_id": null,
+     "player_id": "2e423f4b-b5a8-4564-bd49-8e4295a94364",
+     "first_name": "Kyle",
+     "last_name": "Pitts",
+     "team": "ATL",
+     "team_id": "8699a914-7d44-5a36-b7a6-2063d3ea761f",
+     "position": "TE",
+     "injury": "Questionable"
     },
     {
      "appearance_id": null,
@@ -3261,13 +3311,17 @@
       [
        "2026-12-13T03:22Z",
        82
+      ],
+      [
+       "2026-12-13T07:23Z",
+       123
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "6 person drafts - $500 to first!",
-     "entry_count": 82,
+     "entry_count": 123,
      "first_seen": "2026-12-06T21:15:18.484393+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 16,
      "slug": "the-early-playbook-12-13-2026",
      "status": "unfilled",
@@ -3831,13 +3885,17 @@
       [
        "2026-12-13T03:22Z",
        81
+      ],
+      [
+       "2026-12-13T07:23Z",
+       103
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "6 person drafts - $1k to first!",
-     "entry_count": 81,
+     "entry_count": 103,
      "first_seen": "2026-12-07T21:22:51.201050+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 16,
      "slug": "onside-kick-12-13-2026",
      "status": "unfilled",
@@ -3899,7 +3957,7 @@
    "slate_id": "63426439-096e-417c-b8b7-b7bd1ed1e28c",
    "title": "Sun Late Slate",
    "cutoff": "2026-12-13T20:57:00Z",
-   "snapshot_utc": "2026-12-13T032255Z",
+   "snapshot_utc": "2026-12-13T072311Z",
    "players": [
     {
      "appearance_id": "c9a15c41-a29d-4a04-9847-6576102f9ebc",
@@ -3909,7 +3967,7 @@
      "team": "SEA",
      "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
      "position": "WR",
-     "adp": 1.2,
+     "adp": 1.3,
      "injury": null
     },
     {
@@ -3920,7 +3978,7 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "RB",
-     "adp": 1.9,
+     "adp": 1.8,
      "injury": null
     },
     {
@@ -3931,7 +3989,7 @@
      "team": "SEA",
      "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
      "position": "RB",
-     "adp": 3.5,
+     "adp": 3.4,
      "injury": null
     },
     {
@@ -3953,7 +4011,7 @@
      "team": "LAR",
      "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
      "position": "RB",
-     "adp": 5.6,
+     "adp": 5.4,
      "injury": null
     },
     {
@@ -3964,7 +4022,7 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "QB",
-     "adp": 6.1,
+     "adp": 6.5,
      "injury": null
     },
     {
@@ -3975,7 +4033,7 @@
      "team": "LV",
      "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
      "position": "RB",
-     "adp": 7.1,
+     "adp": 6.9,
      "injury": null
     },
     {
@@ -3986,7 +4044,7 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "TE",
-     "adp": 7.6,
+     "adp": 8.2,
      "injury": null
     },
     {
@@ -3997,7 +4055,7 @@
      "team": "LAC",
      "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
      "position": "WR",
-     "adp": 9.9,
+     "adp": 9.5,
      "injury": null
     },
     {
@@ -4008,7 +4066,7 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "WR",
-     "adp": 10.2,
+     "adp": 10.5,
      "injury": "Probable"
     },
     {
@@ -4019,18 +4077,7 @@
      "team": "LAC",
      "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
      "position": "RB",
-     "adp": 11.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "a2759944-7885-47fa-a045-283ec920626a",
-     "player_id": "59c11870-cdb6-4c4f-be1b-92d2fcb98c32",
-     "first_name": "Isaiah",
-     "last_name": "Likely",
-     "team": "NYG",
-     "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
-     "position": "TE",
-     "adp": 12.2,
+     "adp": 10.6,
      "injury": null
     },
     {
@@ -4045,6 +4092,17 @@
      "injury": null
     },
     {
+     "appearance_id": "a2759944-7885-47fa-a045-283ec920626a",
+     "player_id": "59c11870-cdb6-4c4f-be1b-92d2fcb98c32",
+     "first_name": "Isaiah",
+     "last_name": "Likely",
+     "team": "NYG",
+     "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
+     "position": "TE",
+     "adp": 12.8,
+     "injury": null
+    },
+    {
      "appearance_id": "ee8e19bc-7864-4f34-b636-97f812be9beb",
      "player_id": "fc34d072-b799-4255-bc77-c0ad61ba773d",
      "first_name": "Konata",
@@ -4052,7 +4110,7 @@
      "team": "LAR",
      "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
      "position": "WR",
-     "adp": 15.2,
+     "adp": 15.4,
      "injury": null
     },
     {
@@ -4063,7 +4121,7 @@
      "team": "LV",
      "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
      "position": "QB",
-     "adp": 15.9,
+     "adp": 15.7,
      "injury": null
     },
     {
@@ -4074,7 +4132,7 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "WR",
-     "adp": 16.4,
+     "adp": 16.1,
      "injury": null
     },
     {
@@ -4085,7 +4143,7 @@
      "team": "LV",
      "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
      "position": "WR",
-     "adp": 17.2,
+     "adp": 18.0,
      "injury": null
     },
     {
@@ -4096,18 +4154,7 @@
      "team": "SEA",
      "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
      "position": "TE",
-     "adp": 19.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "475e613d-22cb-4f23-b969-60cc92ff09c4",
-     "player_id": "df0c7db6-0a74-4343-a31e-0b64e2d6b0ea",
-     "first_name": "Kyren",
-     "last_name": "Williams",
-     "team": "LAR",
-     "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
-     "position": "RB",
-     "adp": 20.0,
+     "adp": 19.2,
      "injury": null
     },
     {
@@ -4118,18 +4165,18 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "WR",
-     "adp": 20.3,
+     "adp": 20.1,
      "injury": "Probable"
     },
     {
-     "appearance_id": "0dae1c2b-0c1c-4055-930a-4487104bc77d",
-     "player_id": "c6c27b0d-56e1-46e1-b6a0-33a47445b3e9",
-     "first_name": "Sam",
-     "last_name": "Darnold",
-     "team": "SEA",
-     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
-     "position": "QB",
-     "adp": 21.2,
+     "appearance_id": "475e613d-22cb-4f23-b969-60cc92ff09c4",
+     "player_id": "df0c7db6-0a74-4343-a31e-0b64e2d6b0ea",
+     "first_name": "Kyren",
+     "last_name": "Williams",
+     "team": "LAR",
+     "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
+     "position": "RB",
+     "adp": 20.1,
      "injury": null
     },
     {
@@ -4140,7 +4187,18 @@
      "team": "NYG",
      "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
      "position": "RB",
-     "adp": 21.7,
+     "adp": 21.2,
+     "injury": null
+    },
+    {
+     "appearance_id": "0dae1c2b-0c1c-4055-930a-4487104bc77d",
+     "player_id": "c6c27b0d-56e1-46e1-b6a0-33a47445b3e9",
+     "first_name": "Sam",
+     "last_name": "Darnold",
+     "team": "SEA",
+     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
+     "position": "QB",
+     "adp": 21.3,
      "injury": null
     },
     {
@@ -4151,18 +4209,7 @@
      "team": "LAC",
      "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
      "position": "QB",
-     "adp": 21.8,
-     "injury": null
-    },
-    {
-     "appearance_id": "0f41b123-92dc-4187-9f0b-5a456cb8253f",
-     "player_id": "b426553f-ac96-43b5-a608-8f9ae93fe3ae",
-     "first_name": "Malachi",
-     "last_name": "Fields",
-     "team": "NYG",
-     "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
-     "position": "WR",
-     "adp": 22.7,
+     "adp": 21.6,
      "injury": null
     },
     {
@@ -4173,6 +4220,17 @@
      "team": "LAR",
      "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
      "position": "TE",
+     "adp": 22.6,
+     "injury": null
+    },
+    {
+     "appearance_id": "0f41b123-92dc-4187-9f0b-5a456cb8253f",
+     "player_id": "b426553f-ac96-43b5-a608-8f9ae93fe3ae",
+     "first_name": "Malachi",
+     "last_name": "Fields",
+     "team": "NYG",
+     "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
+     "position": "WR",
      "adp": 22.8,
      "injury": null
     },
@@ -4188,14 +4246,14 @@
      "injury": null
     },
     {
-     "appearance_id": "9f448bde-1489-4469-899d-4730b56862de",
-     "player_id": "556a7c29-a17d-4660-a21a-8d9406502fe1",
-     "first_name": "Emanuel",
-     "last_name": "Wilson",
-     "team": "SEA",
-     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
-     "position": "RB",
-     "adp": 23.6,
+     "appearance_id": "01d04218-b49b-48df-b46b-45040c136970",
+     "player_id": "cc2d5397-aa26-4ca6-956c-7f5816a1671d",
+     "first_name": "J.J.",
+     "last_name": "McCarthy",
+     "team": "NYG",
+     "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
+     "position": "QB",
+     "adp": 23.5,
      "injury": null
     },
     {
@@ -4206,17 +4264,6 @@
      "team": "LAR",
      "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
      "position": "QB",
-     "adp": 23.7,
-     "injury": null
-    },
-    {
-     "appearance_id": "63cc3330-9eeb-41eb-a8c7-021832f22a70",
-     "player_id": "ce5777ea-37e2-4dda-8cb7-1ea87881540d",
-     "first_name": "Jack",
-     "last_name": "Bech",
-     "team": "LV",
-     "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
-     "position": "WR",
      "adp": 23.7,
      "injury": null
     },
@@ -4232,6 +4279,17 @@
      "injury": null
     },
     {
+     "appearance_id": "bad9a99c-931d-4622-93f4-6333a9ced4b8",
+     "player_id": "c5719ef0-3dcc-4740-84af-ef600d160bd9",
+     "first_name": "Cooper",
+     "last_name": "Kupp",
+     "team": "SEA",
+     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
+     "position": "WR",
+     "adp": 23.7,
+     "injury": null
+    },
+    {
      "appearance_id": "5ff90f71-68d6-48ed-be07-c095018bd6ec",
      "player_id": "46128737-06bc-495b-8126-938ec626bec7",
      "first_name": "Rashid",
@@ -4239,18 +4297,7 @@
      "team": "SEA",
      "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
      "position": "WR",
-     "adp": 23.8,
-     "injury": null
-    },
-    {
-     "appearance_id": "01d04218-b49b-48df-b46b-45040c136970",
-     "player_id": "cc2d5397-aa26-4ca6-956c-7f5816a1671d",
-     "first_name": "J.J.",
-     "last_name": "McCarthy",
-     "team": "NYG",
-     "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
-     "position": "QB",
-     "adp": 23.8,
+     "adp": 23.7,
      "injury": null
     },
     {
@@ -4280,6 +4327,17 @@
      "injury": null
     },
     {
+     "appearance_id": "9f448bde-1489-4469-899d-4730b56862de",
+     "player_id": "556a7c29-a17d-4660-a21a-8d9406502fe1",
+     "first_name": "Emanuel",
+     "last_name": "Wilson",
+     "team": "SEA",
+     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
+     "position": "RB",
+     "adp": 23.8,
+     "injury": null
+    },
+    {
      "appearance_id": "b9a3bae7-d42d-4c9c-963d-a7136dcc6146",
      "player_id": "40fd7bdd-746a-4a5d-a68c-12981e24b28e",
      "first_name": "David",
@@ -4287,18 +4345,18 @@
      "team": "LAC",
      "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
      "position": "TE",
-     "adp": 23.9,
+     "adp": 23.8,
      "injury": null
     },
     {
-     "appearance_id": "bad9a99c-931d-4622-93f4-6333a9ced4b8",
-     "player_id": "c5719ef0-3dcc-4740-84af-ef600d160bd9",
-     "first_name": "Cooper",
-     "last_name": "Kupp",
-     "team": "SEA",
-     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
+     "appearance_id": "63cc3330-9eeb-41eb-a8c7-021832f22a70",
+     "player_id": "ce5777ea-37e2-4dda-8cb7-1ea87881540d",
+     "first_name": "Jack",
+     "last_name": "Bech",
+     "team": "LV",
+     "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
      "position": "WR",
-     "adp": 23.9,
+     "adp": 23.8,
      "injury": null
     },
     {
@@ -4309,6 +4367,17 @@
      "team": "NYG",
      "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
      "position": "RB",
+     "adp": 23.9,
+     "injury": null
+    },
+    {
+     "appearance_id": "a6be8f86-cd5d-4160-a9b4-2aa2983bd1f7",
+     "player_id": "1a5c43e1-6534-43f5-9c5f-29915ccb236c",
+     "first_name": "KeAndre",
+     "last_name": "Lambert-Smith",
+     "team": "LAC",
+     "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
+     "position": "WR",
      "adp": 24.0,
      "injury": null
     },
@@ -5768,13 +5837,17 @@
       [
        "2026-12-13T03:22Z",
        150
+      ],
+      [
+       "2026-12-13T07:23Z",
+       175
       ]
      ],
      "cutoff_at": "2026-12-13T20:52:00Z",
      "description": "4 person drafts - $500 to first!",
-     "entry_count": 150,
+     "entry_count": 175,
      "first_seen": "2026-12-06T21:15:18.484393+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 13,
      "slug": "the-afternoon-playbook-12-13-2026",
      "status": "unfilled",
@@ -6175,13 +6248,17 @@
       [
        "2026-12-13T03:22Z",
        176
+      ],
+      [
+       "2026-12-13T07:23Z",
+       200
       ]
      ],
      "cutoff_at": "2026-12-13T20:52:00Z",
      "description": "4 person drafts - $3k to first!",
-     "entry_count": 176,
+     "entry_count": 200,
      "first_seen": "2026-12-07T21:22:51.201050+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 67,
      "slug": "two-minute-drill-12-13-2026",
      "status": "unfilled",
@@ -6232,19 +6309,8 @@
    "slate_id": "682a39fa-054b-46ed-9c7b-9296c5495b05",
    "title": "Sun Main Slate",
    "cutoff": "2026-12-13T17:52:00Z",
-   "snapshot_utc": "2026-12-13T032255Z",
+   "snapshot_utc": "2026-12-13T072311Z",
    "players": [
-    {
-     "appearance_id": "cd103997-ea42-4f17-a6c5-693f1284a518",
-     "player_id": "4ccbad89-b2df-4502-9944-eedc4ec9060a",
-     "first_name": "Kenneth",
-     "last_name": "Walker III",
-     "team": "KC",
-     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
-     "position": "RB",
-     "adp": 2.0,
-     "injury": null
-    },
     {
      "appearance_id": "37e07d4d-7c5c-41a9-ab18-2d7170c2cbf2",
      "player_id": "ae8f738f-a91d-4ee1-b13c-d0228fdb5016",
@@ -6253,12 +6319,23 @@
      "team": "DET",
      "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
      "position": "RB",
-     "adp": 2.4,
+     "adp": 1.8,
      "injury": "Questionable",
      "pre_tag_adp": 1.0,
      "pre_tag_at": "2026-12-06T172255Z",
      "pre_tag_src": "previous slate",
      "pre_tag_passed": 0
+    },
+    {
+     "appearance_id": "cd103997-ea42-4f17-a6c5-693f1284a518",
+     "player_id": "4ccbad89-b2df-4502-9944-eedc4ec9060a",
+     "first_name": "Kenneth",
+     "last_name": "Walker III",
+     "team": "KC",
+     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
+     "position": "RB",
+     "adp": 2.1,
+     "injury": null
     },
     {
      "appearance_id": "c9a15c41-a29d-4a04-9847-6576102f9ebc",
@@ -6268,7 +6345,7 @@
      "team": "SEA",
      "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
      "position": "WR",
-     "adp": 2.7,
+     "adp": 2.8,
      "injury": null
     },
     {
@@ -6290,7 +6367,7 @@
      "team": "DET",
      "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
      "position": "WR",
-     "adp": 4.5,
+     "adp": 4.8,
      "injury": null
     },
     {
@@ -6323,7 +6400,7 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "RB",
-     "adp": 8.2,
+     "adp": 8.5,
      "injury": null
     },
     {
@@ -6334,7 +6411,7 @@
      "team": "TB",
      "team_id": "1a20f1da-c502-5224-9c4a-bc363174cd21",
      "position": "RB",
-     "adp": 8.9,
+     "adp": 8.8,
      "injury": null
     },
     {
@@ -6356,7 +6433,7 @@
      "team": "TEN",
      "team_id": "f96aa8db-21c2-5b86-b49d-7e64b4eda61d",
      "position": "WR",
-     "adp": 10.9,
+     "adp": 11.0,
      "injury": null
     },
     {
@@ -6367,7 +6444,7 @@
      "team": "BAL",
      "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
      "position": "WR",
-     "adp": 13.1,
+     "adp": 13.2,
      "injury": null
     },
     {
@@ -6378,7 +6455,7 @@
      "team": "IND",
      "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
      "position": "RB",
-     "adp": 13.5,
+     "adp": 13.3,
      "injury": null
     },
     {
@@ -6400,7 +6477,7 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "TE",
-     "adp": 15.6,
+     "adp": 15.8,
      "injury": null
     },
     {
@@ -6411,7 +6488,7 @@
      "team": "HOU",
      "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
      "position": "WR",
-     "adp": 16.6,
+     "adp": 16.5,
      "injury": null
     },
     {
@@ -6422,7 +6499,7 @@
      "team": "DET",
      "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
      "position": "QB",
-     "adp": 18.1,
+     "adp": 18.4,
      "injury": null
     },
     {
@@ -6433,18 +6510,7 @@
      "team": "CAR",
      "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
      "position": "WR",
-     "adp": 19.5,
-     "injury": null
-    },
-    {
-     "appearance_id": "99d95010-a4c7-4061-b64a-3ab701d664e7",
-     "player_id": "3cf29d08-26b6-410a-bd8c-f229a5bae324",
-     "first_name": "Brock",
-     "last_name": "Purdy",
-     "team": "SF",
-     "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
-     "position": "QB",
-     "adp": 21.9,
+     "adp": 19.4,
      "injury": null
     },
     {
@@ -6455,7 +6521,18 @@
      "team": "KC",
      "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
      "position": "TE",
-     "adp": 22.0,
+     "adp": 21.7,
+     "injury": null
+    },
+    {
+     "appearance_id": "99d95010-a4c7-4061-b64a-3ab701d664e7",
+     "player_id": "3cf29d08-26b6-410a-bd8c-f229a5bae324",
+     "first_name": "Brock",
+     "last_name": "Purdy",
+     "team": "SF",
+     "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
+     "position": "QB",
+     "adp": 21.8,
      "injury": null
     },
     {
@@ -6466,18 +6543,7 @@
      "team": "CIN",
      "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
      "position": "WR",
-     "adp": 23.4,
-     "injury": null
-    },
-    {
-     "appearance_id": "9df35a93-8fc2-4fcf-a9b3-bde328170bf3",
-     "player_id": "567edce8-cab2-43fc-b082-ed4a653f760d",
-     "first_name": "Rome",
-     "last_name": "Odunze",
-     "team": "CHI",
-     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
-     "position": "WR",
-     "adp": 24.9,
+     "adp": 23.0,
      "injury": null
     },
     {
@@ -6488,7 +6554,18 @@
      "team": "SEA",
      "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
      "position": "RB",
-     "adp": 25.5,
+     "adp": 24.3,
+     "injury": null
+    },
+    {
+     "appearance_id": "9df35a93-8fc2-4fcf-a9b3-bde328170bf3",
+     "player_id": "567edce8-cab2-43fc-b082-ed4a653f760d",
+     "first_name": "Rome",
+     "last_name": "Odunze",
+     "team": "CHI",
+     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
+     "position": "WR",
+     "adp": 25.4,
      "injury": null
     },
     {
@@ -6499,7 +6576,7 @@
      "team": "TEN",
      "team_id": "f96aa8db-21c2-5b86-b49d-7e64b4eda61d",
      "position": "RB",
-     "adp": 25.6,
+     "adp": 25.7,
      "injury": null
     },
     {
@@ -6510,7 +6587,7 @@
      "team": "DET",
      "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
      "position": "TE",
-     "adp": 26.5,
+     "adp": 26.7,
      "injury": null
     },
     {
@@ -6521,18 +6598,7 @@
      "team": "DET",
      "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
      "position": "WR",
-     "adp": 27.9,
-     "injury": null
-    },
-    {
-     "appearance_id": "9e5a0f00-1f7d-4ab1-9c63-71d08fa0aa24",
-     "player_id": "c496a8a9-1391-4db5-9089-909053dde90d",
-     "first_name": "Caleb",
-     "last_name": "Williams",
-     "team": "CHI",
-     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
-     "position": "QB",
-     "adp": 28.7,
+     "adp": 28.3,
      "injury": null
     },
     {
@@ -6543,7 +6609,7 @@
      "team": "LAR",
      "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
      "position": "RB",
-     "adp": 28.8,
+     "adp": 28.9,
      "injury": null
     },
     {
@@ -6554,18 +6620,18 @@
      "team": "CIN",
      "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
      "position": "QB",
-     "adp": 30.1,
+     "adp": 29.5,
      "injury": null
     },
     {
-     "appearance_id": "5d56a6e0-955c-49bd-ad2a-24659bce544c",
-     "player_id": "f1766f00-503b-4b13-a5d1-cd4347423121",
-     "first_name": "Patrick",
-     "last_name": "Mahomes",
-     "team": "KC",
-     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
+     "appearance_id": "9e5a0f00-1f7d-4ab1-9c63-71d08fa0aa24",
+     "player_id": "c496a8a9-1391-4db5-9089-909053dde90d",
+     "first_name": "Caleb",
+     "last_name": "Williams",
+     "team": "CHI",
+     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
      "position": "QB",
-     "adp": 30.8,
+     "adp": 29.9,
      "injury": null
     },
     {
@@ -6576,18 +6642,18 @@
      "team": "LAC",
      "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
      "position": "WR",
-     "adp": 31.7,
+     "adp": 30.7,
      "injury": null
     },
     {
-     "appearance_id": "2f4b017a-6e5f-4048-b11e-60bf92b67884",
-     "player_id": "6691d6ae-d453-45d2-9604-4120271a1259",
-     "first_name": "Ashton",
-     "last_name": "Jeanty",
-     "team": "LV",
-     "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
-     "position": "RB",
-     "adp": 31.9,
+     "appearance_id": "5d56a6e0-955c-49bd-ad2a-24659bce544c",
+     "player_id": "f1766f00-503b-4b13-a5d1-cd4347423121",
+     "first_name": "Patrick",
+     "last_name": "Mahomes",
+     "team": "KC",
+     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
+     "position": "QB",
+     "adp": 30.9,
      "injury": null
     },
     {
@@ -6609,7 +6675,29 @@
      "team": "CLE",
      "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
      "position": "TE",
-     "adp": 32.5,
+     "adp": 32.3,
+     "injury": null
+    },
+    {
+     "appearance_id": "2f4b017a-6e5f-4048-b11e-60bf92b67884",
+     "player_id": "6691d6ae-d453-45d2-9604-4120271a1259",
+     "first_name": "Ashton",
+     "last_name": "Jeanty",
+     "team": "LV",
+     "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
+     "position": "RB",
+     "adp": 32.7,
+     "injury": null
+    },
+    {
+     "appearance_id": "a4ad4243-81d1-42f8-b3f7-cb9054da3f62",
+     "player_id": "f2bbb3ca-c4ef-4da4-9075-49459af27f17",
+     "first_name": "Jonah",
+     "last_name": "Coleman",
+     "team": "DEN",
+     "team_id": "7b3b21be-a209-5dee-a3f7-3fae61f52a1e",
+     "position": "RB",
+     "adp": 32.9,
      "injury": null
     },
     {
@@ -6620,19 +6708,8 @@
      "team": "SF",
      "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
      "position": "WR",
-     "adp": 32.8,
+     "adp": 33.1,
      "injury": "Probable"
-    },
-    {
-     "appearance_id": "a4ad4243-81d1-42f8-b3f7-cb9054da3f62",
-     "player_id": "f2bbb3ca-c4ef-4da4-9075-49459af27f17",
-     "first_name": "Jonah",
-     "last_name": "Coleman",
-     "team": "DEN",
-     "team_id": "7b3b21be-a209-5dee-a3f7-3fae61f52a1e",
-     "position": "RB",
-     "adp": 33.3,
-     "injury": null
     },
     {
      "appearance_id": "1642549e-ff3d-461b-b782-42b207241877",
@@ -6642,18 +6719,7 @@
      "team": "TEN",
      "team_id": "f96aa8db-21c2-5b86-b49d-7e64b4eda61d",
      "position": "QB",
-     "adp": 33.3,
-     "injury": null
-    },
-    {
-     "appearance_id": "156991ea-6f34-444d-9c3e-a7001fc5030a",
-     "player_id": "45cb8445-7d55-49b1-915d-23f631d8b760",
-     "first_name": "Luther",
-     "last_name": "Burden",
-     "team": "CHI",
-     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
-     "position": "WR",
-     "adp": 33.8,
+     "adp": 33.5,
      "injury": null
     },
     {
@@ -6664,18 +6730,18 @@
      "team": "HOU",
      "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
      "position": "QB",
-     "adp": 33.8,
+     "adp": 33.6,
      "injury": null
     },
     {
-     "appearance_id": "47779e3a-9edf-4385-9cf3-718bcdf8e988",
-     "player_id": "234e0f4b-e7d1-4852-b65a-348ac45f49d6",
-     "first_name": "Tyler",
-     "last_name": "Warren",
-     "team": "IND",
-     "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
-     "position": "TE",
-     "adp": 34.5,
+     "appearance_id": "156991ea-6f34-444d-9c3e-a7001fc5030a",
+     "player_id": "45cb8445-7d55-49b1-915d-23f631d8b760",
+     "first_name": "Luther",
+     "last_name": "Burden",
+     "team": "CHI",
+     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
+     "position": "WR",
+     "adp": 34.2,
      "injury": null
     },
     {
@@ -6686,6 +6752,17 @@
      "team": "ATL",
      "team_id": "8699a914-7d44-5a36-b7a6-2063d3ea761f",
      "position": "WR",
+     "adp": 34.7,
+     "injury": null
+    },
+    {
+     "appearance_id": "47779e3a-9edf-4385-9cf3-718bcdf8e988",
+     "player_id": "234e0f4b-e7d1-4852-b65a-348ac45f49d6",
+     "first_name": "Tyler",
+     "last_name": "Warren",
+     "team": "IND",
+     "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
+     "position": "TE",
      "adp": 34.7,
      "injury": null
     },
@@ -6701,17 +6778,6 @@
      "injury": null
     },
     {
-     "appearance_id": "48612908-432b-4ec4-9b35-71de8d693496",
-     "player_id": "463ed573-6658-435f-82a4-170352fb6887",
-     "first_name": "Chris",
-     "last_name": "Olave",
-     "team": "NO",
-     "team_id": "530518ed-91db-57c4-9077-27cc0dd9a293",
-     "position": "WR",
-     "adp": 35.0,
-     "injury": null
-    },
-    {
      "appearance_id": "d91af9c7-82c6-472d-a70d-9bcfec94c507",
      "player_id": "673b7bbe-a111-4948-96ba-bb8e069df441",
      "first_name": "Kyle",
@@ -6719,7 +6785,18 @@
      "team": "CHI",
      "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
      "position": "RB",
-     "adp": 35.1,
+     "adp": 34.9,
+     "injury": null
+    },
+    {
+     "appearance_id": "48612908-432b-4ec4-9b35-71de8d693496",
+     "player_id": "463ed573-6658-435f-82a4-170352fb6887",
+     "first_name": "Chris",
+     "last_name": "Olave",
+     "team": "NO",
+     "team_id": "530518ed-91db-57c4-9077-27cc0dd9a293",
+     "position": "WR",
+     "adp": 34.9,
      "injury": null
     },
     {
@@ -6730,6 +6807,17 @@
      "team": "CAR",
      "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
      "position": "QB",
+     "adp": 35.1,
+     "injury": null
+    },
+    {
+     "appearance_id": "50ab4590-85db-4a73-97e2-73d4b4802a32",
+     "player_id": "05b708b9-ec27-4b6c-a485-5b2994b1a5f3",
+     "first_name": "Chig",
+     "last_name": "Okonkwo",
+     "team": "WAS",
+     "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
+     "position": "TE",
      "adp": 35.1,
      "injury": null
     },
@@ -6745,17 +6833,6 @@
      "injury": null
     },
     {
-     "appearance_id": "50ab4590-85db-4a73-97e2-73d4b4802a32",
-     "player_id": "05b708b9-ec27-4b6c-a485-5b2994b1a5f3",
-     "first_name": "Chig",
-     "last_name": "Okonkwo",
-     "team": "WAS",
-     "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
-     "position": "TE",
-     "adp": 35.3,
-     "injury": null
-    },
-    {
      "appearance_id": "8c6dc434-f390-45e2-8870-0ceb4c45d794",
      "player_id": "5a3633f7-36fb-425a-aaed-15fd24ecc5b0",
      "first_name": "Jalen",
@@ -6763,7 +6840,7 @@
      "team": "CAR",
      "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
      "position": "WR",
-     "adp": 35.4,
+     "adp": 35.3,
      "injury": null
     },
     {
@@ -6789,17 +6866,6 @@
      "injury": null
     },
     {
-     "appearance_id": "3554906e-45bd-4ed3-a12e-f2d0bff86243",
-     "player_id": "9e383307-302a-4285-93aa-69bb32de103d",
-     "first_name": "Malik",
-     "last_name": "Nabers",
-     "team": "NYG",
-     "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
-     "position": "WR",
-     "adp": 35.5,
-     "injury": null
-    },
-    {
      "appearance_id": "37f385de-d46a-4e3e-a42a-ae9af53ec2bf",
      "player_id": "ac512ae7-2edd-458d-9ae5-2b4eb949a3b6",
      "first_name": "Fernando",
@@ -6811,40 +6877,14 @@
      "injury": null
     },
     {
-     "appearance_id": "3149e756-5d5e-4de9-b9fd-10ae96cfca53",
-     "player_id": "74718924-044a-4783-b786-4ed943de66cb",
-     "first_name": "KC",
-     "last_name": "Concepcion",
-     "team": "CLE",
-     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
+     "appearance_id": "3554906e-45bd-4ed3-a12e-f2d0bff86243",
+     "player_id": "9e383307-302a-4285-93aa-69bb32de103d",
+     "first_name": "Malik",
+     "last_name": "Nabers",
+     "team": "NYG",
+     "team_id": "d40a4380-49a6-5b5f-ab7d-f5393787ed12",
      "position": "WR",
-     "adp": 35.6,
-     "injury": null
-    },
-    {
-     "appearance_id": "c825d4db-cccd-4750-82b7-4986900baba2",
-     "player_id": "81ab025b-6000-4620-b4a8-db6c18b98a7c",
-     "first_name": "D'Andre",
-     "last_name": "Swift",
-     "team": "CHI",
-     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
-     "position": "RB",
-     "adp": 35.6,
-     "injury": "Questionable",
-     "pre_tag_adp": 33.7,
-     "pre_tag_at": "2026-12-11T182251Z",
-     "pre_tag_src": "this slate",
-     "pre_tag_passed": null
-    },
-    {
-     "appearance_id": "93392f2d-2b03-426b-a884-65d55565740c",
-     "player_id": "22b7ee23-cb3a-4d47-af90-a369c693e934",
-     "first_name": "Anthony",
-     "last_name": "Richardson",
-     "team": "IND",
-     "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
-     "position": "QB",
-     "adp": 35.7,
+     "adp": 35.5,
      "injury": null
     },
     {
@@ -6859,13 +6899,24 @@
      "injury": null
     },
     {
-     "appearance_id": "73913fa8-2314-4b2e-9b0e-4754dc73fc83",
-     "player_id": "ad3eff63-980d-4fb9-9260-311480d0d8d0",
-     "first_name": "Joe",
-     "last_name": "Milton",
-     "team": "PHI",
-     "team_id": "de7219e5-92f1-5989-804a-68479055ba42",
+     "appearance_id": "93392f2d-2b03-426b-a884-65d55565740c",
+     "player_id": "22b7ee23-cb3a-4d47-af90-a369c693e934",
+     "first_name": "Anthony",
+     "last_name": "Richardson",
+     "team": "IND",
+     "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
      "position": "QB",
+     "adp": 35.7,
+     "injury": null
+    },
+    {
+     "appearance_id": "3149e756-5d5e-4de9-b9fd-10ae96cfca53",
+     "player_id": "74718924-044a-4783-b786-4ed943de66cb",
+     "first_name": "KC",
+     "last_name": "Concepcion",
+     "team": "CLE",
+     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
+     "position": "WR",
      "adp": 35.7,
      "injury": null
     },
@@ -6881,6 +6932,17 @@
      "injury": null
     },
     {
+     "appearance_id": "73913fa8-2314-4b2e-9b0e-4754dc73fc83",
+     "player_id": "ad3eff63-980d-4fb9-9260-311480d0d8d0",
+     "first_name": "Joe",
+     "last_name": "Milton",
+     "team": "PHI",
+     "team_id": "de7219e5-92f1-5989-804a-68479055ba42",
+     "position": "QB",
+     "adp": 35.8,
+     "injury": null
+    },
+    {
      "appearance_id": "918ebf32-d812-459a-8e62-5fdc8939a34d",
      "player_id": "d78f8b26-1823-4f49-be34-b9eadd252c3c",
      "first_name": "Justin",
@@ -6888,6 +6950,17 @@
      "team": "LAC",
      "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
      "position": "QB",
+     "adp": 35.8,
+     "injury": null
+    },
+    {
+     "appearance_id": "4099ca94-fc03-4408-9cbb-029e84a46972",
+     "player_id": "63729550-4edb-4bb9-8a4f-2fa66c107b31",
+     "first_name": "Garrett",
+     "last_name": "Wilson",
+     "team": "NYJ",
+     "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74",
+     "position": "WR",
      "adp": 35.8,
      "injury": null
     },
@@ -6903,15 +6976,30 @@
      "injury": null
     },
     {
-     "appearance_id": "4099ca94-fc03-4408-9cbb-029e84a46972",
-     "player_id": "63729550-4edb-4bb9-8a4f-2fa66c107b31",
-     "first_name": "Garrett",
-     "last_name": "Wilson",
-     "team": "NYJ",
-     "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74",
+     "appearance_id": "5539b510-b456-4a48-9d90-1af8a81e204a",
+     "player_id": "25ea41e7-0529-48c6-ba65-7648bb7f9ed2",
+     "first_name": "Stefon",
+     "last_name": "Diggs",
+     "team": "WAS",
+     "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
      "position": "WR",
-     "adp": 35.9,
+     "adp": 35.8,
      "injury": null
+    },
+    {
+     "appearance_id": "c825d4db-cccd-4750-82b7-4986900baba2",
+     "player_id": "81ab025b-6000-4620-b4a8-db6c18b98a7c",
+     "first_name": "D'Andre",
+     "last_name": "Swift",
+     "team": "CHI",
+     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
+     "position": "RB",
+     "adp": 35.8,
+     "injury": "Questionable",
+     "pre_tag_adp": 33.7,
+     "pre_tag_at": "2026-12-11T182251Z",
+     "pre_tag_src": "this slate",
+     "pre_tag_passed": null
     },
     {
      "appearance_id": "72c4e892-aefd-4b18-92cf-4544180d0968",
@@ -6921,18 +7009,7 @@
      "team": "CLE",
      "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
      "position": "RB",
-     "adp": 35.9,
-     "injury": null
-    },
-    {
-     "appearance_id": "5539b510-b456-4a48-9d90-1af8a81e204a",
-     "player_id": "25ea41e7-0529-48c6-ba65-7648bb7f9ed2",
-     "first_name": "Stefon",
-     "last_name": "Diggs",
-     "team": "WAS",
-     "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
-     "position": "WR",
-     "adp": 35.9,
+     "adp": 35.8,
      "injury": null
     },
     {
@@ -6969,28 +7046,6 @@
      "injury": null
     },
     {
-     "appearance_id": "f63349d0-769e-4eb1-bb55-3ce1af97d3c9",
-     "player_id": "d151802e-d9d3-4a79-ba11-e50f25fcf6f8",
-     "first_name": "Sione",
-     "last_name": "Vaki",
-     "team": "DET",
-     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
-     "position": "RB",
-     "adp": 35.9,
-     "injury": null
-    },
-    {
-     "appearance_id": "f328993f-6469-42b7-a10f-75d0cda58004",
-     "player_id": "da1f257c-ac6f-4146-988a-e0d417ac1cda",
-     "first_name": "Mike",
-     "last_name": "Gesicki",
-     "team": "CIN",
-     "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
-     "position": "TE",
-     "adp": 35.9,
-     "injury": null
-    },
-    {
      "appearance_id": "7265f850-1cc8-4d7d-a6db-9091e240935d",
      "player_id": "e861f743-837a-47dd-a2a9-de23d4e7e363",
      "first_name": "Dalton",
@@ -7002,13 +7057,24 @@
      "injury": null
     },
     {
-     "appearance_id": "0ccbf655-2e13-4489-a7f1-c875d500e4e8",
-     "player_id": "d74acd73-504a-4c9b-8aa6-fe602de560a8",
-     "first_name": "Keenan",
-     "last_name": "Allen",
-     "team": "SF",
-     "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
-     "position": "WR",
+     "appearance_id": "fb0960c1-7b5d-4731-9bfd-d8550deac554",
+     "player_id": "eaba77da-92c7-465f-93b1-be92b595a02b",
+     "first_name": "Ollie",
+     "last_name": "Gordon",
+     "team": "MIA",
+     "team_id": "9153e0a9-da83-5246-ba43-417537f1bcce",
+     "position": "RB",
+     "adp": 35.9,
+     "injury": "Doubtful"
+    },
+    {
+     "appearance_id": "0dae1c2b-0c1c-4055-930a-4487104bc77d",
+     "player_id": "c6c27b0d-56e1-46e1-b6a0-33a47445b3e9",
+     "first_name": "Sam",
+     "last_name": "Darnold",
+     "team": "SEA",
+     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
+     "position": "QB",
      "adp": 35.9,
      "injury": null
     },
@@ -7035,25 +7101,36 @@
      "injury": null
     },
     {
-     "appearance_id": "fb0960c1-7b5d-4731-9bfd-d8550deac554",
-     "player_id": "eaba77da-92c7-465f-93b1-be92b595a02b",
-     "first_name": "Ollie",
-     "last_name": "Gordon",
-     "team": "MIA",
-     "team_id": "9153e0a9-da83-5246-ba43-417537f1bcce",
-     "position": "RB",
+     "appearance_id": "f328993f-6469-42b7-a10f-75d0cda58004",
+     "player_id": "da1f257c-ac6f-4146-988a-e0d417ac1cda",
+     "first_name": "Mike",
+     "last_name": "Gesicki",
+     "team": "CIN",
+     "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
+     "position": "TE",
      "adp": 35.9,
-     "injury": "Doubtful"
+     "injury": null
     },
     {
-     "appearance_id": "0dae1c2b-0c1c-4055-930a-4487104bc77d",
-     "player_id": "c6c27b0d-56e1-46e1-b6a0-33a47445b3e9",
-     "first_name": "Sam",
-     "last_name": "Darnold",
-     "team": "SEA",
-     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
-     "position": "QB",
-     "adp": 36.0,
+     "appearance_id": "f63349d0-769e-4eb1-bb55-3ce1af97d3c9",
+     "player_id": "d151802e-d9d3-4a79-ba11-e50f25fcf6f8",
+     "first_name": "Sione",
+     "last_name": "Vaki",
+     "team": "DET",
+     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
+     "position": "RB",
+     "adp": 35.9,
+     "injury": null
+    },
+    {
+     "appearance_id": "0ccbf655-2e13-4489-a7f1-c875d500e4e8",
+     "player_id": "d74acd73-504a-4c9b-8aa6-fe602de560a8",
+     "first_name": "Keenan",
+     "last_name": "Allen",
+     "team": "SF",
+     "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
+     "position": "WR",
+     "adp": 35.9,
      "injury": null
     },
     {
@@ -7064,39 +7141,6 @@
      "team": "BAL",
      "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
      "position": "QB",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "ea376b26-eddd-4830-964d-5dfbd2f46c51",
-     "player_id": "56f7a603-f900-4d03-b066-da707e738d6d",
-     "first_name": "Tyler",
-     "last_name": "Higbee",
-     "team": "LAR",
-     "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
-     "position": "TE",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "973d4996-e667-4dbb-8c90-afad09e93528",
-     "player_id": "ed20073d-5c60-415b-92b7-e50da2942e8e",
-     "first_name": "Emmett",
-     "last_name": "Johnson",
-     "team": "KC",
-     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
-     "position": "RB",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "c9c887f5-6a83-46e9-85e2-2b8fe60f9ede",
-     "player_id": "fd3dce46-3c38-4ad4-bfc1-b72fad7ef755",
-     "first_name": "Cade",
-     "last_name": "Otton",
-     "team": "TB",
-     "team_id": "1a20f1da-c502-5224-9c4a-bc363174cd21",
-     "position": "TE",
      "adp": 36.0,
      "injury": null
     },
@@ -7134,12 +7178,56 @@
      "injury": null
     },
     {
-     "appearance_id": "8d783d1d-1067-415f-b47d-397151643030",
-     "player_id": "fe9a52e1-671b-41d1-b2ce-0a515dc65796",
-     "first_name": "Michael",
-     "last_name": "Mayer",
-     "team": "LV",
-     "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
+     "appearance_id": "f80caa24-46a1-455c-a3af-7b69c474330c",
+     "player_id": "87a920c7-894f-465b-b39c-fe9d3cb6a9a2",
+     "first_name": "Deebo",
+     "last_name": "Samuel",
+     "team": "SF",
+     "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
+     "position": "WR",
+     "adp": 36.0,
+     "injury": "Probable"
+    },
+    {
+     "appearance_id": "973d4996-e667-4dbb-8c90-afad09e93528",
+     "player_id": "ed20073d-5c60-415b-92b7-e50da2942e8e",
+     "first_name": "Emmett",
+     "last_name": "Johnson",
+     "team": "KC",
+     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
+     "position": "RB",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "ea376b26-eddd-4830-964d-5dfbd2f46c51",
+     "player_id": "56f7a603-f900-4d03-b066-da707e738d6d",
+     "first_name": "Tyler",
+     "last_name": "Higbee",
+     "team": "LAR",
+     "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
+     "position": "TE",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "75a99fc3-357d-40ca-8b02-bef917af8f31",
+     "player_id": "65f31977-db08-47a5-818f-ae5c9365bcfa",
+     "first_name": "Mark",
+     "last_name": "Andrews",
+     "team": "BAL",
+     "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
+     "position": "TE",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "c9c887f5-6a83-46e9-85e2-2b8fe60f9ede",
+     "player_id": "fd3dce46-3c38-4ad4-bfc1-b72fad7ef755",
+     "first_name": "Cade",
+     "last_name": "Otton",
+     "team": "TB",
+     "team_id": "1a20f1da-c502-5224-9c4a-bc363174cd21",
      "position": "TE",
      "adp": 36.0,
      "injury": null
@@ -7178,34 +7266,12 @@
      "injury": null
     },
     {
-     "appearance_id": "19d788de-0411-40ed-b5be-857c5ed34d58",
-     "player_id": "36ffcc88-5ca1-4b0e-9f02-028b5ba24be0",
-     "first_name": "Matthew",
-     "last_name": "Stafford",
-     "team": "LAR",
-     "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
-     "position": "QB",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
      "appearance_id": "ac4bb0e3-6e0f-4ac9-a95b-61d753771330",
      "player_id": "7fb56078-28d6-4b57-bd5a-866abdaed3dc",
      "first_name": "Jacory",
      "last_name": "Croskey-Merritt",
      "team": "WAS",
      "team_id": "a6d8dc19-daaf-5798-a8f2-df7f9fc9eecd",
-     "position": "RB",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "475e613d-22cb-4f23-b969-60cc92ff09c4",
-     "player_id": "df0c7db6-0a74-4343-a31e-0b64e2d6b0ea",
-     "first_name": "Kyren",
-     "last_name": "Williams",
-     "team": "LAR",
-     "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
      "position": "RB",
      "adp": 36.0,
      "injury": null
@@ -7229,17 +7295,6 @@
      "team": "CIN",
      "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
      "position": "RB",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "9c832e4a-c3ef-43dd-a669-22e91696fab4",
-     "player_id": "0e487aba-7a3e-4c33-a217-7b8214164f68",
-     "first_name": "Denzel",
-     "last_name": "Boston",
-     "team": "CLE",
-     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
-     "position": "WR",
      "adp": 36.0,
      "injury": null
     },
@@ -7277,15 +7332,19 @@
      "injury": null
     },
     {
-     "appearance_id": "f80caa24-46a1-455c-a3af-7b69c474330c",
-     "player_id": "87a920c7-894f-465b-b39c-fe9d3cb6a9a2",
-     "first_name": "Deebo",
-     "last_name": "Samuel",
-     "team": "SF",
-     "team_id": "7161e62b-de20-56e2-a300-0dc23637faaa",
-     "position": "WR",
+     "appearance_id": "5c05c9c1-1dd8-486f-9677-1e7bb1fa553d",
+     "player_id": "a843724e-65ce-429f-8ca8-0c3107a64c47",
+     "first_name": "Darren",
+     "last_name": "Waller",
+     "team": "CAR",
+     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
+     "position": "TE",
      "adp": 36.0,
-     "injury": "Probable"
+     "injury": "Questionable",
+     "pre_tag_adp": 35.9,
+     "pre_tag_at": "2026-12-09T192256Z",
+     "pre_tag_src": "this slate",
+     "pre_tag_passed": null
     },
     {
      "appearance_id": "b27b31db-302e-4c1f-aa11-3fb2f8a6ff4b",
@@ -7294,6 +7353,28 @@
      "last_name": "Ayomanor",
      "team": "TEN",
      "team_id": "f96aa8db-21c2-5b86-b49d-7e64b4eda61d",
+     "position": "WR",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "cd40aa8e-61d0-4ff5-9455-f0e4d961c9e7",
+     "player_id": "65a3b00f-0be9-4652-b7ce-d1d29816945d",
+     "first_name": "Tank",
+     "last_name": "Dell",
+     "team": "HOU",
+     "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
+     "position": "WR",
+     "adp": 36.0,
+     "injury": "Probable"
+    },
+    {
+     "appearance_id": "7b64c80f-16c4-4571-807d-9dc51048c6a9",
+     "player_id": "7131fd51-e10c-4fc8-840c-274f82210d19",
+     "first_name": "Quentin",
+     "last_name": "Johnston",
+     "team": "LAC",
+     "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
      "position": "WR",
      "adp": 36.0,
      "injury": null
@@ -7336,23 +7417,34 @@
      "injury": null
     },
     {
-     "appearance_id": "75a99fc3-357d-40ca-8b02-bef917af8f31",
-     "player_id": "65f31977-db08-47a5-818f-ae5c9365bcfa",
-     "first_name": "Mark",
-     "last_name": "Andrews",
-     "team": "BAL",
-     "team_id": "01bfe9d5-f671-57ed-aa60-249fcca9267c",
-     "position": "TE",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
      "appearance_id": "b9a3bae7-d42d-4c9c-963d-a7136dcc6146",
      "player_id": "40fd7bdd-746a-4a5d-a68c-12981e24b28e",
      "first_name": "David",
      "last_name": "Njoku",
      "team": "LAC",
      "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
+     "position": "TE",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "9f448bde-1489-4469-899d-4730b56862de",
+     "player_id": "556a7c29-a17d-4660-a21a-8d9406502fe1",
+     "first_name": "Emanuel",
+     "last_name": "Wilson",
+     "team": "SEA",
+     "team_id": "31631011-5902-52f6-ba01-c4c8d8eb3fd9",
+     "position": "RB",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "8d783d1d-1067-415f-b47d-397151643030",
+     "player_id": "fe9a52e1-671b-41d1-b2ce-0a515dc65796",
+     "first_name": "Michael",
+     "last_name": "Mayer",
+     "team": "LV",
+     "team_id": "5ce78c37-b02c-52da-9e4f-fcd65b6ccb76",
      "position": "TE",
      "adp": 36.0,
      "injury": null
@@ -7369,6 +7461,28 @@
      "injury": null
     },
     {
+     "appearance_id": "75177364-316f-48f9-986c-342c7560b59f",
+     "player_id": "b26d253f-6295-44a3-97e6-09e84c71bb48",
+     "first_name": "Tommy",
+     "last_name": "Tremble",
+     "team": "CAR",
+     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
+     "position": "TE",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "402c6480-2f36-4911-b7aa-4e995f663b6e",
+     "player_id": "6e4e0254-03c3-4541-9481-356b99453e96",
+     "first_name": "Greg",
+     "last_name": "Dulcich",
+     "team": "MIA",
+     "team_id": "9153e0a9-da83-5246-ba43-417537f1bcce",
+     "position": "TE",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
      "appearance_id": "b5d29d0c-c47f-4998-8472-4a8988575867",
      "player_id": "b88b6f62-94c2-4dc8-b170-7c8ed09f979d",
      "first_name": "Sam",
@@ -7376,6 +7490,17 @@
      "team": "CHI",
      "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
      "position": "TE",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "19d788de-0411-40ed-b5be-857c5ed34d58",
+     "player_id": "36ffcc88-5ca1-4b0e-9f02-028b5ba24be0",
+     "first_name": "Matthew",
+     "last_name": "Stafford",
+     "team": "LAR",
+     "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
+     "position": "QB",
      "adp": 36.0,
      "injury": null
     },
@@ -7413,24 +7538,35 @@
      "injury": null
     },
     {
-     "appearance_id": "6a9e2874-c1ab-41f1-a19a-af851e8874c6",
-     "player_id": "a9501bde-b214-42c6-9ee2-29a57b510953",
-     "first_name": "Raheim",
-     "last_name": "Sanders",
-     "team": "CLE",
-     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
+     "appearance_id": "475e613d-22cb-4f23-b969-60cc92ff09c4",
+     "player_id": "df0c7db6-0a74-4343-a31e-0b64e2d6b0ea",
+     "first_name": "Kyren",
+     "last_name": "Williams",
+     "team": "LAR",
+     "team_id": "d150534e-6a05-587b-b9e3-50ef86602e20",
      "position": "RB",
      "adp": 36.0,
      "injury": null
     },
     {
-     "appearance_id": "2b31666e-b485-4f14-a175-51f35be72234",
-     "player_id": "12955b39-c44d-41b4-8a6b-2c4990413acf",
-     "first_name": "Caleb",
-     "last_name": "Douglas",
-     "team": "MIA",
-     "team_id": "9153e0a9-da83-5246-ba43-417537f1bcce",
+     "appearance_id": "9c832e4a-c3ef-43dd-a669-22e91696fab4",
+     "player_id": "0e487aba-7a3e-4c33-a217-7b8214164f68",
+     "first_name": "Denzel",
+     "last_name": "Boston",
+     "team": "CLE",
+     "team_id": "338ae7df-02ad-5a94-9767-60f511bd55e1",
      "position": "WR",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "ccaaaa5c-9912-4b3f-9cd1-167e7f7bc055",
+     "player_id": "5abb3ca4-4a11-4f1c-8428-0b48b1b251fd",
+     "first_name": "Braelon",
+     "last_name": "Allen",
+     "team": "NYJ",
+     "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74",
+     "position": "RB",
      "adp": 36.0,
      "injury": null
     },
@@ -7457,71 +7593,23 @@
      "injury": null
     },
     {
-     "appearance_id": "93f8aeee-4c33-46ab-b530-c95bb8795b40",
-     "player_id": "89dc23ee-f751-477d-84a7-f330711ee432",
-     "first_name": "Adonai",
-     "last_name": "Mitchell",
-     "team": "NYJ",
-     "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74",
+     "appearance_id": "2b31666e-b485-4f14-a175-51f35be72234",
+     "player_id": "12955b39-c44d-41b4-8a6b-2c4990413acf",
+     "first_name": "Caleb",
+     "last_name": "Douglas",
+     "team": "MIA",
+     "team_id": "9153e0a9-da83-5246-ba43-417537f1bcce",
      "position": "WR",
      "adp": 36.0,
      "injury": null
     },
     {
-     "appearance_id": "5c05c9c1-1dd8-486f-9677-1e7bb1fa553d",
-     "player_id": "a843724e-65ce-429f-8ca8-0c3107a64c47",
-     "first_name": "Darren",
-     "last_name": "Waller",
-     "team": "CAR",
-     "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
-     "position": "TE",
-     "adp": 36.0,
-     "injury": "Questionable",
-     "pre_tag_adp": 35.9,
-     "pre_tag_at": "2026-12-09T192256Z",
-     "pre_tag_src": "this slate",
-     "pre_tag_passed": null
-    },
-    {
-     "appearance_id": "cd40aa8e-61d0-4ff5-9455-f0e4d961c9e7",
-     "player_id": "65a3b00f-0be9-4652-b7ce-d1d29816945d",
-     "first_name": "Tank",
-     "last_name": "Dell",
+     "appearance_id": "142ed737-7bf2-4bf4-9798-aa1e379952a8",
+     "player_id": "9bac385a-16a2-469d-adf8-1b1192547421",
+     "first_name": "Xavier",
+     "last_name": "Hutchinson",
      "team": "HOU",
      "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
-     "position": "WR",
-     "adp": 36.0,
-     "injury": "Probable"
-    },
-    {
-     "appearance_id": "7b64c80f-16c4-4571-807d-9dc51048c6a9",
-     "player_id": "7131fd51-e10c-4fc8-840c-274f82210d19",
-     "first_name": "Quentin",
-     "last_name": "Johnston",
-     "team": "LAC",
-     "team_id": "c7b497d4-18b6-522b-abaa-e5c3d24bc021",
-     "position": "WR",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "af65a0f6-bd79-48b5-92c6-81f236883821",
-     "player_id": "eb73db58-a2c6-4493-8ebc-d32ef72f00cd",
-     "first_name": "Devaughn",
-     "last_name": "Vele",
-     "team": "NO",
-     "team_id": "530518ed-91db-57c4-9077-27cc0dd9a293",
-     "position": "WR",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "7e1eb75b-783e-4ee4-93da-8ebc4ee24f3b",
-     "player_id": "1f7c7f56-b309-498f-8da4-e36a6385fa0c",
-     "first_name": "Anthony",
-     "last_name": "Gould",
-     "team": "IND",
-     "team_id": "f11f1cf1-9933-5203-8181-95020ee64399",
      "position": "WR",
      "adp": 36.0,
      "injury": null
@@ -7560,10 +7648,10 @@
      "injury": null
     },
     {
-     "appearance_id": "75177364-316f-48f9-986c-342c7560b59f",
-     "player_id": "b26d253f-6295-44a3-97e6-09e84c71bb48",
-     "first_name": "Tommy",
-     "last_name": "Tremble",
+     "appearance_id": "94df7815-e296-48de-9212-5ff341adba67",
+     "player_id": "c424b9c7-775f-4f2c-92e9-99af1b8093b0",
+     "first_name": "Mitchell",
+     "last_name": "Evans",
      "team": "CAR",
      "team_id": "17f3bc4a-e2d6-5dc5-a554-00549ff0139f",
      "position": "TE",
@@ -7571,35 +7659,24 @@
      "injury": null
     },
     {
-     "appearance_id": "402c6480-2f36-4911-b7aa-4e995f663b6e",
-     "player_id": "6e4e0254-03c3-4541-9481-356b99453e96",
-     "first_name": "Greg",
-     "last_name": "Dulcich",
-     "team": "MIA",
-     "team_id": "9153e0a9-da83-5246-ba43-417537f1bcce",
+     "appearance_id": "73aa07f3-500e-4a16-a22f-1f17022bb4a2",
+     "player_id": "03826128-13cd-4ea6-8b5f-911aa427db82",
+     "first_name": "Kenyon",
+     "last_name": "Sadiq",
+     "team": "NYJ",
+     "team_id": "516ded41-e882-5175-9a00-d0b4c028eb74",
      "position": "TE",
      "adp": 36.0,
      "injury": null
     },
     {
-     "appearance_id": "516236a5-8161-4da8-a350-2f59d4443819",
-     "player_id": "2aa9b28a-eb13-43b2-a933-582d438d5d79",
-     "first_name": "Isaac",
-     "last_name": "TeSlaa",
-     "team": "DET",
-     "team_id": "a8980eb6-327f-5bc5-abf9-de1e944b566d",
-     "position": "WR",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "162bb89f-b570-48f9-a1bf-0d5b6cbc448a",
-     "player_id": "60875711-004e-44b6-b5e6-b8e023b2ed63",
-     "first_name": "Noah",
-     "last_name": "Gray",
-     "team": "KC",
-     "team_id": "a6f458f4-5078-56e4-a839-af96f1191314",
-     "position": "TE",
+     "appearance_id": "7ad8bb4c-afe2-415d-b812-fff44c9d5232",
+     "player_id": "ac8d73bb-7129-4ebe-865d-851a3ccc90ad",
+     "first_name": "Salvon",
+     "last_name": "Ahmed",
+     "team": "CHI",
+     "team_id": "e8a4678a-ccdb-5f35-be13-aef6e59a5680",
+     "position": "RB",
      "adp": 36.0,
      "injury": null
     },
@@ -7622,17 +7699,6 @@
      "team": "HOU",
      "team_id": "4ab08caa-b79d-598e-82ef-0906a60d2a89",
      "position": "TE",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "cac344d3-da59-4359-bb0e-0c1688b2bc9a",
-     "player_id": "aacacd01-0896-4871-bc82-ca629e458735",
-     "first_name": "Colbie",
-     "last_name": "Young",
-     "team": "CIN",
-     "team_id": "ab235cf0-a041-5d36-8241-90a90f0dcb5e",
-     "position": "WR",
      "adp": 36.0,
      "injury": null
     },
@@ -10963,13 +11029,17 @@
       [
        "2026-12-13T03:22Z",
        584
+      ],
+      [
+       "2026-12-13T07:23Z",
+       692
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "6 person drafts - $1k to first!",
-     "entry_count": 584,
+     "entry_count": 692,
      "first_seen": "2026-12-06T21:15:18.484393+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 33,
      "slug": "the-playbook-12-13-2026",
      "status": "unfilled",
@@ -11370,13 +11440,17 @@
       [
        "2026-12-13T03:22Z",
        270
+      ],
+      [
+       "2026-12-13T07:23Z",
+       345
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "5 entry max - $5k to first!",
-     "entry_count": 270,
+     "entry_count": 345,
      "first_seen": "2026-12-07T21:22:51.201050+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 5,
      "slug": "fullback-dive-12-13-2026",
      "status": "unfilled",
@@ -11777,13 +11851,17 @@
       [
        "2026-12-13T03:22Z",
        3033
+      ],
+      [
+       "2026-12-13T07:23Z",
+       3811
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "20 entry max - $2k to first!",
-     "entry_count": 3033,
+     "entry_count": 3811,
      "first_seen": "2026-12-07T21:22:51.201050+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 20,
      "slug": "the-hurry-up-12-13-2026",
      "status": "unfilled",
@@ -12184,13 +12262,17 @@
       [
        "2026-12-13T03:22Z",
        6
+      ],
+      [
+       "2026-12-13T07:23Z",
+       8
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "Single Entry - $5k to first!",
-     "entry_count": 6,
+     "entry_count": 8,
      "first_seen": "2026-12-07T21:22:51.201050+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 1,
      "slug": "qb-sneak-12-13-2026",
      "status": "unfilled",
@@ -12591,13 +12673,17 @@
       [
        "2026-12-13T03:22Z",
        55
+      ],
+      [
+       "2026-12-13T07:23Z",
+       75
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "5 entry max - $5k to first!",
-     "entry_count": 55,
+     "entry_count": 75,
      "first_seen": "2026-12-07T21:22:51.201050+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 5,
      "slug": "da-bomb-12-13-2026",
      "status": "unfilled",
@@ -12958,13 +13044,17 @@
       [
        "2026-12-13T03:22Z",
        356
+      ],
+      [
+       "2026-12-13T07:23Z",
+       362
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "6 person drafts - Admin",
-     "entry_count": 356,
+     "entry_count": 362,
      "first_seen": "2026-12-08T15:22:46.989692+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 20,
      "slug": "ud-battle-royale-week-14-12-13-2026",
      "status": "unfilled",
@@ -13137,13 +13227,17 @@
       [
        "2026-12-13T03:22Z",
        228
+      ],
+      [
+       "2026-12-13T07:23Z",
+       314
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "Try out Drafts! Only for new drafters",
-     "entry_count": 228,
+     "entry_count": 314,
      "first_seen": "2026-12-10T23:22:52.338909+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 10,
      "slug": "nfl-week-14-draft-12-13-2026",
      "status": "unfilled",
@@ -13544,13 +13638,17 @@
       [
        "2026-12-13T03:22Z",
        10309
+      ],
+      [
+       "2026-12-13T07:23Z",
+       12182
       ]
      ],
      "cutoff_at": "2026-12-13T17:41:00Z",
      "description": "6 person drafts - $30k to first!",
-     "entry_count": 10309,
+     "entry_count": 12182,
      "first_seen": "2026-12-07T21:22:51.201050+00:00",
-     "last_seen": "2026-12-13T03:22:55.575037+00:00",
+     "last_seen": "2026-12-13T07:23:11.603106+00:00",
      "max_entries": 150,
      "slug": "battle-royale-week-14-12-13-2026",
      "status": "unfilled",
