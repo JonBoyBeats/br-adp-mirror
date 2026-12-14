@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:23:58Z",
+ "generated_at": "2026-12-14T14:23:49Z",
  "slates": [
   {
    "draft_group_id": 158232,
@@ -18528,11 +18528,62 @@
    ],
    "contests": [
     {
+     "id": 198798049,
+     "name": "NBA $200K Alley Oop [$50K to 1st]",
+     "entry_fee": 555,
+     "size": 400,
+     "entries": 67,
+     "prizes": 200000.0,
+     "max_per_user": 12,
+     "payouts": [
+      [
+       1,
+       1,
+       50000.0
+      ],
+      [
+       2,
+       2,
+       20000.0
+      ],
+      [
+       3,
+       3,
+       10000.0
+      ],
+      [
+       4,
+       5,
+       5000.0
+      ],
+      [
+       6,
+       7,
+       3000.0
+      ],
+      [
+       8,
+       19,
+       2000.0
+      ],
+      [
+       20,
+       41,
+       1500.0
+      ],
+      [
+       42,
+       88,
+       1000.0
+      ]
+     ]
+    },
+    {
      "id": 198798060,
      "name": "NBA $200K Fadeaway [$50K to 1st]",
      "entry_fee": 18,
      "size": 13071,
-     "entries": 1363,
+     "entries": 2195,
      "prizes": 200000.0,
      "max_per_user": 150,
      "payouts": [
@@ -18649,53 +18700,83 @@
      ]
     },
     {
-     "id": 198798049,
-     "name": "NBA $200K Alley Oop [$50K to 1st]",
-     "entry_fee": 555,
-     "size": 400,
-     "entries": 34,
-     "prizes": 200000.0,
+     "id": 198798071,
+     "name": "NBA $20K Finger Wag [$5K to 1st] ",
+     "entry_fee": 55,
+     "size": 413,
+     "entries": 132,
+     "prizes": 20000.0,
      "max_per_user": 12,
      "payouts": [
       [
        1,
        1,
-       50000.0
+       5000.0
       ],
       [
        2,
        2,
-       20000.0
+       2000.0
       ],
       [
        3,
        3,
-       10000.0
+       1000.0
       ],
       [
        4,
+       4,
+       800.0
+      ],
+      [
        5,
-       5000.0
+       5,
+       700.0
       ],
       [
        6,
        7,
-       3000.0
+       600.0
       ],
       [
        8,
+       10,
+       500.0
+      ],
+      [
+       11,
+       13,
+       400.0
+      ],
+      [
+       14,
+       16,
+       300.0
+      ],
+      [
+       17,
        19,
-       2000.0
+       200.0
       ],
       [
        20,
-       41,
-       1500.0
+       22,
+       100.0
       ],
       [
-       42,
-       88,
-       1000.0
+       23,
+       25,
+       95.0
+      ],
+      [
+       26,
+       44,
+       90.0
+      ],
+      [
+       45,
+       77,
+       85.0
       ]
      ]
     },
@@ -18704,7 +18785,7 @@
      "name": "NBA $60K Zone [$10K to 1st]",
      "entry_fee": 5,
      "size": 14268,
-     "entries": 2315,
+     "entries": 4213,
      "prizes": 60000.0,
      "max_per_user": 150,
      "payouts": [
@@ -18811,92 +18892,11 @@
      ]
     },
     {
-     "id": 198798071,
-     "name": "NBA $20K Finger Wag [$5K to 1st] ",
-     "entry_fee": 55,
-     "size": 413,
-     "entries": 62,
-     "prizes": 20000.0,
-     "max_per_user": 12,
-     "payouts": [
-      [
-       1,
-       1,
-       5000.0
-      ],
-      [
-       2,
-       2,
-       2000.0
-      ],
-      [
-       3,
-       3,
-       1000.0
-      ],
-      [
-       4,
-       4,
-       800.0
-      ],
-      [
-       5,
-       5,
-       700.0
-      ],
-      [
-       6,
-       7,
-       600.0
-      ],
-      [
-       8,
-       10,
-       500.0
-      ],
-      [
-       11,
-       13,
-       400.0
-      ],
-      [
-       14,
-       16,
-       300.0
-      ],
-      [
-       17,
-       19,
-       200.0
-      ],
-      [
-       20,
-       22,
-       100.0
-      ],
-      [
-       23,
-       25,
-       95.0
-      ],
-      [
-       26,
-       44,
-       90.0
-      ],
-      [
-       45,
-       77,
-       85.0
-      ]
-     ]
-    },
-    {
      "id": 198798064,
      "name": "NBA $30K Splash [3 Entry Max]",
      "entry_fee": 200,
      "size": 166,
-     "entries": 19,
+     "entries": 43,
      "prizes": 30000.0,
      "max_per_user": 3,
      "payouts": [
@@ -18957,7 +18957,7 @@
      "name": "NBA $25K Showtime [Single Entry]",
      "entry_fee": 100,
      "size": 277,
-     "entries": 44,
+     "entries": 73,
      "prizes": 25000.0,
      "max_per_user": 1,
      "payouts": [
@@ -19018,7 +19018,7 @@
      "name": "NBA $5K Showtime [Single Entry]",
      "entry_fee": 100,
      "size": 55,
-     "entries": 2,
+     "entries": 7,
      "prizes": 5000.0,
      "max_per_user": 1,
      "payouts": [
@@ -19069,7 +19069,7 @@
      "name": "NBA $20K Four Point Play [20 Entry Max]",
      "entry_fee": 4,
      "size": 5945,
-     "entries": 1121,
+     "entries": 1704,
      "prizes": 20000.0,
      "max_per_user": 20,
      "payouts": [
@@ -19180,7 +19180,7 @@
      "name": "NBA $25K mini-MAX [150 Entry Max]",
      "entry_fee": 0.5,
      "size": 59453,
-     "entries": 10899,
+     "entries": 17758,
      "prizes": 25000.0,
      "max_per_user": 150,
      "payouts": [
@@ -19334,7 +19334,7 @@
      "name": "NBA Single Entry $25 Double Up",
      "entry_fee": 25,
      "size": 137,
-     "entries": 37,
+     "entries": 58,
      "prizes": 3000.0,
      "max_per_user": 1,
      "payouts": [
@@ -19350,7 +19350,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 229,
-     "entries": 58,
+     "entries": 90,
      "prizes": 1000.0,
      "max_per_user": 6,
      "payouts": [
@@ -19366,32 +19366,25 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 45,
-     "entries": 15,
+     "entries": 23,
      "prizes": 1000.0,
      "max_per_user": 1
     },
     {
-     "id": 198783167,
-     "name": "NBA Single Entry $10 Double Up",
-     "entry_fee": 10,
-     "size": 229,
-     "entries": 51,
+     "id": 198783163,
+     "name": "NBA Single Entry $50 Double Up",
+     "entry_fee": 50,
+     "size": 45,
+     "entries": 25,
      "prizes": 2000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       100,
-       20.0
-      ]
-     ]
+     "max_per_user": 1
     },
     {
      "id": 198783162,
      "name": "NBA Single Entry $100 Double Up",
      "entry_fee": 100,
      "size": 33,
-     "entries": 10,
+     "entries": 16,
      "prizes": 3000.0,
      "max_per_user": 1
     },
@@ -19400,33 +19393,16 @@
      "name": "NBA $20K Hall of Famer [$10K to 1st]",
      "entry_fee": 2120,
      "size": 10,
-     "entries": 0,
+     "entries": 2,
      "prizes": 20000.0,
      "max_per_user": 1
-    },
-    {
-     "id": 198784245,
-     "name": "NBA Satellite to NFL $4,444 Fantasy Football MEGA Millionaire",
-     "entry_fee": 448,
-     "size": 11,
-     "entries": 0,
-     "prizes": 4444.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       4444.0
-      ]
-     ],
-     "tickets": true
     },
     {
      "id": 198784246,
      "name": "NBA Satellite to NFL $4,444 Fantasy Football MEGA Millionaire",
      "entry_fee": 176,
      "size": 28,
-     "entries": 0,
+     "entries": 4,
      "prizes": 4444.0,
      "max_per_user": 1,
      "payouts": [
@@ -19439,18 +19415,35 @@
      "tickets": true
     },
     {
-     "id": 198784257,
-     "name": "NBA Satellite to NFL 1-3 Ultimate Main Event",
-     "entry_fee": 67,
-     "size": 67,
-     "entries": 0,
-     "prizes": 4000.0,
-     "max_per_user": 2,
+     "id": 198784245,
+     "name": "NBA Satellite to NFL $4,444 Fantasy Football MEGA Millionaire",
+     "entry_fee": 448,
+     "size": 11,
+     "entries": 2,
+     "prizes": 4444.0,
+     "max_per_user": 1,
      "payouts": [
       [
        1,
        1,
-       4000.0
+       4444.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198784263,
+     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
+     "entry_fee": 29,
+     "size": 100,
+     "entries": 10,
+     "prizes": 2500.0,
+     "max_per_user": 3,
+     "payouts": [
+      [
+       1,
+       1000,
+       2.5
       ]
      ],
      "tickets": true
@@ -19460,7 +19453,7 @@
      "name": "NBA $30K Thunderdome [Must Fill]",
      "entry_fee": 5300,
      "size": 6,
-     "entries": 0,
+     "entries": 1,
      "prizes": 30000.0,
      "max_per_user": 1
     },
@@ -19469,7 +19462,7 @@
      "name": "NBA $20K Thunderdome [Must Fill]",
      "entry_fee": 5300,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 20000.0,
      "max_per_user": 1
     },
@@ -19478,7 +19471,7 @@
      "name": "NBA $15K Thunderdome [Must Fill]",
      "entry_fee": 5300,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 15000.0,
      "max_per_user": 1
     },
@@ -19487,7 +19480,7 @@
      "name": "NBA $8K High Five [Single Entry]",
      "entry_fee": 5,
      "size": 1902,
-     "entries": 250,
+     "entries": 401,
      "prizes": 8000.0,
      "max_per_user": 1,
      "payouts": [
@@ -19588,7 +19581,7 @@
      "name": "NBA $12K And-One [20 Entry Max]",
      "entry_fee": 1,
      "size": 14268,
-     "entries": 2585,
+     "entries": 4106,
      "prizes": 12000.0,
      "max_per_user": 20,
      "payouts": [
@@ -19710,173 +19703,11 @@
      ]
     },
     {
-     "id": 198783155,
-     "name": "NBA $10K Mid Range Jumper [Single Entry]",
-     "entry_fee": 40,
-     "size": 291,
-     "entries": 45,
-     "prizes": 10000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       1000.0
-      ],
-      [
-       2,
-       2,
-       800.0
-      ],
-      [
-       3,
-       3,
-       600.0
-      ],
-      [
-       4,
-       4,
-       500.0
-      ],
-      [
-       5,
-       5,
-       400.0
-      ],
-      [
-       6,
-       6,
-       300.0
-      ],
-      [
-       7,
-       8,
-       250.0
-      ],
-      [
-       9,
-       11,
-       200.0
-      ],
-      [
-       12,
-       15,
-       160.0
-      ],
-      [
-       16,
-       22,
-       120.0
-      ],
-      [
-       23,
-       37,
-       100.0
-      ],
-      [
-       38,
-       66,
-       80.0
-      ]
-     ]
-    },
-    {
-     "id": 198783158,
-     "name": "NBA $8K Pick and Roll [Single Entry]",
-     "entry_fee": 12,
-     "size": 784,
-     "entries": 123,
-     "prizes": 8000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       900.0
-      ],
-      [
-       2,
-       2,
-       650.0
-      ],
-      [
-       3,
-       3,
-       450.0
-      ],
-      [
-       4,
-       4,
-       250.0
-      ],
-      [
-       5,
-       5,
-       200.0
-      ],
-      [
-       6,
-       6,
-       150.0
-      ],
-      [
-       7,
-       7,
-       125.0
-      ],
-      [
-       8,
-       8,
-       100.0
-      ],
-      [
-       9,
-       10,
-       80.0
-      ],
-      [
-       11,
-       13,
-       70.0
-      ],
-      [
-       14,
-       16,
-       60.0
-      ],
-      [
-       17,
-       21,
-       50.0
-      ],
-      [
-       22,
-       31,
-       40.0
-      ],
-      [
-       32,
-       51,
-       35.0
-      ],
-      [
-       52,
-       91,
-       30.0
-      ],
-      [
-       92,
-       174,
-       25.0
-      ]
-     ]
-    },
-    {
      "id": 198783148,
      "name": "NBA $8.5K mini-MAX [150 Entry Max]",
      "entry_fee": 2,
      "size": 5053,
-     "entries": 951,
+     "entries": 1061,
      "prizes": 8500.0,
      "max_per_user": 150,
      "payouts": [
@@ -19973,20 +19804,173 @@
      ]
     },
     {
-     "id": 198783152,
-     "name": "NBA $4.8K Money Ball [Single Entry]",
-     "entry_fee": 333,
-     "size": 16,
-     "entries": 2,
-     "prizes": 4800.0,
-     "max_per_user": 1
+     "id": 198783155,
+     "name": "NBA $10K Mid Range Jumper [Single Entry]",
+     "entry_fee": 40,
+     "size": 291,
+     "entries": 68,
+     "prizes": 10000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       1000.0
+      ],
+      [
+       2,
+       2,
+       800.0
+      ],
+      [
+       3,
+       3,
+       600.0
+      ],
+      [
+       4,
+       4,
+       500.0
+      ],
+      [
+       5,
+       5,
+       400.0
+      ],
+      [
+       6,
+       6,
+       300.0
+      ],
+      [
+       7,
+       8,
+       250.0
+      ],
+      [
+       9,
+       11,
+       200.0
+      ],
+      [
+       12,
+       15,
+       160.0
+      ],
+      [
+       16,
+       22,
+       120.0
+      ],
+      [
+       23,
+       37,
+       100.0
+      ],
+      [
+       38,
+       66,
+       80.0
+      ]
+     ]
+    },
+    {
+     "id": 198783158,
+     "name": "NBA $8K Pick and Roll [Single Entry]",
+     "entry_fee": 12,
+     "size": 784,
+     "entries": 190,
+     "prizes": 8000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       900.0
+      ],
+      [
+       2,
+       2,
+       650.0
+      ],
+      [
+       3,
+       3,
+       450.0
+      ],
+      [
+       4,
+       4,
+       250.0
+      ],
+      [
+       5,
+       5,
+       200.0
+      ],
+      [
+       6,
+       6,
+       150.0
+      ],
+      [
+       7,
+       7,
+       125.0
+      ],
+      [
+       8,
+       8,
+       100.0
+      ],
+      [
+       9,
+       10,
+       80.0
+      ],
+      [
+       11,
+       13,
+       70.0
+      ],
+      [
+       14,
+       16,
+       60.0
+      ],
+      [
+       17,
+       21,
+       50.0
+      ],
+      [
+       22,
+       31,
+       40.0
+      ],
+      [
+       32,
+       51,
+       35.0
+      ],
+      [
+       52,
+       91,
+       30.0
+      ],
+      [
+       92,
+       174,
+       25.0
+      ]
+     ]
     },
     {
      "id": 198783156,
      "name": "NBA $5K Euro Step [4 Entry Max]",
      "entry_fee": 40,
      "size": 145,
-     "entries": 14,
+     "entries": 36,
      "prizes": 5000.0,
      "max_per_user": 4,
      "payouts": [
@@ -20043,20 +20027,202 @@
      ]
     },
     {
+     "id": 198783152,
+     "name": "NBA $4.8K Money Ball [Single Entry]",
+     "entry_fee": 333,
+     "size": 16,
+     "entries": 7,
+     "prizes": 4800.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198783146,
+     "name": "NBA $3K Buzzer Beater [3 Entry Max]",
+     "entry_fee": 20,
+     "size": 176,
+     "entries": 59,
+     "prizes": 3000.0,
+     "max_per_user": 3,
+     "payouts": [
+      [
+       1,
+       1,
+       350.0
+      ],
+      [
+       2,
+       2,
+       300.0
+      ],
+      [
+       3,
+       3,
+       250.0
+      ],
+      [
+       4,
+       4,
+       200.0
+      ],
+      [
+       5,
+       5,
+       150.0
+      ],
+      [
+       6,
+       6,
+       120.0
+      ],
+      [
+       7,
+       7,
+       100.0
+      ],
+      [
+       8,
+       8,
+       80.0
+      ],
+      [
+       9,
+       10,
+       70.0
+      ],
+      [
+       11,
+       13,
+       60.0
+      ],
+      [
+       14,
+       22,
+       50.0
+      ],
+      [
+       23,
+       39,
+       40.0
+      ]
+     ]
+    },
+    {
      "id": 198783151,
      "name": "NBA $4K Swish [Single Entry]",
      "entry_fee": 400,
      "size": 11,
-     "entries": 1,
+     "entries": 4,
      "prizes": 4000.0,
      "max_per_user": 1
+    },
+    {
+     "id": 198784257,
+     "name": "NBA Satellite to NFL 1-3 Ultimate Main Event",
+     "entry_fee": 67,
+     "size": 67,
+     "entries": 5,
+     "prizes": 4000.0,
+     "max_per_user": 2,
+     "payouts": [
+      [
+       1,
+       1,
+       4000.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198784258,
+     "name": "NBA Satellite to NFL 1-3 Ultimate Main Event",
+     "entry_fee": 444,
+     "size": 10,
+     "entries": 2,
+     "prizes": 4000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       4000.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198784264,
+     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
+     "entry_fee": 42,
+     "size": 69,
+     "entries": 9,
+     "prizes": 2500.0,
+     "max_per_user": 2,
+     "payouts": [
+      [
+       1,
+       1000,
+       2.5
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198784265,
+     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
+     "entry_fee": 111,
+     "size": 25,
+     "entries": 3,
+     "prizes": 2500.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1000,
+       2.5
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198784268,
+     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
+     "entry_fee": 250,
+     "size": 11,
+     "entries": 3,
+     "prizes": 2500.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1000,
+       2.5
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198784267,
+     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
+     "entry_fee": 250,
+     "size": 11,
+     "entries": 2,
+     "prizes": 2500.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1000,
+       2.5
+      ]
+     ],
+     "tickets": true
     },
     {
      "id": 198783147,
      "name": "NBA $3K Hot Shot [3 Entry Max]",
      "entry_fee": 3,
      "size": 1189,
-     "entries": 235,
+     "entries": 354,
      "prizes": 3000.0,
      "max_per_user": 3,
      "payouts": [
@@ -20138,167 +20304,11 @@
      ]
     },
     {
-     "id": 198784258,
-     "name": "NBA Satellite to NFL 1-3 Ultimate Main Event",
-     "entry_fee": 444,
-     "size": 10,
-     "entries": 0,
-     "prizes": 4000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       4000.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198784264,
-     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
-     "entry_fee": 42,
-     "size": 69,
-     "entries": 3,
-     "prizes": 2500.0,
-     "max_per_user": 2,
-     "payouts": [
-      [
-       1,
-       1000,
-       2.5
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198784312,
-     "name": "NBA Satellite to $725 FBWC Qualifier",
-     "entry_fee": 82,
-     "size": 10,
-     "entries": 1,
-     "prizes": 725.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       725.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198784263,
-     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
-     "entry_fee": 29,
-     "size": 100,
-     "entries": 1,
-     "prizes": 2500.0,
-     "max_per_user": 3,
-     "payouts": [
-      [
-       1,
-       1000,
-       2.5
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198784265,
-     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
-     "entry_fee": 111,
-     "size": 25,
-     "entries": 0,
-     "prizes": 2500.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1000,
-       2.5
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198783146,
-     "name": "NBA $3K Buzzer Beater [3 Entry Max]",
-     "entry_fee": 20,
-     "size": 176,
-     "entries": 37,
-     "prizes": 3000.0,
-     "max_per_user": 3,
-     "payouts": [
-      [
-       1,
-       1,
-       350.0
-      ],
-      [
-       2,
-       2,
-       300.0
-      ],
-      [
-       3,
-       3,
-       250.0
-      ],
-      [
-       4,
-       4,
-       200.0
-      ],
-      [
-       5,
-       5,
-       150.0
-      ],
-      [
-       6,
-       6,
-       120.0
-      ],
-      [
-       7,
-       7,
-       100.0
-      ],
-      [
-       8,
-       8,
-       80.0
-      ],
-      [
-       9,
-       10,
-       70.0
-      ],
-      [
-       11,
-       13,
-       60.0
-      ],
-      [
-       14,
-       22,
-       50.0
-      ],
-      [
-       23,
-       39,
-       40.0
-      ]
-     ]
-    },
-    {
      "id": 198783157,
      "name": "NBA $1.5K Fast Break [Single Entry]",
      "entry_fee": 27,
      "size": 64,
-     "entries": 6,
+     "entries": 12,
      "prizes": 1500.0,
      "max_per_user": 1,
      "payouts": [
@@ -20349,7 +20359,7 @@
      "name": "NBA $2.5K Quarter Jukebox [Just $0.25!]",
      "entry_fee": 0.25,
      "size": 11890,
-     "entries": 2448,
+     "entries": 3681,
      "prizes": 2500.0,
      "max_per_user": 20,
      "payouts": [
@@ -20446,11 +20456,47 @@
      ]
     },
     {
+     "id": 198783145,
+     "name": "NBA $1K Ankle Breaker [Single Entry]",
+     "entry_fee": 50,
+     "size": 22,
+     "entries": 7,
+     "prizes": 1000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       300.0
+      ],
+      [
+       2,
+       2,
+       250.0
+      ],
+      [
+       3,
+       3,
+       200.0
+      ],
+      [
+       4,
+       4,
+       150.0
+      ],
+      [
+       5,
+       5,
+       100.0
+      ]
+     ]
+    },
+    {
      "id": 198783160,
      "name": "NBA $1K Elbow Shot [Single Entry] ",
      "entry_fee": 2,
      "size": 594,
-     "entries": 134,
+     "entries": 213,
      "prizes": 1000.0,
      "max_per_user": 1,
      "payouts": [
@@ -20512,56 +20558,27 @@
      ]
     },
     {
-     "id": 198783145,
-     "name": "NBA $1K Ankle Breaker [Single Entry]",
-     "entry_fee": 50,
-     "size": 22,
-     "entries": 2,
-     "prizes": 1000.0,
+     "id": 198783167,
+     "name": "NBA Single Entry $10 Double Up",
+     "entry_fee": 10,
+     "size": 229,
+     "entries": 87,
+     "prizes": 2000.0,
      "max_per_user": 1,
      "payouts": [
       [
        1,
-       1,
-       300.0
-      ],
-      [
-       2,
-       2,
-       250.0
-      ],
-      [
-       3,
-       3,
-       200.0
-      ],
-      [
-       4,
-       4,
-       150.0
-      ],
-      [
-       5,
-       5,
-       100.0
+       100,
+       20.0
       ]
      ]
-    },
-    {
-     "id": 198783163,
-     "name": "NBA Single Entry $50 Double Up",
-     "entry_fee": 50,
-     "size": 45,
-     "entries": 14,
-     "prizes": 2000.0,
-     "max_per_user": 1
     },
     {
      "id": 198783169,
      "name": "NBA $2 Double Up",
      "entry_fee": 2,
      "size": 574,
-     "entries": 126,
+     "entries": 231,
      "prizes": 1000.0,
      "max_per_user": 17,
      "payouts": [
@@ -20577,43 +20594,9 @@
      "name": "NBA $50 Double Up",
      "entry_fee": 50,
      "size": 22,
-     "entries": 10,
+     "entries": 16,
      "prizes": 1000.0,
      "max_per_user": 1
-    },
-    {
-     "id": 198784268,
-     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
-     "entry_fee": 250,
-     "size": 11,
-     "entries": 0,
-     "prizes": 2500.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1000,
-       2.5
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198784267,
-     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
-     "entry_fee": 250,
-     "size": 11,
-     "entries": 0,
-     "prizes": 2500.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1000,
-       2.5
-      ]
-     ],
-     "tickets": true
     },
     {
      "id": 198784270,
@@ -20654,7 +20637,7 @@
      "name": "NBA Satellite to $725 FBWC Qualifier",
      "entry_fee": 8,
      "size": 106,
-     "entries": 12,
+     "entries": 19,
      "prizes": 725.0,
      "max_per_user": 3,
      "payouts": [
@@ -20667,28 +20650,11 @@
      "tickets": true
     },
     {
-     "id": 198784250,
-     "name": "NBA Satellite to NFL $555 Fantasy Football Millionaire",
-     "entry_fee": 9,
-     "size": 72,
-     "entries": 12,
-     "prizes": 555.0,
-     "max_per_user": 2,
-     "payouts": [
-      [
-       1,
-       1,
-       555.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
      "id": 198784251,
      "name": "NBA Satellite to NFL $555 Fantasy Football Millionaire",
      "entry_fee": 6,
      "size": 108,
-     "entries": 15,
+     "entries": 26,
      "prizes": 555.0,
      "max_per_user": 3,
      "payouts": [
@@ -20701,11 +20667,45 @@
      "tickets": true
     },
     {
+     "id": 198784250,
+     "name": "NBA Satellite to NFL $555 Fantasy Football Millionaire",
+     "entry_fee": 9,
+     "size": 72,
+     "entries": 20,
+     "prizes": 555.0,
+     "max_per_user": 2,
+     "payouts": [
+      [
+       1,
+       1,
+       555.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198784312,
+     "name": "NBA Satellite to $725 FBWC Qualifier",
+     "entry_fee": 82,
+     "size": 10,
+     "entries": 2,
+     "prizes": 725.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       725.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
      "id": 198784249,
      "name": "NBA Satellite to NFL $555 Fantasy Football Millionaire",
      "entry_fee": 90,
      "size": 7,
-     "entries": 0,
+     "entries": 2,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -20722,7 +20722,7 @@
      "name": "NBA Satellite to NHL 2-23 $555 Barn Bash",
      "entry_fee": 43,
      "size": 15,
-     "entries": 0,
+     "entries": 1,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -20739,7 +20739,7 @@
      "name": "NBA $100K NBA Pocket Cup mini-MAX Qualifier #56 [150 Entry Max]",
      "entry_fee": 0.25,
      "size": 5017,
-     "entries": 1711,
+     "entries": 2057,
      "prizes": 1055.0,
      "max_per_user": 150,
      "payouts": [
@@ -20805,7 +20805,7 @@
      "name": "NBA $1K Daily Dollar [Single Entry]",
      "entry_fee": 1,
      "size": 1189,
-     "entries": 278,
+     "entries": 405,
      "prizes": 1000.0,
      "max_per_user": 1,
      "payouts": [
@@ -20901,16 +20901,16 @@
      "name": "NBA $4K All-Star (Must Fill)",
      "entry_fee": 1060,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4000.0,
      "max_per_user": 1
     },
     {
-     "id": 198805723,
+     "id": 198805968,
      "name": "NBA $267 Winner Take All [$1K to 1st] (Must Fill)",
      "entry_fee": 267,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 1000.0,
      "max_per_user": 1
     },
@@ -20919,16 +20919,16 @@
      "name": "NBA $100 Winner Take All [$460 to 1st] (Must Fill)",
      "entry_fee": 100,
      "size": 5,
-     "entries": 0,
+     "entries": 2,
      "prizes": 460.0,
      "max_per_user": 1
     },
     {
-     "id": 198784172,
+     "id": 198784173,
      "name": "NBA $250 Dime Time [Just $0.10!]",
      "entry_fee": 0.1,
      "size": 2972,
-     "entries": 1385,
+     "entries": 1846,
      "prizes": 250.0,
      "max_per_user": 20,
      "payouts": [
@@ -21005,11 +21005,11 @@
      ]
     },
     {
-     "id": 198784173,
+     "id": 198784172,
      "name": "NBA $250 Dime Time [Just $0.10!]",
      "entry_fee": 0.1,
      "size": 2972,
-     "entries": 1274,
+     "entries": 1959,
      "prizes": 250.0,
      "max_per_user": 20,
      "payouts": [
@@ -21090,7 +21090,7 @@
      "name": "NBA Satellite to NBA $888 MEGA 8's Special (Jan)",
      "entry_fee": 140,
      "size": 7,
-     "entries": 0,
+     "entries": 1,
      "prizes": 888.0,
      "max_per_user": 1,
      "payouts": [
@@ -21107,7 +21107,7 @@
      "name": "NBA Satellite to NFL $4,444 Fantasy Football MEGA Millionaire [Must Fill]",
      "entry_fee": 1570,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4444.0,
      "max_per_user": 1,
      "payouts": [
@@ -21124,7 +21124,7 @@
      "name": "NBA Satellite to NFL $4,444 Fantasy Football MEGA Millionaire [Must Fill]",
      "entry_fee": 1570,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4444.0,
      "max_per_user": 1,
      "payouts": [
@@ -21175,7 +21175,7 @@
      "name": "NBA Satellite to NFL 1-3 Ultimate Main Event [Must Fill]",
      "entry_fee": 1413,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4000.0,
      "max_per_user": 1,
      "payouts": [
@@ -21192,7 +21192,7 @@
      "name": "NBA Satellite to NFL 1-3 Ultimate Main Event [Must Fill]",
      "entry_fee": 1413,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4000.0,
      "max_per_user": 1,
      "payouts": [
@@ -21209,7 +21209,7 @@
      "name": "NBA Satellite to NFL 1-3 Ultimate Main Event [Must Fill]",
      "entry_fee": 1413,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4000.0,
      "max_per_user": 1,
      "payouts": [
@@ -21277,7 +21277,7 @@
      "name": "NBA Satellite to NFL $555 Fantasy Football Millionaire [Must Fill]",
      "entry_fee": 201,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -21294,7 +21294,7 @@
      "name": "NBA Satellite to NFL $555 Fantasy Football Millionaire [Must Fill]",
      "entry_fee": 201,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -21311,7 +21311,7 @@
      "name": "NBA Satellite to NHL 2-23 $555 Barn Bash [Must Fill]",
      "entry_fee": 201,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -21328,7 +21328,7 @@
      "name": "NBA Satellite to NHL 2-23 $555 Barn Bash [Must Fill]",
      "entry_fee": 201,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -21345,7 +21345,7 @@
      "name": "NBA Satellite to NFL 12-27 Ultimate Main Event MEGASat",
      "entry_fee": 5,
      "size": 71,
-     "entries": 7,
+     "entries": 12,
      "prizes": 300.0,
      "max_per_user": 2,
      "payouts": [
@@ -21362,7 +21362,7 @@
      "name": "NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [4x]",
      "entry_fee": 3,
      "size": 39,
-     "entries": 3,
+     "entries": 6,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -21413,7 +21413,7 @@
      "name": "NBA Satellite to 1-21 $25 PGA Season Tee Off",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 22,
+     "entries": 35,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -21430,7 +21430,7 @@
      "name": "NBA Satellite to 1-21 $25 PGA Season Tee Off",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 19,
+     "entries": 31,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -21447,7 +21447,7 @@
      "name": "NBA Satellite to 1-21 $25 PGA Season Tee Off",
      "entry_fee": 1,
      "size": 29,
-     "entries": 4,
+     "entries": 9,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -21464,7 +21464,7 @@
      "name": "NBA Satellite to 1-21 $25 PGA Season Tee Off",
      "entry_fee": 1,
      "size": 29,
-     "entries": 4,
+     "entries": 5,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -21477,13 +21477,13 @@
      "tickets": true
     },
     {
-     "id": 198784310,
+     "id": 198784309,
      "name": "NBA Satellite to NAS 2-21 Million Dollar Race",
-     "entry_fee": 0.25,
-     "size": 71,
-     "entries": 12,
+     "entry_fee": 0.1,
+     "size": 178,
+     "entries": 33,
      "prizes": 15.0,
-     "max_per_user": 2,
+     "max_per_user": 5,
      "payouts": [
       [
        1,
@@ -21494,13 +21494,13 @@
      "tickets": true
     },
     {
-     "id": 198784309,
+     "id": 198784310,
      "name": "NBA Satellite to NAS 2-21 Million Dollar Race",
-     "entry_fee": 0.1,
-     "size": 178,
-     "entries": 24,
+     "entry_fee": 0.25,
+     "size": 71,
+     "entries": 20,
      "prizes": 15.0,
-     "max_per_user": 5,
+     "max_per_user": 2,
      "payouts": [
       [
        1,
@@ -21515,26 +21515,9 @@
      "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16)",
      "entry_fee": 3,
      "size": 87,
-     "entries": 9,
+     "entries": 16,
      "prizes": 222.0,
      "max_per_user": 2,
-     "payouts": [
-      [
-       1,
-       1,
-       222.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198784275,
-     "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16)",
-     "entry_fee": 9,
-     "size": 29,
-     "entries": 0,
-     "prizes": 222.0,
-     "max_per_user": 1,
      "payouts": [
       [
        1,
@@ -21549,7 +21532,24 @@
      "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16)",
      "entry_fee": 20,
      "size": 13,
-     "entries": 0,
+     "entries": 2,
+     "prizes": 222.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       222.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 198784275,
+     "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16)",
+     "entry_fee": 9,
+     "size": 29,
+     "entries": 2,
      "prizes": 222.0,
      "max_per_user": 1,
      "payouts": [
@@ -21566,7 +21566,7 @@
      "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16)",
      "entry_fee": 43,
      "size": 6,
-     "entries": 0,
+     "entries": 2,
      "prizes": 222.0,
      "max_per_user": 1,
      "payouts": [
@@ -21583,7 +21583,7 @@
      "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16)",
      "entry_fee": 1,
      "size": 263,
-     "entries": 40,
+     "entries": 51,
      "prizes": 222.0,
      "max_per_user": 7,
      "payouts": [
@@ -21613,11 +21613,11 @@
      "tickets": true
     },
     {
-     "id": 198784279,
+     "id": 198805953,
      "name": "NBA NBA Satellite to NBA $25 Holiday BBall Special (12-25) [Must Fill]",
      "entry_fee": 9,
      "size": 3,
-     "entries": 1,
+     "entries": 0,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -21630,7 +21630,7 @@
      "tickets": true
     },
     {
-     "id": 198784278,
+     "id": 198784279,
      "name": "NBA NBA Satellite to NBA $25 Holiday BBall Special (12-25) [Must Fill]",
      "entry_fee": 9,
      "size": 3,
@@ -21651,7 +21651,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill]",
      "entry_fee": 9,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -21770,7 +21770,7 @@
      "name": "NBA Satellite to NFL 12-27 Ultimate Main Event MEGASat [Must Fill]",
      "entry_fee": 106,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 300.0,
      "max_per_user": 1,
      "payouts": [
@@ -21787,7 +21787,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 108,
+     "entries": 159,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -21804,7 +21804,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 86,
+     "entries": 130,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -21821,7 +21821,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 33,
+     "entries": 56,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -21838,7 +21838,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 32,
+     "entries": 58,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -21855,7 +21855,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 1,
      "size": 29,
-     "entries": 10,
+     "entries": 21,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -21872,7 +21872,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 1,
      "size": 29,
-     "entries": 6,
+     "entries": 14,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -21889,7 +21889,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 2,
      "size": 14,
-     "entries": 3,
+     "entries": 8,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -21957,7 +21957,7 @@
      "name": "NBA Satellite to NHL 2-19 $5 Poke Check",
      "entry_fee": 0.25,
      "size": 23,
-     "entries": 5,
+     "entries": 12,
      "prizes": 5.0,
      "max_per_user": 1,
      "payouts": [
@@ -21974,7 +21974,7 @@
      "name": "NBA Satellite to NHL 2-19 $5 Poke Check",
      "entry_fee": 0.25,
      "size": 23,
-     "entries": 6,
+     "entries": 13,
      "prizes": 5.0,
      "max_per_user": 1,
      "payouts": [
@@ -21991,7 +21991,7 @@
      "name": "NBA Satellite to NHL 2-19 $5 Poke Check",
      "entry_fee": 0.1,
      "size": 59,
-     "entries": 13,
+     "entries": 25,
      "prizes": 5.0,
      "max_per_user": 1,
      "payouts": [
@@ -22059,7 +22059,7 @@
      "name": "NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [2x]",
      "entry_fee": 0.1,
      "size": 594,
-     "entries": 127,
+     "entries": 146,
      "prizes": 50.0,
      "max_per_user": 17,
      "payouts": [
@@ -22076,7 +22076,7 @@
      "name": "NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [2x]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 49,
+     "entries": 66,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -22093,7 +22093,7 @@
      "name": "NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [2x]",
      "entry_fee": 0.5,
      "size": 118,
-     "entries": 24,
+     "entries": 36,
      "prizes": 50.0,
      "max_per_user": 3,
      "payouts": [
@@ -22110,7 +22110,7 @@
      "name": "NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [2x]",
      "entry_fee": 3,
      "size": 19,
-     "entries": 4,
+     "entries": 5,
      "prizes": 50.0,
      "max_per_user": 1,
      "payouts": [
@@ -22127,7 +22127,7 @@
      "name": "NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [2x]",
      "entry_fee": 3,
      "size": 19,
-     "entries": 2,
+     "entries": 3,
      "prizes": 50.0,
      "max_per_user": 1,
      "payouts": [
@@ -22144,7 +22144,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 95,
+     "entries": 112,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -22161,7 +22161,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 71,
+     "entries": 88,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -22178,7 +22178,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 61,
+     "entries": 78,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -22195,7 +22195,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 70,
+     "entries": 86,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -22212,7 +22212,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.5,
      "size": 59,
-     "entries": 13,
+     "entries": 20,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22229,7 +22229,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.5,
      "size": 59,
-     "entries": 12,
+     "entries": 20,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22246,7 +22246,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.5,
      "size": 59,
-     "entries": 12,
+     "entries": 20,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22263,7 +22263,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.5,
      "size": 59,
-     "entries": 12,
+     "entries": 19,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22280,7 +22280,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 1,
      "size": 29,
-     "entries": 6,
+     "entries": 11,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22297,7 +22297,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 1,
      "size": 29,
-     "entries": 5,
+     "entries": 7,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22314,7 +22314,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 2,
      "size": 14,
-     "entries": 3,
+     "entries": 5,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22331,7 +22331,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 2,
      "size": 14,
-     "entries": 3,
+     "entries": 6,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22348,7 +22348,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 25,
+     "entries": 44,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -22365,7 +22365,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 24,
+     "entries": 43,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -22382,7 +22382,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 61,
+     "entries": 86,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -22399,7 +22399,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 21,
+     "entries": 31,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -22416,7 +22416,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire",
      "entry_fee": 1,
      "size": 29,
-     "entries": 5,
+     "entries": 6,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -22467,7 +22467,7 @@
      "name": "NBA $1 Hundo [Single Entry]",
      "entry_fee": 1,
      "size": 100,
-     "entries": 24,
+     "entries": 39,
      "prizes": 90.0,
      "max_per_user": 1,
      "payouts": [
@@ -22523,7 +22523,7 @@
      "name": "NBA $2 Contest",
      "entry_fee": 2,
      "size": 118,
-     "entries": 28,
+     "entries": 39,
      "prizes": 200.0,
      "max_per_user": 3,
      "payouts": [
@@ -22599,7 +22599,7 @@
      "name": "NBA $1 Contest",
      "entry_fee": 1,
      "size": 59,
-     "entries": 11,
+     "entries": 19,
      "prizes": 50.0,
      "max_per_user": 1,
      "payouts": [
@@ -22650,7 +22650,7 @@
      "name": "NBA $0.25 Contest",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 72,
+     "entries": 108,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -22701,7 +22701,7 @@
      "name": "NBA $267 Winner Take All [$1K to 1st]",
      "entry_fee": 267,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 1000.0,
      "max_per_user": 1
     },
@@ -22710,7 +22710,7 @@
      "name": "NBA $267 Winner Take All [$1K to 1st]",
      "entry_fee": 267,
      "size": 4,
-     "entries": 0,
+     "entries": 2,
      "prizes": 1000.0,
      "max_per_user": 1
     },
@@ -22719,7 +22719,7 @@
      "name": "NBA $50 Winner Take All [$500 to 1st]",
      "entry_fee": 50,
      "size": 11,
-     "entries": 1,
+     "entries": 2,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -22728,7 +22728,7 @@
      "name": "NBA $20 Winner Take All [$175 to 1st]",
      "entry_fee": 20,
      "size": 10,
-     "entries": 1,
+     "entries": 2,
      "prizes": 175.0,
      "max_per_user": 1
     },
@@ -22737,7 +22737,7 @@
      "name": "NBA $5 Winner Take All [$100 to 1st]",
      "entry_fee": 5,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -22753,7 +22753,7 @@
      "name": "NBA $5 Winner Take All [$100 to 1st]",
      "entry_fee": 5,
      "size": 23,
-     "entries": 8,
+     "entries": 13,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -22769,7 +22769,7 @@
      "name": "NBA $3 Winner Take All [$100 to 1st]",
      "entry_fee": 3,
      "size": 39,
-     "entries": 9,
+     "entries": 12,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -22785,7 +22785,7 @@
      "name": "NBA $2 Winner Take All [$120 to 1st]",
      "entry_fee": 2,
      "size": 71,
-     "entries": 14,
+     "entries": 17,
      "prizes": 120.0,
      "max_per_user": 2,
      "payouts": [
@@ -22801,7 +22801,7 @@
      "name": "NBA $2 Winner Take All [$120 to 1st]",
      "entry_fee": 2,
      "size": 71,
-     "entries": 13,
+     "entries": 16,
      "prizes": 120.0,
      "max_per_user": 2,
      "payouts": [
@@ -22817,7 +22817,7 @@
      "name": "NBA $1 Winner Take All [$100 to 1st]",
      "entry_fee": 1,
      "size": 118,
-     "entries": 30,
+     "entries": 47,
      "prizes": 100.0,
      "max_per_user": 3,
      "payouts": [
@@ -22833,7 +22833,7 @@
      "name": "NBA $1 Winner Take All [$100 to 1st]",
      "entry_fee": 1,
      "size": 118,
-     "entries": 29,
+     "entries": 46,
      "prizes": 100.0,
      "max_per_user": 3,
      "payouts": [
@@ -22849,7 +22849,7 @@
      "name": "NBA $1 Winner Take All [$100 to 1st]",
      "entry_fee": 1,
      "size": 118,
-     "entries": 25,
+     "entries": 42,
      "prizes": 100.0,
      "max_per_user": 3,
      "payouts": [
@@ -22865,7 +22865,7 @@
      "name": "NBA $1 Winner Take All [$100 to 1st]",
      "entry_fee": 1,
      "size": 118,
-     "entries": 24,
+     "entries": 40,
      "prizes": 100.0,
      "max_per_user": 3,
      "payouts": [
@@ -22881,7 +22881,7 @@
      "name": "NBA $0.25 Winner Take All [$50 to 1st]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 109,
+     "entries": 142,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -22897,7 +22897,7 @@
      "name": "NBA $0.25 Winner Take All [$50 to 1st]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 96,
+     "entries": 130,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -22913,7 +22913,7 @@
      "name": "NBA $0.25 Winner Take All [$50 to 1st]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 95,
+     "entries": 128,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -22929,7 +22929,7 @@
      "name": "NBA $0.25 Winner Take All [$50 to 1st]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 97,
+     "entries": 125,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -22945,7 +22945,7 @@
      "name": "NBA 10x Booster [Top 3 Win $100]",
      "entry_fee": 10,
      "size": 35,
-     "entries": 6,
+     "entries": 10,
      "prizes": 300.0,
      "max_per_user": 1,
      "payouts": [
@@ -22961,7 +22961,7 @@
      "name": "NBA 10x Booster [Top 3 Win $100]",
      "entry_fee": 10,
      "size": 35,
-     "entries": 5,
+     "entries": 9,
      "prizes": 300.0,
      "max_per_user": 1,
      "payouts": [
@@ -22977,7 +22977,7 @@
      "name": "NBA 10x Booster [Top 3 Win $50]",
      "entry_fee": 5,
      "size": 35,
-     "entries": 7,
+     "entries": 12,
      "prizes": 150.0,
      "max_per_user": 1,
      "payouts": [
@@ -22993,7 +22993,7 @@
      "name": "NBA 10x Booster [Top 3 Win $50]",
      "entry_fee": 5,
      "size": 35,
-     "entries": 8,
+     "entries": 12,
      "prizes": 150.0,
      "max_per_user": 1,
      "payouts": [
@@ -23009,7 +23009,7 @@
      "name": "NBA 10x Booster [Top 3 Win $50]",
      "entry_fee": 5,
      "size": 35,
-     "entries": 4,
+     "entries": 8,
      "prizes": 150.0,
      "max_per_user": 1,
      "payouts": [
@@ -23025,7 +23025,7 @@
      "name": "NBA 10x Booster [Top 3 Win $20]",
      "entry_fee": 2,
      "size": 35,
-     "entries": 9,
+     "entries": 13,
      "prizes": 60.0,
      "max_per_user": 1,
      "payouts": [
@@ -23041,7 +23041,7 @@
      "name": "NBA 10x Booster [Top 3 Win $20]",
      "entry_fee": 2,
      "size": 35,
-     "entries": 7,
+     "entries": 9,
      "prizes": 60.0,
      "max_per_user": 1,
      "payouts": [
@@ -23057,7 +23057,7 @@
      "name": "NBA $10 Quintuple Up [Top 5 Win $50]",
      "entry_fee": 10,
      "size": 28,
-     "entries": 4,
+     "entries": 8,
      "prizes": 250.0,
      "max_per_user": 1,
      "payouts": [
@@ -23073,7 +23073,7 @@
      "name": "NBA $5 Quintuple Up [Top 5 Win $25]",
      "entry_fee": 5,
      "size": 28,
-     "entries": 5,
+     "entries": 9,
      "prizes": 125.0,
      "max_per_user": 1,
      "payouts": [
@@ -23089,7 +23089,7 @@
      "name": "NBA $5 Quintuple Up [Top 5 Win $25]",
      "entry_fee": 5,
      "size": 28,
-     "entries": 3,
+     "entries": 7,
      "prizes": 125.0,
      "max_per_user": 1,
      "payouts": [
@@ -23105,7 +23105,7 @@
      "name": "NBA $5 Quintuple Up [Top 5 Win $25]",
      "entry_fee": 5,
      "size": 28,
-     "entries": 3,
+     "entries": 7,
      "prizes": 125.0,
      "max_per_user": 1,
      "payouts": [
@@ -23121,7 +23121,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 10,
+     "entries": 15,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -23137,7 +23137,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 7,
+     "entries": 12,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -23153,7 +23153,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 7,
+     "entries": 12,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -23169,7 +23169,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 7,
+     "entries": 10,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -23185,7 +23185,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 7,
+     "entries": 11,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -23201,7 +23201,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 7,
+     "entries": 10,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -23217,7 +23217,7 @@
      "name": "NBA $50 Triple Up [Top 3 Win $150]",
      "entry_fee": 50,
      "size": 10,
-     "entries": 2,
+     "entries": 3,
      "prizes": 450.0,
      "max_per_user": 1
     },
@@ -23226,7 +23226,7 @@
      "name": "NBA $50 Triple Up [Top 3 Win $150]",
      "entry_fee": 50,
      "size": 10,
-     "entries": 3,
+     "entries": 4,
      "prizes": 450.0,
      "max_per_user": 1
     },
@@ -23235,7 +23235,7 @@
      "name": "NBA $25 Triple Up [Top 6 Win $75]",
      "entry_fee": 25,
      "size": 20,
-     "entries": 5,
+     "entries": 10,
      "prizes": 450.0,
      "max_per_user": 1
     },
@@ -23244,7 +23244,7 @@
      "name": "NBA $25 Triple Up [Top 6 Win $75]",
      "entry_fee": 25,
      "size": 20,
-     "entries": 4,
+     "entries": 9,
      "prizes": 450.0,
      "max_per_user": 1
     },
@@ -23253,7 +23253,7 @@
      "name": "NBA $10 Triple Up [Top 6 Win $30]",
      "entry_fee": 10,
      "size": 20,
-     "entries": 4,
+     "entries": 9,
      "prizes": 180.0,
      "max_per_user": 1
     },
@@ -23262,7 +23262,7 @@
      "name": "NBA $10 Triple Up [Top 6 Win $30]",
      "entry_fee": 10,
      "size": 20,
-     "entries": 4,
+     "entries": 8,
      "prizes": 180.0,
      "max_per_user": 1
     },
@@ -23271,7 +23271,7 @@
      "name": "NBA $5 Triple Up [Top 9 Win $15]",
      "entry_fee": 5,
      "size": 31,
-     "entries": 8,
+     "entries": 13,
      "prizes": 135.0,
      "max_per_user": 1
     },
@@ -23280,7 +23280,7 @@
      "name": "NBA $5 Triple Up [Top 9 Win $15]",
      "entry_fee": 5,
      "size": 31,
-     "entries": 7,
+     "entries": 13,
      "prizes": 135.0,
      "max_per_user": 1
     },
@@ -23289,7 +23289,7 @@
      "name": "NBA $5 Triple Up [Top 9 Win $15]",
      "entry_fee": 5,
      "size": 31,
-     "entries": 9,
+     "entries": 14,
      "prizes": 135.0,
      "max_per_user": 1
     },
@@ -23298,7 +23298,7 @@
      "name": "NBA $5 Triple Up [Top 9 Win $15]",
      "entry_fee": 5,
      "size": 31,
-     "entries": 8,
+     "entries": 13,
      "prizes": 135.0,
      "max_per_user": 1
     },
@@ -23307,7 +23307,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15]",
      "entry_fee": 5,
      "size": 20,
-     "entries": 3,
+     "entries": 8,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -23316,7 +23316,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15]",
      "entry_fee": 5,
      "size": 20,
-     "entries": 3,
+     "entries": 8,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -23325,7 +23325,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15]",
      "entry_fee": 5,
      "size": 20,
-     "entries": 2,
+     "entries": 7,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -23334,7 +23334,7 @@
      "name": "NBA $1 Triple Up [Top 18 Win $3]",
      "entry_fee": 1,
      "size": 62,
-     "entries": 6,
+     "entries": 15,
      "prizes": 54.0,
      "max_per_user": 1
     },
@@ -23343,7 +23343,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 7,
+     "entries": 11,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -23352,7 +23352,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 5,
+     "entries": 8,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -23361,7 +23361,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 5,
+     "entries": 10,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -23370,7 +23370,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 4,
+     "entries": 9,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -23379,7 +23379,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 5,
+     "entries": 9,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -23397,7 +23397,7 @@
      "name": "NBA $250 Double Up",
      "entry_fee": 250,
      "size": 11,
-     "entries": 4,
+     "entries": 5,
      "prizes": 2500.0,
      "max_per_user": 1
     },
@@ -23415,7 +23415,7 @@
      "name": "NBA $50 Double Up",
      "entry_fee": 50,
      "size": 11,
-     "entries": 4,
+     "entries": 5,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -23424,7 +23424,7 @@
      "name": "NBA $50 Double Up",
      "entry_fee": 50,
      "size": 11,
-     "entries": 4,
+     "entries": 5,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -23433,7 +23433,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 22,
-     "entries": 8,
+     "entries": 13,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -23442,7 +23442,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 22,
-     "entries": 8,
+     "entries": 13,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -23451,7 +23451,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 22,
-     "entries": 8,
+     "entries": 13,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -23460,7 +23460,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 5,
+     "entries": 6,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -23523,7 +23523,7 @@
      "name": "NBA $10 Double Up",
      "entry_fee": 10,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 200.0,
      "max_per_user": 1
     },
@@ -23532,7 +23532,7 @@
      "name": "NBA $10 Double Up",
      "entry_fee": 10,
      "size": 23,
-     "entries": 7,
+     "entries": 11,
      "prizes": 200.0,
      "max_per_user": 1
     },
@@ -23541,7 +23541,7 @@
      "name": "NBA $10 Double Up",
      "entry_fee": 10,
      "size": 23,
-     "entries": 7,
+     "entries": 11,
      "prizes": 200.0,
      "max_per_user": 1
     },
@@ -23550,7 +23550,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 62,
-     "entries": 19,
+     "entries": 31,
      "prizes": 270.0,
      "max_per_user": 1
     },
@@ -23559,7 +23559,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 62,
-     "entries": 17,
+     "entries": 29,
      "prizes": 270.0,
      "max_per_user": 1
     },
@@ -23568,7 +23568,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 62,
-     "entries": 16,
+     "entries": 25,
      "prizes": 270.0,
      "max_per_user": 1
     },
@@ -23577,7 +23577,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 9,
+     "entries": 14,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -23586,7 +23586,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -23595,7 +23595,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -23604,7 +23604,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 9,
+     "entries": 14,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -23613,7 +23613,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -23622,7 +23622,7 @@
      "name": "NBA $3 Double Up",
      "entry_fee": 3,
      "size": 62,
-     "entries": 14,
+     "entries": 23,
      "prizes": 162.0,
      "max_per_user": 1
     },
@@ -23631,7 +23631,7 @@
      "name": "NBA $3 Double Up",
      "entry_fee": 3,
      "size": 23,
-     "entries": 5,
+     "entries": 10,
      "prizes": 60.0,
      "max_per_user": 1
     },
@@ -23640,7 +23640,7 @@
      "name": "NBA $3 Double Up",
      "entry_fee": 3,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 60.0,
      "max_per_user": 1
     },
@@ -23649,7 +23649,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 124,
-     "entries": 29,
+     "entries": 59,
      "prizes": 108.0,
      "max_per_user": 1,
      "payouts": [
@@ -23665,7 +23665,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 62,
-     "entries": 17,
+     "entries": 35,
      "prizes": 54.0,
      "max_per_user": 1
     },
@@ -23674,7 +23674,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 62,
-     "entries": 17,
+     "entries": 32,
      "prizes": 54.0,
      "max_per_user": 1
     },
@@ -23683,7 +23683,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 62,
-     "entries": 15,
+     "entries": 28,
      "prizes": 54.0,
      "max_per_user": 1
     },
@@ -23692,7 +23692,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 6,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23701,7 +23701,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 7,
+     "entries": 16,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23710,7 +23710,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 5,
+     "entries": 11,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23719,7 +23719,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 9,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23728,7 +23728,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23737,7 +23737,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 6,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23746,7 +23746,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23755,7 +23755,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23764,7 +23764,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23773,7 +23773,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23782,7 +23782,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 9,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23791,7 +23791,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 11,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23800,7 +23800,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23809,7 +23809,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 10,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23818,7 +23818,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23827,7 +23827,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -23836,7 +23836,7 @@
      "name": "NBA FREE 200-Player",
      "entry_fee": 0,
      "size": 200,
-     "entries": 10,
+     "entries": 34,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -23846,7 +23846,7 @@
      "name": "NBA FREE 30-Player",
      "entry_fee": 0,
      "size": 30,
-     "entries": 18,
+     "entries": 29,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -23856,27 +23856,26 @@
      "name": "NBA FREE 25-Player",
      "entry_fee": 0,
      "size": 25,
-     "entries": 9,
+     "entries": 18,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
     },
     {
-     "id": 198799806,
-     "name": "NBA FREE 20-Player",
+     "id": 198805869,
+     "name": "NBA FREE 16-Player",
      "entry_fee": 0,
-     "size": 20,
-     "entries": 16,
+     "size": 16,
+     "entries": 6,
      "prizes": 0,
-     "max_per_user": 1,
-     "payouts": null
+     "max_per_user": 1
     },
     {
-     "id": 198803269,
-     "name": "NBA FREE 10-Player",
+     "id": 198805868,
+     "name": "NBA FREE 8-Player",
      "entry_fee": 0,
-     "size": 10,
-     "entries": 7,
+     "size": 8,
+     "entries": 5,
      "prizes": 0,
      "max_per_user": 1
     },
@@ -23885,7 +23884,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire [Must Fill]",
      "entry_fee": 9,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -23896,6 +23895,141 @@
       ]
      ],
      "tickets": true
+    },
+    {
+     "id": 198784611,
+     "name": "NBA $10,600 3-Player",
+     "entry_fee": 10600,
+     "size": 3,
+     "entries": 1,
+     "prizes": 30000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198806252,
+     "name": "NBA $10,600 3-Player",
+     "entry_fee": 10600,
+     "size": 3,
+     "entries": 1,
+     "prizes": 30000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784591,
+     "name": "NBA $5,300 3-Player",
+     "entry_fee": 5300,
+     "size": 3,
+     "entries": 1,
+     "prizes": 15000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784592,
+     "name": "NBA $5,300 3-Player",
+     "entry_fee": 5300,
+     "size": 3,
+     "entries": 1,
+     "prizes": 15000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784666,
+     "name": "NBA $2,120 3-Player",
+     "entry_fee": 2120,
+     "size": 3,
+     "entries": 1,
+     "prizes": 6000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784667,
+     "name": "NBA $2,120 3-Player",
+     "entry_fee": 2120,
+     "size": 3,
+     "entries": 1,
+     "prizes": 6000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784569,
+     "name": "NBA $1,060 3-Player",
+     "entry_fee": 1060,
+     "size": 3,
+     "entries": 1,
+     "prizes": 3000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198806247,
+     "name": "NBA $1,060 3-Player",
+     "entry_fee": 1060,
+     "size": 3,
+     "entries": 1,
+     "prizes": 3000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784472,
+     "name": "NBA $530 3-Player",
+     "entry_fee": 530,
+     "size": 3,
+     "entries": 1,
+     "prizes": 1500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198806241,
+     "name": "NBA $530 3-Player",
+     "entry_fee": 530,
+     "size": 3,
+     "entries": 1,
+     "prizes": 1500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784609,
+     "name": "NBA $162 3-Player",
+     "entry_fee": 162,
+     "size": 3,
+     "entries": 1,
+     "prizes": 450.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784610,
+     "name": "NBA $162 3-Player",
+     "entry_fee": 162,
+     "size": 3,
+     "entries": 1,
+     "prizes": 450.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784473,
+     "name": "NBA $109 3-Player",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 1,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784474,
+     "name": "NBA $109 3-Player",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 1,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784475,
+     "name": "NBA $109 3-Player",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 1,
+     "prizes": 300.0,
+     "max_per_user": 1
     },
     {
      "id": 198784693,
@@ -23913,6 +24047,33 @@
      "size": 11,
      "entries": 1,
      "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784562,
+     "name": "NBA $50 3-Player",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 1,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784563,
+     "name": "NBA $50 3-Player",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 1,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198806695,
+     "name": "NBA $50 3-Player (Winner Takes All)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 1,
+     "prizes": 135.0,
      "max_per_user": 1
     },
     {
@@ -23934,12 +24095,66 @@
      "max_per_user": 1
     },
     {
+     "id": 198784469,
+     "name": "NBA $20 3-Player",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784470,
+     "name": "NBA $20 3-Player",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784471,
+     "name": "NBA $20 3-Player",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
      "id": 198784686,
      "name": "NBA $10 Double Up",
      "entry_fee": 10,
      "size": 11,
      "entries": 1,
      "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784466,
+     "name": "NBA $10 3-Player",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784467,
+     "name": "NBA $10 3-Player",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784468,
+     "name": "NBA $10 3-Player",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
      "max_per_user": 1
     },
     {
@@ -24003,6 +24218,33 @@
      "size": 11,
      "entries": 1,
      "prizes": 50.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784463,
+     "name": "NBA $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784464,
+     "name": "NBA $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784465,
+     "name": "NBA $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
      "max_per_user": 1
     },
     {
@@ -24082,7 +24324,16 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 11,
-     "entries": 2,
+     "entries": 4,
+     "prizes": 10.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198804126,
+     "name": "NBA $1 Double Up",
+     "entry_fee": 1,
+     "size": 11,
+     "entries": 1,
      "prizes": 10.0,
      "max_per_user": 1
     },
@@ -24211,12 +24462,66 @@
      ]
     },
     {
-     "id": 198803936,
-     "name": "NBA $1 5-Player (Winner Takes All)",
+     "id": 198784502,
+     "name": "NBA $1 10-Player",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784505,
+     "name": "NBA $1 10-Player",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784508,
+     "name": "NBA $1 10-Player",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784476,
+     "name": "NBA $1 5-Player",
      "entry_fee": 1,
      "size": 5,
-     "entries": 4,
+     "entries": 1,
      "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784477,
+     "name": "NBA $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 1,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784478,
+     "name": "NBA $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 1,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784457,
+     "name": "NBA $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
      "max_per_user": 1
     },
     {
@@ -24224,8 +24529,35 @@
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
+     "entries": 2,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 198784459,
+     "name": "NBA $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
      "entries": 1,
      "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 198800203,
+     "name": "NBA $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 198806618,
+     "name": "NBA $3 18-Player (Winner Takes All)",
+     "entry_fee": 3,
+     "size": 18,
+     "entries": 1,
+     "prizes": 48.6,
      "max_per_user": 1
     },
     {
@@ -24845,7 +25177,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784611,
+     "id": 198806258,
      "name": "NBA $10,600 3-Player",
      "entry_fee": 10600,
      "size": 3,
@@ -24881,7 +25213,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784591,
+     "id": 198806248,
      "name": "NBA $5,300 3-Player",
      "entry_fee": 5300,
      "size": 3,
@@ -24890,7 +25222,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784592,
+     "id": 198806249,
      "name": "NBA $5,300 3-Player",
      "entry_fee": 5300,
      "size": 3,
@@ -24944,7 +25276,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784666,
+     "id": 198806253,
      "name": "NBA $2,120 3-Player",
      "entry_fee": 2120,
      "size": 3,
@@ -24953,7 +25285,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784667,
+     "id": 198806254,
      "name": "NBA $2,120 3-Player",
      "entry_fee": 2120,
      "size": 3,
@@ -24971,7 +25303,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784569,
+     "id": 198806257,
      "name": "NBA $1,060 3-Player",
      "entry_fee": 1060,
      "size": 3,
@@ -24989,7 +25321,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784472,
+     "id": 198806256,
      "name": "NBA $530 3-Player",
      "entry_fee": 530,
      "size": 3,
@@ -25016,7 +25348,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784609,
+     "id": 198806250,
      "name": "NBA $162 3-Player",
      "entry_fee": 162,
      "size": 3,
@@ -25025,7 +25357,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784610,
+     "id": 198806251,
      "name": "NBA $162 3-Player",
      "entry_fee": 162,
      "size": 3,
@@ -25070,7 +25402,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784473,
+     "id": 198806242,
      "name": "NBA $109 3-Player",
      "entry_fee": 109,
      "size": 3,
@@ -25079,7 +25411,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784474,
+     "id": 198806243,
      "name": "NBA $109 3-Player",
      "entry_fee": 109,
      "size": 3,
@@ -25088,7 +25420,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784475,
+     "id": 198806244,
      "name": "NBA $109 3-Player",
      "entry_fee": 109,
      "size": 3,
@@ -25178,7 +25510,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784562,
+     "id": 198806245,
      "name": "NBA $50 3-Player",
      "entry_fee": 50,
      "size": 3,
@@ -25187,7 +25519,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784563,
+     "id": 198806246,
      "name": "NBA $50 3-Player",
      "entry_fee": 50,
      "size": 3,
@@ -25317,7 +25649,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784469,
+     "id": 198806238,
      "name": "NBA $20 3-Player",
      "entry_fee": 20,
      "size": 3,
@@ -25326,7 +25658,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784470,
+     "id": 198806239,
      "name": "NBA $20 3-Player",
      "entry_fee": 20,
      "size": 3,
@@ -25335,7 +25667,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784471,
+     "id": 198806240,
      "name": "NBA $20 3-Player",
      "entry_fee": 20,
      "size": 3,
@@ -25465,7 +25797,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784466,
+     "id": 198806235,
      "name": "NBA $10 3-Player",
      "entry_fee": 10,
      "size": 3,
@@ -25474,7 +25806,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784467,
+     "id": 198806236,
      "name": "NBA $10 3-Player",
      "entry_fee": 10,
      "size": 3,
@@ -25483,7 +25815,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784468,
+     "id": 198806237,
      "name": "NBA $10 3-Player",
      "entry_fee": 10,
      "size": 3,
@@ -25640,7 +25972,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784463,
+     "id": 198806232,
      "name": "NBA $5 3-Player",
      "entry_fee": 5,
      "size": 3,
@@ -25649,7 +25981,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784464,
+     "id": 198806233,
      "name": "NBA $5 3-Player",
      "entry_fee": 5,
      "size": 3,
@@ -25658,7 +25990,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784465,
+     "id": 198806234,
      "name": "NBA $5 3-Player",
      "entry_fee": 5,
      "size": 3,
@@ -26035,7 +26367,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198804126,
+     "id": 198806559,
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 11,
@@ -26199,7 +26531,7 @@
      ]
     },
     {
-     "id": 198784502,
+     "id": 198806556,
      "name": "NBA $1 10-Player",
      "entry_fee": 1,
      "size": 10,
@@ -26208,7 +26540,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784505,
+     "id": 198806557,
      "name": "NBA $1 10-Player",
      "entry_fee": 1,
      "size": 10,
@@ -26217,7 +26549,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784508,
+     "id": 198806558,
      "name": "NBA $1 10-Player",
      "entry_fee": 1,
      "size": 10,
@@ -26226,7 +26558,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784476,
+     "id": 198806553,
      "name": "NBA $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -26235,7 +26567,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784477,
+     "id": 198806554,
      "name": "NBA $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -26244,7 +26576,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784478,
+     "id": 198806555,
      "name": "NBA $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -26253,7 +26585,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784457,
+     "id": 198806550,
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -26262,7 +26594,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198784459,
+     "id": 198806551,
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -26271,7 +26603,7 @@
      "max_per_user": 1
     },
     {
-     "id": 198800203,
+     "id": 198806552,
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -26307,6 +26639,65 @@
      "max_per_user": 1
     },
     {
+     "id": 198805723,
+     "name": "NBA $267 Winner Take All [$1K to 1st] (Must Fill)",
+     "entry_fee": 267,
+     "size": 4,
+     "entries": 4,
+     "prizes": 1000.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198784278,
+     "name": "NBA NBA Satellite to NBA $25 Holiday BBall Special (12-25) [Must Fill]",
+     "entry_fee": 9,
+     "size": 3,
+     "entries": 3,
+     "prizes": 25.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       25.0
+      ]
+     ],
+     "tickets": true,
+     "full": true
+    },
+    {
+     "id": 198799806,
+     "name": "NBA FREE 20-Player",
+     "entry_fee": 0,
+     "size": 20,
+     "entries": 20,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null,
+     "full": true
+    },
+    {
+     "id": 198803269,
+     "name": "NBA FREE 10-Player",
+     "entry_fee": 0,
+     "size": 10,
+     "entries": 10,
+     "prizes": 0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 198803936,
+     "name": "NBA $1 5-Player (Winner Takes All)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 5,
+     "prizes": 4.5,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
      "id": 198784700,
      "name": "NBA $267 Winner Take All [$1K to 1st] (Must Fill)",
      "entry_fee": 267,
@@ -26317,7 +26708,7 @@
      "full": true
     }
    ],
-   "contests_at": "2026-12-14T11:23:58+00:00"
+   "contests_at": "2026-12-14T14:23:49+00:00"
   },
   {
    "draft_group_id": 158251,
@@ -27816,7 +28207,7 @@
      "name": "NBA $6K Pull Up Jumper [$2K to 1st] (Turbo)",
      "entry_fee": 10,
      "size": 705,
-     "entries": 47,
+     "entries": 164,
      "prizes": 6000.0,
      "max_per_user": 21,
      "payouts": [
@@ -27897,7 +28288,7 @@
      "name": "NBA $3K Zone [$1K to 1st] (Turbo)",
      "entry_fee": 5,
      "size": 713,
-     "entries": 104,
+     "entries": 203,
      "prizes": 3000.0,
      "max_per_user": 21,
      "payouts": [
@@ -27968,7 +28359,7 @@
      "name": "NBA $1.25K And-One [20 Entry Max] (Turbo)",
      "entry_fee": 1,
      "size": 1486,
-     "entries": 219,
+     "entries": 349,
      "prizes": 1250.0,
      "max_per_user": 20,
      "payouts": [
@@ -28049,7 +28440,7 @@
      "name": "NBA $540 Showtime [Single Entry, Top 2 Win] (Turbo)",
      "entry_fee": 100,
      "size": 6,
-     "entries": 1,
+     "entries": 2,
      "prizes": 540.0,
      "max_per_user": 1
     },
@@ -28075,7 +28466,7 @@
      "name": "NBA $200 Pick and Roll [Single Entry] (Turbo)",
      "entry_fee": 12,
      "size": 19,
-     "entries": 2,
+     "entries": 6,
      "prizes": 200.0,
      "max_per_user": 1
     },
@@ -28213,7 +28604,7 @@
      "name": "NBA $200 High Five [Single Entry] (Turbo)",
      "entry_fee": 5,
      "size": 47,
-     "entries": 6,
+     "entries": 13,
      "prizes": 200.0,
      "max_per_user": 1,
      "payouts": [
@@ -28254,7 +28645,7 @@
      "name": "NBA $25 Winner Take All [$110 to 1st] (Turbo)",
      "entry_fee": 25,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 110.0,
      "max_per_user": 1
     },
@@ -28263,7 +28654,7 @@
      "name": "NBA $100 Sharpshooter (Turbo)",
      "entry_fee": 3,
      "size": 39,
-     "entries": 1,
+     "entries": 3,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -28309,7 +28700,7 @@
      "name": "NBA $310 Ankle Breaker [Single Entry] (Turbo)",
      "entry_fee": 50,
      "size": 7,
-     "entries": 1,
+     "entries": 3,
      "prizes": 310.0,
      "max_per_user": 1
     },
@@ -28318,7 +28709,7 @@
      "name": "NBA $85 Winner Take All [$300 to 1st] (Turbo)",
      "entry_fee": 85,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 300.0,
      "max_per_user": 1
     },
@@ -28327,7 +28718,7 @@
      "name": "NBA $285 Triple Threat [Single Entry] (Turbo)",
      "entry_fee": 33,
      "size": 10,
-     "entries": 2,
+     "entries": 5,
      "prizes": 285.0,
      "max_per_user": 1
     },
@@ -28336,7 +28727,7 @@
      "name": "NBA $300 Quarter Jukebox [Just $0.25!]  (Turbo)",
      "entry_fee": 0.25,
      "size": 1426,
-     "entries": 348,
+     "entries": 602,
      "prizes": 300.0,
      "max_per_user": 20,
      "payouts": [
@@ -28412,7 +28803,7 @@
      "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16) (Turbo)",
      "entry_fee": 43,
      "size": 6,
-     "entries": 0,
+     "entries": 1,
      "prizes": 222.0,
      "max_per_user": 1,
      "payouts": [
@@ -28429,7 +28820,7 @@
      "name": "NBA Satellite to $50 FBWC Qualifier [Must Fill] (Turbo)",
      "entry_fee": 18,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 50.0,
      "max_per_user": 1,
      "payouts": [
@@ -28446,7 +28837,7 @@
      "name": "NBA NBA Satellite to NBA $25 Holiday BBall Special (12-25) [Must Fill] (Turbo)",
      "entry_fee": 9,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28463,7 +28854,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill] (Turbo)",
      "entry_fee": 9,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28497,7 +28888,7 @@
      "name": "NBA Satellite to $250 FBWC Qualifier [Must Fill] (Turbo)",
      "entry_fee": 92,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 250.0,
      "max_per_user": 1,
      "payouts": [
@@ -28514,7 +28905,7 @@
      "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16) [Must Fill] (Turbo)",
      "entry_fee": 82,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 222.0,
      "max_per_user": 1,
      "payouts": [
@@ -28531,7 +28922,7 @@
      "name": "NBA Satellite to $100 FBWC Qualifier [Must Fill] (Turbo)",
      "entry_fee": 37,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -28565,7 +28956,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Turbo)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 36,
+     "entries": 38,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -28633,7 +29024,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15] (Turbo)",
      "entry_fee": 5,
      "size": 20,
-     "entries": 5,
+     "entries": 8,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -28642,7 +29033,7 @@
      "name": "NBA $10 Double Up (Turbo)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 6,
+     "entries": 8,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -28651,7 +29042,7 @@
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 5,
+     "entries": 9,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28660,16 +29051,16 @@
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 3,
+     "entries": 6,
      "prizes": 20.0,
      "max_per_user": 1
     },
     {
-     "id": 198785778,
-     "name": "NBA Satellite to EPL $25 Boxing Day Special Ticket (12-26) [Must Fill] (Turbo)",
+     "id": 198789193,
+     "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire [Must Fill] (Turbo)",
      "entry_fee": 9,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28682,8 +29073,8 @@
      "tickets": true
     },
     {
-     "id": 198789193,
-     "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire [Must Fill] (Turbo)",
+     "id": 198785778,
+     "name": "NBA Satellite to EPL $25 Boxing Day Special Ticket (12-26) [Must Fill] (Turbo)",
      "entry_fee": 9,
      "size": 3,
      "entries": 0,
@@ -29813,7 +30204,7 @@
      "max_per_user": 1
     }
    ],
-   "contests_at": "2026-12-14T11:23:58+00:00"
+   "contests_at": "2026-12-14T14:23:49+00:00"
   },
   {
    "draft_group_id": 158252,
@@ -31312,7 +31703,7 @@
      "name": "NBA $50K Fadeaway [$10K to 1st] (Night)",
      "entry_fee": 18,
      "size": 3267,
-     "entries": 115,
+     "entries": 296,
      "prizes": 50000.0,
      "max_per_user": 98,
      "payouts": [
@@ -31413,7 +31804,7 @@
      "name": "NBA $15K Zone [$5K to 1st] (Night)",
      "entry_fee": 5,
      "size": 3567,
-     "entries": 334,
+     "entries": 757,
      "prizes": 15000.0,
      "max_per_user": 107,
      "payouts": [
@@ -31509,7 +31900,7 @@
      "name": "NBA $10.9K Windmill [$3K to 1st] (Night)",
      "entry_fee": 180,
      "size": 67,
-     "entries": 0,
+     "entries": 5,
      "prizes": 10900.0,
      "max_per_user": 2,
      "payouts": [
@@ -31550,7 +31941,7 @@
      "name": "NBA $1.5K High Five [Single Entry] (Night)",
      "entry_fee": 5,
      "size": 356,
-     "entries": 44,
+     "entries": 76,
      "prizes": 1500.0,
      "max_per_user": 1,
      "payouts": [
@@ -31626,7 +32017,7 @@
      "name": "NBA $3K And-One [20 Entry Max] (Night)",
      "entry_fee": 1,
      "size": 3567,
-     "entries": 520,
+     "entries": 799,
      "prizes": 3000.0,
      "max_per_user": 20,
      "payouts": [
@@ -31732,7 +32123,7 @@
      "name": "NBA $3K mini-MAX [150 Entry Max] (Night)",
      "entry_fee": 0.5,
      "size": 7134,
-     "entries": 1359,
+     "entries": 2130,
      "prizes": 3000.0,
      "max_per_user": 150,
      "payouts": [
@@ -31828,7 +32219,7 @@
      "name": "NBA $1.35K 3-Ball [Single Entry] (Night)",
      "entry_fee": 300,
      "size": 5,
-     "entries": 0,
+     "entries": 1,
      "prizes": 1350.0,
      "max_per_user": 1
     },
@@ -31837,7 +32228,7 @@
      "name": "NBA $500 Four Point Play (Night)",
      "entry_fee": 4,
      "size": 148,
-     "entries": 24,
+     "entries": 28,
      "prizes": 500.0,
      "max_per_user": 4,
      "payouts": [
@@ -31893,7 +32284,7 @@
      "name": "NBA $750 Ankle Breaker [Single Entry] (Night)",
      "entry_fee": 50,
      "size": 17,
-     "entries": 1,
+     "entries": 2,
      "prizes": 750.0,
      "max_per_user": 1
     },
@@ -31902,7 +32293,7 @@
      "name": "NBA $600 Triple Threat (Night)",
      "entry_fee": 33,
      "size": 21,
-     "entries": 2,
+     "entries": 4,
      "prizes": 600.0,
      "max_per_user": 1,
      "payouts": [
@@ -31989,7 +32380,7 @@
      "name": "NBA $1K Showtime [Single Entry] (Night)",
      "entry_fee": 100,
      "size": 11,
-     "entries": 1,
+     "entries": 3,
      "prizes": 1000.0,
      "max_per_user": 1
     },
@@ -31998,7 +32389,7 @@
      "name": "NBA $500 Quarter Jukebox [Just $0.25!] (Night)",
      "entry_fee": 0.25,
      "size": 2378,
-     "entries": 433,
+     "entries": 731,
      "prizes": 500.0,
      "max_per_user": 20,
      "payouts": [
@@ -32115,7 +32506,7 @@
      "name": "NBA $400 Pick and Roll [Single Entry] (Night)",
      "entry_fee": 12,
      "size": 39,
-     "entries": 6,
+     "entries": 13,
      "prizes": 400.0,
      "max_per_user": 1,
      "payouts": [
@@ -32174,7 +32565,7 @@
      "name": "NBA $25 Winner Take All [$110 to 1st] (Night)",
      "entry_fee": 25,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 110.0,
      "max_per_user": 1
     },
@@ -32251,7 +32642,7 @@
      "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16) (Night)",
      "entry_fee": 43,
      "size": 6,
-     "entries": 0,
+     "entries": 1,
      "prizes": 222.0,
      "max_per_user": 1,
      "payouts": [
@@ -32268,7 +32659,7 @@
      "name": "NBA $85 Winner Take All [$300 to 1st] (Night)",
      "entry_fee": 85,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 300.0,
      "max_per_user": 1
     },
@@ -32277,7 +32668,7 @@
      "name": "NBA $85 Winner Take All [$300 to 1st] (Night)",
      "entry_fee": 85,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 300.0,
      "max_per_user": 1
     },
@@ -32286,7 +32677,7 @@
      "name": "NBA $150 Dime TIme [Just $0.10!] (Night)",
      "entry_fee": 0.1,
      "size": 1783,
-     "entries": 438,
+     "entries": 554,
      "prizes": 150.0,
      "max_per_user": 20,
      "payouts": [
@@ -32362,7 +32753,7 @@
      "name": "NBA Satellite to $50 FBWC Qualifier [Must Fill] (Night)",
      "entry_fee": 18,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 50.0,
      "max_per_user": 1,
      "payouts": [
@@ -32379,7 +32770,7 @@
      "name": "NBA NBA Satellite to NBA $25 Holiday BBall Special (12-25) [Must Fill] (Night)",
      "entry_fee": 9,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -32396,7 +32787,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill] (Night)",
      "entry_fee": 9,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -32430,7 +32821,7 @@
      "name": "NBA Satellite to $250 FBWC Qualifier [Must Fill] (Night)",
      "entry_fee": 92,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 250.0,
      "max_per_user": 1,
      "payouts": [
@@ -32447,7 +32838,7 @@
      "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (12-16) [Must Fill] (Night)",
      "entry_fee": 82,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 222.0,
      "max_per_user": 1,
      "payouts": [
@@ -32464,7 +32855,7 @@
      "name": "NBA Satellite to $100 FBWC Qualifier [Must Fill] (Night)",
      "entry_fee": 37,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -32498,7 +32889,7 @@
      "name": "NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Night)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 30,
+     "entries": 37,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -32549,7 +32940,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire (Night)",
      "entry_fee": 1,
      "size": 29,
-     "entries": 2,
+     "entries": 3,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -32566,7 +32957,7 @@
      "name": "NBA $5 Quintuple Up [Top 5 Win $25] (Night)",
      "entry_fee": 5,
      "size": 28,
-     "entries": 2,
+     "entries": 4,
      "prizes": 125.0,
      "max_per_user": 1,
      "payouts": [
@@ -32582,7 +32973,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5] (Night)",
      "entry_fee": 1,
      "size": 28,
-     "entries": 4,
+     "entries": 5,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -32598,7 +32989,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5] (Night)",
      "entry_fee": 1,
      "size": 28,
-     "entries": 3,
+     "entries": 5,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -32614,7 +33005,7 @@
      "name": "NBA $10 Triple Up [Top 3 Win $30] (Night)",
      "entry_fee": 10,
      "size": 10,
-     "entries": 5,
+     "entries": 8,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -32623,7 +33014,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15] (Night)",
      "entry_fee": 5,
      "size": 20,
-     "entries": 4,
+     "entries": 8,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -32632,7 +33023,7 @@
      "name": "NBA $1 Triple Up [Top 6 Win $3] (Night)",
      "entry_fee": 1,
      "size": 20,
-     "entries": 2,
+     "entries": 4,
      "prizes": 18.0,
      "max_per_user": 1
     },
@@ -32641,7 +33032,7 @@
      "name": "NBA $1 Triple Up [Top 6 Win $3] (Night)",
      "entry_fee": 1,
      "size": 20,
-     "entries": 2,
+     "entries": 3,
      "prizes": 18.0,
      "max_per_user": 1
     },
@@ -32650,7 +33041,7 @@
      "name": "NBA $50 Double Up (Night)",
      "entry_fee": 50,
      "size": 11,
-     "entries": 5,
+     "entries": 7,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -32659,7 +33050,7 @@
      "name": "NBA $25 Double Up (Night)",
      "entry_fee": 25,
      "size": 11,
-     "entries": 5,
+     "entries": 8,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -32668,16 +33059,16 @@
      "name": "NBA $25 Double Up (Night)",
      "entry_fee": 25,
      "size": 11,
-     "entries": 4,
+     "entries": 6,
      "prizes": 250.0,
      "max_per_user": 1
     },
     {
-     "id": 198786914,
+     "id": 198806627,
      "name": "NBA $10 Double Up (Night)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 7,
+     "entries": 0,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -32686,7 +33077,7 @@
      "name": "NBA $10 Double Up (Night)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 4,
+     "entries": 7,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -32695,7 +33086,7 @@
      "name": "NBA $10 Double Up (Night)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 4,
+     "entries": 7,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -32704,7 +33095,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 7,
+     "entries": 10,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -32713,7 +33104,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 6,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -32722,7 +33113,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 6,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -32731,7 +33122,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 6,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -32740,7 +33131,7 @@
      "name": "NBA $3 Double Up (Night)",
      "entry_fee": 3,
      "size": 23,
-     "entries": 3,
+     "entries": 7,
      "prizes": 60.0,
      "max_per_user": 1
     },
@@ -32749,7 +33140,7 @@
      "name": "NBA $3 Double Up (Night)",
      "entry_fee": 3,
      "size": 23,
-     "entries": 4,
+     "entries": 7,
      "prizes": 60.0,
      "max_per_user": 1
     },
@@ -32758,7 +33149,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 7,
+     "entries": 11,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -32767,7 +33158,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 5,
+     "entries": 7,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -32776,7 +33167,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 7,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -32785,7 +33176,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 5,
+     "entries": 7,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -32794,7 +33185,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 6,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -32803,16 +33194,16 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
     {
-     "id": 198786047,
-     "name": "NBA Satellite to EPL $25 Boxing Day Special Ticket (12-26) [Must Fill] (Night)",
+     "id": 198789225,
+     "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire [Must Fill] (Night)",
      "entry_fee": 9,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -32825,8 +33216,8 @@
      "tickets": true
     },
     {
-     "id": 198789225,
-     "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire [Must Fill] (Night)",
+     "id": 198786047,
+     "name": "NBA Satellite to EPL $25 Boxing Day Special Ticket (12-26) [Must Fill] (Night)",
      "entry_fee": 9,
      "size": 3,
      "entries": 0,
@@ -33954,9 +34345,19 @@
      "entries": 0,
      "prizes": 40000.0,
      "max_per_user": 1
+    },
+    {
+     "id": 198786914,
+     "name": "NBA $10 Double Up (Night)",
+     "entry_fee": 10,
+     "size": 11,
+     "entries": 11,
+     "prizes": 100.0,
+     "max_per_user": 1,
+     "full": true
     }
    ],
-   "contests_at": "2026-12-14T11:23:58+00:00"
+   "contests_at": "2026-12-14T14:23:49+00:00"
   }
  ]
 }
