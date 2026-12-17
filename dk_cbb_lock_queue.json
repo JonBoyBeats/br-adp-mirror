@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:25:20Z",
+ "generated_at": "2026-12-17T11:25:49Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,13 +13,13 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 3,
-  "out_played": 4,
-  "low_played": 14,
-  "rw_not_listed": 8
+  "start_short": 5,
+  "out_played": 13,
+  "low_played": 23,
+  "rw_not_listed": 18
  },
  "pending": [
-  "2026-12-13_157999"
+  "2026-12-17_158431"
  ],
  "slates": [
   {
@@ -99,7 +99,7 @@
      "team": "FSU",
      "proj": {
       "US": 0.6,
-      "GJ": "no file",
+      "GJ": 6.0,
       "RW": "not listed"
      },
      "actual": 19.0,
@@ -107,7 +107,8 @@
       {
        "cat": "low_played",
        "sources": [
-        "US"
+        "US",
+        "GJ"
        ]
       }
      ],
@@ -119,7 +120,7 @@
      "team": "GT",
      "proj": {
       "US": 1.2,
-      "GJ": "no file",
+      "GJ": 2.0,
       "RW": "not listed"
      },
      "actual": 16.0,
@@ -127,7 +128,8 @@
       {
        "cat": "low_played",
        "sources": [
-        "US"
+        "US",
+        "GJ"
        ]
       }
      ],
@@ -139,7 +141,7 @@
      "team": "GT",
      "proj": {
       "US": 6.4,
-      "GJ": "no file",
+      "GJ": 18.0,
       "RW": "not listed"
      },
      "actual": 19.0,
@@ -159,7 +161,7 @@
      "team": "GT",
      "proj": {
       "US": 29.9,
-      "GJ": "no file",
+      "GJ": 28.0,
       "RW": 0.0
      },
      "actual": 0.0,
@@ -167,7 +169,8 @@
       {
        "cat": "start_short",
        "sources": [
-        "US"
+        "US",
+        "GJ"
        ]
       }
      ],
@@ -179,7 +182,7 @@
      "team": "GT",
      "proj": {
       "US": 6.2,
-      "GJ": "no file",
+      "GJ": 6.0,
       "RW": 8.0
      },
      "actual": 16.0,
@@ -187,7 +190,8 @@
       {
        "cat": "low_played",
        "sources": [
-        "US"
+        "US",
+        "GJ"
        ]
       }
      ],
@@ -199,7 +203,7 @@
      "team": "IL",
      "proj": {
       "US": 28.5,
-      "GJ": "no file",
+      "GJ": 28.0,
       "RW": 0.0
      },
      "actual": 0.0,
@@ -207,7 +211,28 @@
       {
        "cat": "start_short",
        "sources": [
-        "US"
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45299844",
+     "player": "Zvonimir Ivisic",
+     "team": "IL",
+     "proj": {
+      "US": 9.0,
+      "GJ": 0.0,
+      "RW": 17.0
+     },
+     "actual": 10.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
        ]
       }
      ],
@@ -219,7 +244,7 @@
      "team": "OSU",
      "proj": {
       "US": 6.1,
-      "GJ": "no file",
+      "GJ": 6.0,
       "RW": 12.0
      },
      "actual": 25.0,
@@ -227,7 +252,8 @@
       {
        "cat": "low_played",
        "sources": [
-        "US"
+        "US",
+        "GJ"
        ]
       }
      ],
@@ -239,11 +265,17 @@
      "team": "OSU",
      "proj": {
       "US": 0.1,
-      "GJ": "no file",
+      "GJ": 0.0,
       "RW": 4.0
      },
      "actual": 17.0,
      "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      },
       {
        "cat": "low_played",
        "sources": [
@@ -255,12 +287,32 @@
      "rw_not_listed": false
     },
     {
+     "dk_id": "45299906",
+     "player": "Isaac Ellis",
+     "team": "UL",
+     "proj": {
+      "US": 10.9,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 13.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
      "dk_id": "45299600",
      "player": "Seth Trimble",
      "team": "UL",
      "proj": {
       "US": 24.4,
-      "GJ": "no file",
+      "GJ": 0.0,
       "RW": 28.0
      },
      "actual": 0.0,
@@ -277,6 +329,7 @@
    ],
    "sources": [
     "ours",
+    "Gajewski",
     "RotoWire"
    ]
   },
@@ -447,6 +500,380 @@
       {
        "cat": "low_played",
        "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-13_157999",
+   "date": "2026-12-13",
+   "players": [
+    {
+     "dk_id": "45313463",
+     "player": "Jamichael Stillwell",
+     "team": "TTU",
+     "proj": {
+      "US": 26.7,
+      "GJ": 30.0,
+      "RW": 0.0
+     },
+     "actual": 34.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45313507",
+     "player": "Tayshawn Comer",
+     "team": "UW",
+     "proj": {
+      "US": 25.8,
+      "GJ": 20.0,
+      "RW": 27.0
+     },
+     "actual": 6.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-14_158001",
+   "date": "2026-12-14",
+   "players": [
+    {
+     "dk_id": "45320166",
+     "player": "Eoin Dillon",
+     "team": "BEL",
+     "proj": {
+      "US": 26.0,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 21.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45320238",
+     "player": "Jack Smiley",
+     "team": "BEL",
+     "proj": {
+      "US": 30.5,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 25.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-15_158003",
+   "date": "2026-12-15",
+   "players": [
+    {
+     "dk_id": "45336665",
+     "player": "Caleb McAbee",
+     "team": "CAMP",
+     "proj": {
+      "US": 2.0,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 10.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45336669",
+     "player": "Deron Rippey Jr.",
+     "team": "DUKE",
+     "proj": {
+      "US": 4.2,
+      "GJ": 12.0,
+      "RW": 15.0
+     },
+     "actual": 20.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45336441",
+     "player": "Patrick Ngongba II",
+     "team": "DUKE",
+     "proj": {
+      "US": 28.3,
+      "GJ": 24.0,
+      "RW": 25.0
+     },
+     "actual": 6.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45336661",
+     "player": "Eli Rice",
+     "team": "MTSU",
+     "proj": {
+      "US": 1.5,
+      "GJ": 4.0,
+      "RW": "not listed"
+     },
+     "actual": 20.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45336587",
+     "player": "Kevin de Kovachich",
+     "team": "MTSU",
+     "proj": {
+      "US": 11.8,
+      "GJ": 4.0,
+      "RW": "not listed"
+     },
+     "actual": 15.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45336556",
+     "player": "Luka Jovanovic",
+     "team": "MTSU",
+     "proj": {
+      "US": 1.3,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      },
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45336558",
+     "player": "R.J. Keene II",
+     "team": "NCST",
+     "proj": {
+      "US": 20.6,
+      "GJ": 24.0,
+      "RW": 7.0
+     },
+     "actual": 26.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45336573",
+     "player": "Robert Jurkovic",
+     "team": "NCST",
+     "proj": {
+      "US": 2.2,
+      "GJ": 10.0,
+      "RW": 5.0
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45336579",
+     "player": "Grant Polk",
+     "team": "SCAR",
+     "proj": {
+      "US": 22.9,
+      "GJ": 0.0,
+      "RW": 24.0
+     },
+     "actual": 22.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-16_158423",
+   "date": "2026-12-16",
+   "players": [
+    {
+     "dk_id": "45350148",
+     "player": "Jaylin Craine",
+     "team": "ALC",
+     "proj": {
+      "US": 4.5,
+      "GJ": 7.0,
+      "RW": "not listed"
+     },
+     "actual": 21.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45350128",
+     "player": "Maxim Logue",
+     "team": "MEM",
+     "proj": {
+      "US": 2.3,
+      "GJ": 10.0,
+      "RW": "not listed"
+     },
+     "actual": 20.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45350186",
+     "player": "Egor Ryzhov",
+     "team": "MIA",
+     "proj": {
+      "US": 0.5,
+      "GJ": 4.0,
+      "RW": "not listed"
+     },
+     "actual": 15.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
         "GJ"
        ]
       }

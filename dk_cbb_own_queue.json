@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:25:24Z",
+ "generated_at": "2026-12-17T11:25:53Z",
  "since": "2026-12-10",
  "miss_min": 15.0,
  "about": "Ownership-miss review queue (battle-royale-research scripts/dk_own_queue.py). Every player whose real ownership in the night's biggest-field contest was 15+ points from our projection at lock. Per-player Gajewski / RotoWire FP and minutes are published for this queue only (the owner's override, 2026-12-09). Our projection: from 2026-12-10 the page's live ownership at lock (VA + the 12-10 stack, capped at 80, rebuilt from the mirror at lock); before, the night record's (the field file's); each slate's our_own says which.",
@@ -9,10 +9,9 @@
   "RW": "RotoWire"
  },
  "pending": [
-  "2026-12-11_157993",
-  "2026-12-12_157995",
-  "2026-12-12_157997",
-  "2026-12-13_157999"
+  "2026-12-15_158003",
+  "2026-12-16_158423",
+  "2026-12-17_158431"
  ],
  "slates": [
   {
@@ -147,6 +146,627 @@
      "act_min": 21.0,
      "gj_value": 3.82,
      "cause": ""
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-11_157993",
+   "date": "2026-12-11",
+   "contest": "$1.25K And-One",
+   "entries": 1486,
+   "puj": "$4K Pull Up Jumper [$1K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45291350",
+     "player": "Corneilous Williams",
+     "team": "MEM",
+     "game": "GRACA@MEM",
+     "salary": 4000.0,
+     "status": "",
+     "our_own": 5.23,
+     "real_own": 29.74,
+     "miss": 24.51,
+     "puj_real_own": 40.26,
+     "offset": {
+      "player": "Jayden Reid",
+      "miss": -17.42
+     },
+     "team_net_miss": 0.3,
+     "fp": {
+      "US": 11.3,
+      "GJ": 20.29,
+      "RW": 14.03
+     },
+     "min": {
+      "US": 15.2,
+      "GJ": 22.0,
+      "RW": 18.0
+     },
+     "act_min": 28.0,
+     "gj_value": 5.07,
+     "cause": "teammate out; chalk concentration"
+    },
+    {
+     "dk_id": "45291372",
+     "player": "Gicarri Harris",
+     "team": "PUR",
+     "game": "TENN@PUR",
+     "salary": 3600.0,
+     "status": "",
+     "our_own": 23.11,
+     "real_own": 2.22,
+     "miss": -20.89,
+     "puj_real_own": 2.24,
+     "offset": {
+      "player": "Luke Ertel",
+      "miss": 19.35
+     },
+     "team_net_miss": -15.3,
+     "fp": {
+      "US": 11.9,
+      "GJ": 13.63,
+      "RW": 14.68
+     },
+     "min": {
+      "US": 18.7,
+      "GJ": 18.0,
+      "RW": 25.0
+     },
+     "act_min": 13.0,
+     "gj_value": 3.79,
+     "cause": "blowout; stale DK avg"
+    },
+    {
+     "dk_id": "45291382",
+     "player": "Mike Mora",
+     "team": "WYO",
+     "game": "WYO@CSU",
+     "salary": 3500.0,
+     "status": "",
+     "our_own": 25.26,
+     "real_own": 5.85,
+     "miss": -19.41,
+     "puj_real_own": 4.15,
+     "offset": null,
+     "team_net_miss": -50.9,
+     "fp": {
+      "US": 13.7,
+      "GJ": 12.24,
+      "RW": null
+     },
+     "min": {
+      "US": 22.1,
+      "GJ": 16.0,
+      "RW": null
+     },
+     "act_min": 12.0,
+     "gj_value": 3.5,
+     "cause": "newcomer / few games; salary-value spot"
+    },
+    {
+     "dk_id": "45291310",
+     "player": "Luke Ertel",
+     "team": "PUR",
+     "game": "TENN@PUR",
+     "salary": 5000.0,
+     "status": "",
+     "our_own": 9.38,
+     "real_own": 28.73,
+     "miss": 19.35,
+     "puj_real_own": 37.7,
+     "offset": {
+      "player": "Gicarri Harris",
+      "miss": -20.89
+     },
+     "team_net_miss": -15.3,
+     "fp": {
+      "US": 16.8,
+      "GJ": 25.17,
+      "RW": 15.8
+     },
+     "min": {
+      "US": 26.9,
+      "GJ": 31.0,
+      "RW": 20.0
+     },
+     "act_min": 32.0,
+     "gj_value": 5.03,
+     "cause": "minutes role change; newcomer / few games; blowout; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45291352",
+     "player": "Jojo McIver",
+     "team": "CSU",
+     "game": "WYO@CSU",
+     "salary": 4000.0,
+     "status": "",
+     "our_own": 2.68,
+     "real_own": 21.33,
+     "miss": 18.65,
+     "puj_real_own": 25.56,
+     "offset": null,
+     "team_net_miss": 28.8,
+     "fp": {
+      "US": 12.5,
+      "GJ": 15.54,
+      "RW": null
+     },
+     "min": {
+      "US": 24.3,
+      "GJ": 25.0,
+      "RW": null
+     },
+     "act_min": 43.0,
+     "gj_value": 3.88,
+     "cause": ""
+    },
+    {
+     "dk_id": "45291251",
+     "player": "Jayden Reid",
+     "team": "MEM",
+     "game": "GRACA@MEM",
+     "salary": 9300.0,
+     "status": "",
+     "our_own": 52.48,
+     "real_own": 35.06,
+     "miss": -17.42,
+     "puj_real_own": 37.38,
+     "offset": {
+      "player": "Corneilous Williams",
+      "miss": 24.51
+     },
+     "team_net_miss": 0.3,
+     "fp": {
+      "US": 32.9,
+      "GJ": 43.14,
+      "RW": 30.47
+     },
+     "min": {
+      "US": 34.0,
+      "GJ": 35.0,
+      "RW": 31.0
+     },
+     "act_min": 43.0,
+     "gj_value": 4.64,
+     "cause": ""
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-12_157995",
+   "date": "2026-12-12",
+   "contest": "$1.5K And-One",
+   "entries": 1783,
+   "puj": "$12K Pull Up Jumper [$3K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45299676",
+     "player": "Cade Tyson",
+     "team": "MINN",
+     "game": "MINN@SMU",
+     "salary": 5400.0,
+     "status": "",
+     "our_own": 3.88,
+     "real_own": 45.2,
+     "miss": 41.32,
+     "puj_real_own": 55.9,
+     "offset": null,
+     "team_net_miss": 38.4,
+     "fp": {
+      "US": 18.0,
+      "GJ": 23.39,
+      "RW": 24.45
+     },
+     "min": {
+      "US": 26.0,
+      "GJ": 31.0,
+      "RW": 32.0
+     },
+     "act_min": 38.0,
+     "gj_value": 4.33,
+     "cause": "chalk concentration"
+    },
+    {
+     "dk_id": "45299624",
+     "player": "David Mirkovic",
+     "team": "IL",
+     "game": "PSU@IL",
+     "salary": 6700.0,
+     "status": "",
+     "our_own": 2.18,
+     "real_own": 23.22,
+     "miss": 21.04,
+     "puj_real_own": 19.87,
+     "offset": {
+      "player": "Andrej Stojakovic",
+      "miss": -13.63
+     },
+     "team_net_miss": -7.5,
+     "fp": {
+      "US": 20.5,
+      "GJ": 27.42,
+      "RW": 32.77
+     },
+     "min": {
+      "US": 17.0,
+      "GJ": 22.0,
+      "RW": 28.0
+     },
+     "act_min": 25.0,
+     "gj_value": 4.09,
+     "cause": ""
+    },
+    {
+     "dk_id": "45299715",
+     "player": "David Terrell Jr.",
+     "team": "SMU",
+     "game": "MINN@SMU",
+     "salary": 4900.0,
+     "status": "",
+     "our_own": 3.72,
+     "real_own": 22.71,
+     "miss": 18.99,
+     "puj_real_own": 24.87,
+     "offset": null,
+     "team_net_miss": 15.3,
+     "fp": {
+      "US": 16.2,
+      "GJ": 21.33,
+      "RW": 21.12
+     },
+     "min": {
+      "US": 20.1,
+      "GJ": 26.0,
+      "RW": 22.0
+     },
+     "act_min": 38.0,
+     "gj_value": 4.35,
+     "cause": "teammate out"
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-12_157997",
+   "date": "2026-12-12",
+   "contest": "$750 And-One (Night)",
+   "entries": 891,
+   "puj": "$3K Pull Up Jumper [$1K to 1st] (Night)",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45299237",
+     "player": "KJ Cochran",
+     "team": "STC",
+     "game": "MURR@STC",
+     "salary": 3800.0,
+     "status": "",
+     "our_own": 80.0,
+     "real_own": 58.47,
+     "miss": -21.53,
+     "puj_real_own": 64.68,
+     "offset": {
+      "player": "Sash Gavalyugov",
+      "miss": 12.48
+     },
+     "team_net_miss": -22.8,
+     "fp": {
+      "US": 19.0,
+      "GJ": 26.86,
+      "RW": null
+     },
+     "min": {
+      "US": 23.9,
+      "GJ": 28.0,
+      "RW": null
+     },
+     "act_min": 28.0,
+     "gj_value": 7.07,
+     "cause": "teammate out; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45299060",
+     "player": "Nigel James Jr.",
+     "team": "MARQ",
+     "game": "MSST@MARQ",
+     "salary": 6500.0,
+     "status": "",
+     "our_own": 9.03,
+     "real_own": 26.26,
+     "miss": 17.23,
+     "puj_real_own": 30.21,
+     "offset": null,
+     "team_net_miss": 24.4,
+     "fp": {
+      "US": 24.1,
+      "GJ": 28.94,
+      "RW": 28.8
+     },
+     "min": {
+      "US": 29.4,
+      "GJ": 30.0,
+      "RW": 30.0
+     },
+     "act_min": 31.0,
+     "gj_value": 4.45,
+     "cause": "chalk concentration"
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-13_157999",
+   "date": "2026-12-13",
+   "contest": "$600 And-One",
+   "entries": 713,
+   "puj": "$1.5K Pull Up Jumper",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45313479",
+     "player": "Michael Ruzic",
+     "team": "LSU",
+     "game": "LSU@UH",
+     "salary": 5500.0,
+     "status": "",
+     "our_own": 51.86,
+     "real_own": 22.16,
+     "miss": -29.7,
+     "puj_real_own": 24.79,
+     "offset": null,
+     "team_net_miss": -58.7,
+     "fp": {
+      "US": 15.3,
+      "GJ": 22.7,
+      "RW": 18.65
+     },
+     "min": {
+      "US": 20.6,
+      "GJ": 22.0,
+      "RW": 22.0
+     },
+     "act_min": 27.0,
+     "gj_value": 4.13,
+     "cause": "newcomer / few games"
+    },
+    {
+     "dk_id": "45313461",
+     "player": "Xavier Booker",
+     "team": "UCLA",
+     "game": "UCLA@UW",
+     "salary": 6600.0,
+     "status": "",
+     "our_own": 11.77,
+     "real_own": 36.04,
+     "miss": 24.27,
+     "puj_real_own": 32.48,
+     "offset": null,
+     "team_net_miss": 8.5,
+     "fp": {
+      "US": 20.2,
+      "GJ": 24.73,
+      "RW": 25.65
+     },
+     "min": {
+      "US": 23.2,
+      "GJ": 24.0,
+      "RW": 26.0
+     },
+     "act_min": 28.0,
+     "gj_value": 3.75,
+     "cause": ""
+    },
+    {
+     "dk_id": "45313525",
+     "player": "Chase McCarty",
+     "team": "UH",
+     "game": "LSU@UH",
+     "salary": 3700.0,
+     "status": "",
+     "our_own": 47.49,
+     "real_own": 23.7,
+     "miss": -23.79,
+     "puj_real_own": 35.9,
+     "offset": null,
+     "team_net_miss": -18.8,
+     "fp": {
+      "US": 14.9,
+      "GJ": 18.25,
+      "RW": 16.02
+     },
+     "min": {
+      "US": 21.0,
+      "GJ": 23.0,
+      "RW": 25.0
+     },
+     "act_min": 19.0,
+     "gj_value": 4.93,
+     "cause": ""
+    },
+    {
+     "dk_id": "45313469",
+     "player": "Christian Collins",
+     "team": "USC",
+     "game": "USC@TTU",
+     "salary": 6000.0,
+     "status": "",
+     "our_own": 11.36,
+     "real_own": 31.28,
+     "miss": 19.92,
+     "puj_real_own": 32.48,
+     "offset": {
+      "player": "Adonis Ratliff",
+      "miss": -16.56
+     },
+     "team_net_miss": 30.6,
+     "fp": {
+      "US": 14.8,
+      "GJ": 24.16,
+      "RW": 14.5
+     },
+     "min": {
+      "US": 21.2,
+      "GJ": 30.0,
+      "RW": 18.0
+     },
+     "act_min": 30.0,
+     "gj_value": 4.03,
+     "cause": "newcomer / few games; stale DK avg; chalk concentration"
+    },
+    {
+     "dk_id": "45313477",
+     "player": "KJ Lewis",
+     "team": "USC",
+     "game": "USC@TTU",
+     "salary": 5600.0,
+     "status": "",
+     "our_own": 9.87,
+     "real_own": 29.45,
+     "miss": 19.58,
+     "puj_real_own": 23.08,
+     "offset": {
+      "player": "Adonis Ratliff",
+      "miss": -16.56
+     },
+     "team_net_miss": 30.6,
+     "fp": {
+      "US": 16.8,
+      "GJ": 21.96,
+      "RW": 18.8
+     },
+     "min": {
+      "US": 25.5,
+      "GJ": 30.0,
+      "RW": 26.0
+     },
+     "act_min": 31.0,
+     "gj_value": 3.92,
+     "cause": ""
+    },
+    {
+     "dk_id": "45313509",
+     "player": "Adonis Ratliff",
+     "team": "USC",
+     "game": "USC@TTU",
+     "salary": 4400.0,
+     "status": "",
+     "our_own": 26.24,
+     "real_own": 9.68,
+     "miss": -16.56,
+     "puj_real_own": 5.13,
+     "offset": {
+      "player": "Christian Collins",
+      "miss": 19.92
+     },
+     "team_net_miss": 30.6,
+     "fp": {
+      "US": 16.0,
+      "GJ": 13.76,
+      "RW": 16.52
+     },
+     "min": {
+      "US": 19.6,
+      "GJ": 14.0,
+      "RW": 19.0
+     },
+     "act_min": 22.0,
+     "gj_value": 3.13,
+     "cause": "newcomer / few games; stale DK avg; salary-value spot"
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-14_158001",
+   "date": "2026-12-14",
+   "contest": "$1K And-One",
+   "entries": 1189,
+   "puj": "$4K Pull Up Jumper [$1K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45320178",
+     "player": "Chris Tadjo",
+     "team": "STC",
+     "game": "MCNE@STC",
+     "salary": 3900.0,
+     "status": "",
+     "our_own": 55.09,
+     "real_own": 28.09,
+     "miss": -27.0,
+     "puj_real_own": 33.23,
+     "offset": {
+      "player": "Sash Gavalyugov",
+      "miss": 17.42
+     },
+     "team_net_miss": -33.6,
+     "fp": {
+      "US": 11.4,
+      "GJ": 18.22,
+      "RW": null
+     },
+     "min": {
+      "US": 11.9,
+      "GJ": 16.0,
+      "RW": null
+     },
+     "act_min": 18.0,
+     "gj_value": 4.67,
+     "cause": ""
+    },
+    {
+     "dk_id": "45320252",
+     "player": "Sash Gavalyugov",
+     "team": "STC",
+     "game": "MCNE@STC",
+     "salary": 5300.0,
+     "status": "",
+     "our_own": 9.07,
+     "real_own": 26.49,
+     "miss": 17.42,
+     "puj_real_own": 15.02,
+     "offset": {
+      "player": "Chris Tadjo",
+      "miss": -27.0
+     },
+     "team_net_miss": -33.6,
+     "fp": {
+      "US": 19.8,
+      "GJ": 0.0,
+      "RW": null
+     },
+     "min": {
+      "US": 24.8,
+      "GJ": 0.0,
+      "RW": null
+     },
+     "act_min": 0.0,
+     "gj_value": null,
+     "cause": "late news / scratch; salary-value spot"
     }
    ]
   }
