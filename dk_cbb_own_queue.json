@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:25:25Z",
+ "generated_at": "2026-12-17T16:25:48Z",
  "since": "2026-12-10",
  "miss_min": 15.0,
  "about": "Ownership-miss review queue (battle-royale-research scripts/dk_own_queue.py). Every player whose real ownership in the night's biggest-field contest was 15+ points from our projection at lock. Per-player Gajewski / RotoWire FP and minutes are published for this queue only (the owner's override, 2026-12-09). Our projection: from 2026-12-10 the page's live ownership at lock (VA + the 12-10 stack, capped at 80, rebuilt from the mirror at lock); before, the night record's (the field file's); each slate's our_own says which.",
@@ -9,8 +9,6 @@
   "RW": "RotoWire"
  },
  "pending": [
-  "2026-12-15_158003",
-  "2026-12-16_158423",
   "2026-12-17_158431"
  ],
  "slates": [
@@ -767,6 +765,201 @@
      "act_min": 0.0,
      "gj_value": null,
      "cause": "late news / scratch; salary-value spot"
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-15_158003",
+   "date": "2026-12-15",
+   "contest": "$1.25K And-One",
+   "entries": 1486,
+   "puj": "$7K Pull Up Jumper [$2K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45336530",
+     "player": "Ofri Naveh",
+     "team": "MTSU",
+     "game": "MTSU@AUB",
+     "salary": 4700.0,
+     "status": "",
+     "our_own": 36.35,
+     "real_own": 9.62,
+     "miss": -26.73,
+     "puj_real_own": 8.2,
+     "offset": null,
+     "team_net_miss": -84.0,
+     "fp": {
+      "US": 15.1,
+      "GJ": 21.69,
+      "RW": null
+     },
+     "min": {
+      "US": 25.7,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 17.0,
+     "gj_value": 4.61,
+     "cause": "blowout"
+    },
+    {
+     "dk_id": "45336508",
+     "player": "Quintero Barnett",
+     "team": "MTSU",
+     "game": "MTSU@AUB",
+     "salary": 5200.0,
+     "status": "",
+     "our_own": 54.39,
+     "real_own": 30.62,
+     "miss": -23.77,
+     "puj_real_own": 30.24,
+     "offset": null,
+     "team_net_miss": -84.0,
+     "fp": {
+      "US": 19.2,
+      "GJ": 24.94,
+      "RW": null
+     },
+     "min": {
+      "US": 29.8,
+      "GJ": 32.0,
+      "RW": null
+     },
+     "act_min": 30.0,
+     "gj_value": 4.8,
+     "cause": "newcomer / few games; blowout; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45336538",
+     "player": "Marcus Whitlock Jr.",
+     "team": "MTSU",
+     "game": "MTSU@AUB",
+     "salary": 4500.0,
+     "status": "",
+     "our_own": 38.87,
+     "real_own": 21.06,
+     "miss": -17.81,
+     "puj_real_own": 19.13,
+     "offset": null,
+     "team_net_miss": -84.0,
+     "fp": {
+      "US": 17.1,
+      "GJ": 22.35,
+      "RW": null
+     },
+     "min": {
+      "US": 28.4,
+      "GJ": 32.0,
+      "RW": null
+     },
+     "act_min": 18.0,
+     "gj_value": 4.97,
+     "cause": ""
+    },
+    {
+     "dk_id": "45336532",
+     "player": "Kory Mincy",
+     "team": "SCAR",
+     "game": "CLEM@SCAR",
+     "salary": 4700.0,
+     "status": "",
+     "our_own": 20.72,
+     "real_own": 36.41,
+     "miss": 15.69,
+     "puj_real_own": 44.08,
+     "offset": null,
+     "team_net_miss": 32.9,
+     "fp": {
+      "US": 15.8,
+      "GJ": 21.06,
+      "RW": 18.85
+     },
+     "min": {
+      "US": 28.1,
+      "GJ": 32.0,
+      "RW": 30.0
+     },
+     "act_min": 34.0,
+     "gj_value": 4.48,
+     "cause": "chalk concentration"
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-16_158423",
+   "date": "2026-12-16",
+   "contest": "$1.25K And-One",
+   "entries": 1486,
+   "puj": "$6K Pull Up Jumper [$2K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45350092",
+     "player": "Caleb Gaskins",
+     "team": "MIA",
+     "game": "ALC@MIA",
+     "salary": 4100.0,
+     "status": "",
+     "our_own": 73.52,
+     "real_own": 38.56,
+     "miss": -34.96,
+     "puj_real_own": 47.66,
+     "offset": null,
+     "team_net_miss": -33.9,
+     "fp": {
+      "US": 22.4,
+      "GJ": 23.86,
+      "RW": 19.9
+     },
+     "min": {
+      "US": 20.4,
+      "GJ": 20.0,
+      "RW": 21.0
+     },
+     "act_min": 18.0,
+     "gj_value": 5.82,
+     "cause": ""
+    },
+    {
+     "dk_id": "45350012",
+     "player": "Aden Holloway",
+     "team": "BAMA",
+     "game": "BAMA@USF",
+     "salary": 7100.0,
+     "status": "",
+     "our_own": 22.83,
+     "real_own": 39.3,
+     "miss": 16.47,
+     "puj_real_own": 41.7,
+     "offset": {
+      "player": "London Jemison",
+      "miss": -14.66
+     },
+     "team_net_miss": 15.5,
+     "fp": {
+      "US": 27.0,
+      "GJ": 31.58,
+      "RW": 27.72
+     },
+     "min": {
+      "US": 35.3,
+      "GJ": 34.0,
+      "RW": 29.0
+     },
+     "act_min": 34.0,
+     "gj_value": 4.45,
+     "cause": "minutes role change; salary-value spot; chalk concentration"
     }
    ]
   }
