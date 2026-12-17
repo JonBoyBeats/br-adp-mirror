@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:25:43Z",
+ "generated_at": "2026-12-17T14:25:16Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -12046,7 +12046,10 @@
    "reopen_at": 6,
    "reopen": "pre-decision (5 of 10 live nights; worse on 1 team / 0 player)"
   },
-  "skipped": {}
+  "skipped": {
+   "2026-12-15_158003": "not graded yet (no night record or no banked standings)",
+   "2026-12-16_158423": "not graded yet (no night record or no banked standings)"
+  }
  },
  "own_queue": {
   "status": "ok",
@@ -13457,8 +13460,8 @@
    "2026-12-17_158431": {
     "model": "V0",
     "players": 117,
-    "as_of": "2026-12-17T11:31:10Z",
-    "stale_note": "a later heavy run (14:00Z) comes before lock (23:00Z); this is refreshed then"
+    "as_of": "2026-12-17T14:25:29Z",
+    "stale_note": "a later heavy run (16:00Z) comes before lock (23:00Z); this is refreshed then"
    }
   },
   "skipped": {
