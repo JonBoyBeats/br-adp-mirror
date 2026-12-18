@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:32:21Z",
+ "generated_at": "2026-12-18T11:27:24Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -3406,13 +3406,101 @@
     },
     {
      "slate": "2026-12-17_158431",
-     "status": "not final",
+     "status": "graded",
      "coverage": {
       "ours_matched": 117,
       "lock_players": 117,
       "teams_covered": 8,
       "teams": 8,
       "teams_missing": []
+     },
+     "rows": 117,
+     "rot_min": {
+      "ours": 5.601960784313725,
+      "source": 4.509803921568627,
+      "ruler": 4.909803921568628,
+      "n": 51,
+      "bias_ours": -2.6843137254901963,
+      "bias_source": -1.8823529411764706
+     },
+     "stars_pts": {
+      "ours": 7.378571428571428,
+      "source": 4.654285714285714,
+      "ruler": 7.721428571428571,
+      "n": 7,
+      "bias_ours": -4.178571428571429,
+      "bias_source": -2.4742857142857133
+     },
+     "rot_pts": {
+      "ours": 7.403921568627451,
+      "source": 7.298235294117647,
+      "ruler": 7.145098039215687,
+      "n": 51,
+      "bias_ours": -1.088235294117647,
+      "bias_source": -3.001764705882353
+     },
+     "all_pts": {
+      "ours": 5.741880341880342,
+      "source": 5.294358974358974,
+      "ruler": 5.616239316239316,
+      "n": 117,
+      "bias_ours": 0.5478632478632479,
+      "bias_source": -0.838974358974359
+     },
+     "all_min": {
+      "ours": 4.9077586206896555,
+      "source": 3.8793103448275863,
+      "ruler": 4.707758620689655,
+      "n": 116,
+      "bias_ours": -0.014655172413793133,
+      "bias_source": -0.017241379310344827
+     },
+     "spearman": {
+      "ours": 0.4371317840501568,
+      "source": 0.5965852124757308,
+      "n": 65
+     },
+     "disagree": {
+      "below $7k": {
+       "n": 21,
+       "source_closer": 0.5714285714285714,
+       "mae_ours_minus_source": 2.400952380952381
+      },
+      "$7k+": {
+       "n": 7,
+       "source_closer": 0.2857142857142857,
+       "mae_ours_minus_source": 1.1514285714285708
+      }
+     },
+     "min_disagree": {
+      "below $7k": {
+       "n": 11,
+       "source_closer": 6,
+       "ours_closer": 5,
+       "mae_ours_minus_source": 4.318181818181818
+      },
+      "$7k+": {
+       "n": 1,
+       "source_closer": 1,
+       "ours_closer": 0,
+       "mae_ours_minus_source": 21.9
+      }
+     },
+     "ppm": {
+      "below $7k": {
+       "n": 58,
+       "mae_ours": 0.28834683040983944,
+       "mae_source": 0.30078973272660897,
+       "bias_ours": -0.0029792026848483675,
+       "bias_source": -0.08771655067525919
+      },
+      "$7k+": {
+       "n": 10,
+       "mae_ours": 0.18197239309795635,
+       "mae_source": 0.20500775934687793,
+       "bias_ours": 0.08768829419956939,
+       "bias_source": -0.0663241703070769
+      }
      }
     }
    ]
@@ -5774,7 +5862,7 @@
     },
     {
      "slate": "2026-12-17_158431",
-     "status": "not final",
+     "status": "graded",
      "coverage": {
       "ours_matched": 18,
       "lock_players": 117,
@@ -5788,6 +5876,94 @@
        "MURR",
        "UAB"
       ]
+     },
+     "rows": 18,
+     "rot_min": {
+      "ours": 4.58,
+      "source": 3.4,
+      "ruler": 3.09,
+      "n": 10,
+      "bias_ours": -0.86,
+      "bias_source": -0.6
+     },
+     "stars_pts": {
+      "ours": 8.24,
+      "source": 11.838000000000001,
+      "ruler": 9.079999999999998,
+      "n": 5,
+      "bias_ours": -6.08,
+      "bias_source": -1.4299999999999997
+     },
+     "rot_pts": {
+      "ours": 6.7,
+      "source": 6.154,
+      "ruler": 6.569999999999999,
+      "n": 10,
+      "bias_ours": 2.1900000000000004,
+      "bias_source": 2.9060000000000006
+     },
+     "all_pts": {
+      "ours": 8.719444444444445,
+      "source": 8.705555555555556,
+      "ruler": 8.530555555555555,
+      "n": 18,
+      "bias_ours": 2.213888888888889,
+      "bias_source": 2.9822222222222226
+     },
+     "all_min": {
+      "ours": 6.883333333333333,
+      "source": 5.333333333333333,
+      "ruler": 4.888888888888888,
+      "n": 18,
+      "bias_ours": -1.3166666666666664,
+      "bias_source": -1.2222222222222223
+     },
+     "spearman": {
+      "ours": 0.18884123721106635,
+      "source": 0.23789090921394074,
+      "n": 17
+     },
+     "disagree": {
+      "below $7k": {
+       "n": 4,
+       "source_closer": 1.0,
+       "mae_ours_minus_source": 6.094999999999999
+      },
+      "$7k+": {
+       "n": 3,
+       "source_closer": 0.0,
+       "mae_ours_minus_source": -6.840000000000001
+      }
+     },
+     "min_disagree": {
+      "below $7k": {
+       "n": 3,
+       "source_closer": 2,
+       "ours_closer": 1,
+       "mae_ours_minus_source": 5.199999999999999
+      },
+      "$7k+": {
+       "n": 1,
+       "source_closer": 0,
+       "ours_closer": 1,
+       "mae_ours_minus_source": -7.5
+      }
+     },
+     "ppm": {
+      "below $7k": {
+       "n": 13,
+       "mae_ours": 0.27604074150600366,
+       "mae_source": 0.2804456310895582,
+       "bias_ours": 0.15263434935994205,
+       "bias_source": 0.21005227743466612
+      },
+      "$7k+": {
+       "n": 4,
+       "mae_ours": 0.20035466013114991,
+       "mae_source": 0.24775021603110853,
+       "bias_ours": 0.20035466013114991,
+       "bias_source": 0.24535891168328244
+      }
      }
     }
    ]
@@ -11888,24 +12064,285 @@
    },
    {
     "slate": "2026-12-17_158431",
-    "status": "not final",
+    "status": "graded",
     "players": 116,
     "changed": 95,
-    "splits": 7
+    "splits": 7,
+    "all": {
+     "n": 116,
+     "mae_us": 5.811637931034483,
+     "mae_blend": 5.250948275862069,
+     "bias_us": -0.5935344827586208,
+     "bias_blend": -0.0118103448275862
+    },
+    "by_group": {
+     "G1": {
+      "n": 8,
+      "mae_us": 4.9125000000000005,
+      "mae_blend": 5.36625,
+      "bias_us": 1.9249999999999998,
+      "bias_blend": 2.5787500000000003
+     },
+     "G2": {
+      "n": 4,
+      "mae_us": 4.2,
+      "mae_blend": 4.1975,
+      "bias_us": -1.7750000000000004,
+      "bias_blend": -0.1775000000000002
+     },
+     "G3": {
+      "n": 33,
+      "mae_us": 7.162121212121212,
+      "mae_blend": 7.48969696969697,
+      "bias_us": 0.9742424242424241,
+      "bias_blend": 2.498181818181818
+     },
+     "G4": {
+      "n": 19,
+      "mae_us": 6.63421052631579,
+      "mae_blend": 6.286842105263158,
+      "bias_us": -1.2657894736842104,
+      "bias_blend": -0.7436842105263158
+     },
+     "G5": {
+      "n": 7,
+      "mae_us": 14.428571428571429,
+      "mae_blend": 5.292857142857143,
+      "bias_us": 4.442857142857143,
+      "bias_blend": 1.0671428571428572
+     },
+     "off board": {
+      "n": 45,
+      "mae_us": 3.4366666666666665,
+      "mae_blend": 3.2384444444444442,
+      "bias_us": -2.5855555555555556,
+      "bias_blend": -2.157111111111111
+     }
+    },
+    "g5": {
+     "n": 7,
+     "mae_rule": 5.292857142857143,
+     "mae_us": 14.428571428571429,
+     "played": 3
+    },
+    "tiers": {
+     "T1": {
+      "n": 22,
+      "min": {
+       "US": {
+        "mae": 5.459090909090909,
+        "n": 22
+       },
+       "GJ": {
+        "mae": 4.681818181818182,
+        "n": 22
+       },
+       "RW": {
+        "mae": 3.2,
+        "n": 5
+       }
+      },
+      "ppm": {
+       "US": {
+        "mae": 0.24276255298844907,
+        "n": 21
+       },
+       "GJ": {
+        "mae": 0.221086571875604,
+        "n": 21
+       },
+       "RW": {
+        "mae": 0.2481171613571614,
+        "n": 5
+       }
+      },
+      "pts": {
+       "US": 7.586363636363636,
+       "blend": 7.75409090909091,
+       "GJ": 8.11,
+       "RW": 5.626
+      }
+     },
+     "T2": {
+      "n": 15,
+      "min": {
+       "US": {
+        "mae": 5.680000000000001,
+        "n": 15
+       },
+       "GJ": {
+        "mae": 4.333333333333333,
+        "n": 15
+       },
+       "RW": {
+        "mae": 9.25,
+        "n": 4
+       }
+      },
+      "ppm": {
+       "US": {
+        "mae": 0.16123362357194376,
+        "n": 13
+       },
+       "GJ": {
+        "mae": 0.22386565896828173,
+        "n": 13
+       },
+       "RW": {
+        "mae": 0.21005453723607811,
+        "n": 3
+       }
+      },
+      "pts": {
+       "US": 6.6466666666666665,
+       "blend": 5.832666666666667,
+       "GJ": 5.402666666666666,
+       "RW": 11.895
+      }
+     },
+     "T3": {
+      "n": 35,
+      "min": {
+       "US": {
+        "mae": 6.2628571428571425,
+        "n": 35
+       },
+       "GJ": {
+        "mae": 4.371428571428571,
+        "n": 35
+       },
+       "RW": {
+        "mae": 4.625,
+        "n": 8
+       }
+      },
+      "ppm": {
+       "US": {
+        "mae": 0.30362904860658535,
+        "n": 27
+       },
+       "GJ": {
+        "mae": 0.30663531703138686,
+        "n": 27
+       },
+       "RW": {
+        "mae": 0.21627755924630926,
+        "n": 8
+       }
+      },
+      "pts": {
+       "US": 7.39,
+       "blend": 6.024571428571429,
+       "GJ": 6.526571428571429,
+       "RW": 7.74625
+      }
+     },
+     "T4": {
+      "n": 44,
+      "min": {
+       "US": {
+        "mae": 3.3674418604651164,
+        "n": 43
+       },
+       "GJ": {
+        "mae": 2.977272727272727,
+        "n": 44
+       },
+       "RW": {
+        "mae": 6.0,
+        "n": 1
+       }
+      },
+      "ppm": {
+       "US": {
+        "mae": 0.4873764146636602,
+        "n": 9
+       },
+       "GJ": {
+        "mae": 0.5233795651127584,
+        "n": 7
+       },
+       "RW": {
+        "mae": 1.0358241758241755,
+        "n": 1
+       }
+      },
+      "pts": {
+       "US": 3.3840909090909093,
+       "blend": 3.185681818181818,
+       "GJ": 3.0977272727272727,
+       "RW": 19.02
+      }
+     }
+    },
+    "lock": {
+     "US": {
+      "starters": 25,
+      "missed": 1,
+      "outs": 15,
+      "played": 0,
+      "low": 31,
+      "low_played": 4
+     },
+     "GJ": {
+      "starters": 22,
+      "missed": 1,
+      "outs": 29,
+      "played": 2,
+      "low": 17,
+      "low_played": 1
+     },
+     "RW": {
+      "starters": 3,
+      "missed": 0,
+      "outs": 0,
+      "played": 0,
+      "low": 1,
+      "low_played": 0
+     }
+    },
+    "lock_same": {
+     "n": 34,
+     "played": 2,
+     "US": {
+      "listed": 33,
+      "out": 15,
+      "out_played": 0,
+      "in_dnp": 10,
+      "not_listed": 1,
+      "nl_played": 0
+     },
+     "GJ": {
+      "listed": 34,
+      "out": 29,
+      "out_played": 2,
+      "in_dnp": 1,
+      "not_listed": 0,
+      "nl_played": 0
+     },
+     "RW": {
+      "listed": 1,
+      "out": 0,
+      "out_played": 0,
+      "in_dnp": 1,
+      "not_listed": 33,
+      "nl_played": 2
+     }
+    }
    }
   ],
-  "graded_slates": 23
+  "graded_slates": 24
  },
  "lock_queue": {
   "status": "ok",
-  "slates": 8,
-  "players": 37,
-  "pending": 2,
+  "slates": 9,
+  "players": 43,
+  "pending": 1,
   "counts": {
-   "start_short": 5,
-   "out_played": 13,
-   "low_played": 23,
-   "rw_not_listed": 18
+   "start_short": 6,
+   "out_played": 15,
+   "low_played": 27,
+   "rw_not_listed": 23
   }
  },
  "own_live": {
@@ -13657,8 +14094,8 @@
    "2026-12-18_158507": {
     "model": "V0",
     "players": 180,
-    "as_of": "2026-12-17T23:32:35Z",
-    "stale_note": "a later heavy run (11:00Z) comes before lock (22:30Z); this is refreshed then"
+    "as_of": "2026-12-18T11:27:41Z",
+    "stale_note": "a later heavy run (14:00Z) comes before lock (22:30Z); this is refreshed then"
    }
   },
   "skipped": {}
@@ -13671,11 +14108,11 @@
  },
  "tracked": {
   "status": "ok",
-  "graded_slates": 23,
+  "graded_slates": 24,
   "2a": {
-   "value": "MAE 7.54, bias -0.16 (live)",
+   "value": "MAE 7.39, bias +0.05 (live)",
    "verdict": "Keep",
-   "n": 588,
+   "n": 578,
    "nights": 9,
    "window": "last 9 nights",
    "baseline": "live",
@@ -13690,7 +14127,59 @@
    "rows": [
     [
      "live",
-     7.54,
+     7.39,
+     0.05,
+     null,
+     null,
+     null
+    ],
+    [
+     "ours",
+     7.56,
+     -1.52,
+     3,
+     0.17,
+     0.08
+    ],
+    [
+     "GJ",
+     7.51,
+     2.35,
+     2,
+     0.12,
+     0.13
+    ],
+    [
+     "GJ min x our PPM",
+     7.38,
+     -1.09,
+     5,
+     -0.01,
+     0.07
+    ]
+   ],
+   "method": "Players the rule sends to the median (GJ 15+ minutes): the live median of ours, GJ and RotoWire against ours, GJ, and GJ minutes x our points a minute, each night's MAE and bias against the real DK points. \"Test it\" if an alternative beats live on 7 of 9 nights AND its 9-night MAE is lower by more than 2 x SE.",
+   "feeds": "2e (final projection) -> 3a (raw) and 5a-7a."
+  },
+  "2b": {
+   "value": "MAE 5.82, bias -0.16 (live)",
+   "verdict": "Keep",
+   "n": 210,
+   "nights": 9,
+   "window": "last 9 nights",
+   "baseline": "live",
+   "columns": [
+    "Projection",
+    "MAE",
+    "Bias",
+    "Nights better than live",
+    "MAE diff vs live",
+    "SE"
+   ],
+   "rows": [
+    [
+     "live",
+     5.82,
      -0.16,
      null,
      null,
@@ -13698,78 +14187,26 @@
     ],
     [
      "ours",
-     7.77,
-     -1.71,
+     6.14,
+     -0.83,
      2,
-     0.23,
-     0.07
+     0.32,
+     0.2
     ],
     [
      "GJ",
-     7.62,
-     2.24,
-     2,
-     0.08,
-     0.12
-    ],
-    [
-     "GJ min x our PPM",
-     7.55,
-     -1.26,
-     5,
-     0.01,
-     0.08
-    ]
-   ],
-   "method": "Players the rule sends to the median (GJ 15+ minutes): the live median of ours, GJ and RotoWire against ours, GJ, and GJ minutes x our points a minute, each night's MAE and bias against the real DK points. \"Test it\" if an alternative beats live on 7 of 9 nights AND its 9-night MAE is lower by more than 2 x SE.",
-   "feeds": "2e (final projection) -> 3a (raw) and 5a-7a."
-  },
-  "2b": {
-   "value": "MAE 5.65, bias +0.02 (live)",
-   "verdict": "Keep",
-   "n": 214,
-   "nights": 9,
-   "window": "last 9 nights",
-   "baseline": "live",
-   "columns": [
-    "Projection",
-    "MAE",
-    "Bias",
-    "Nights better than live",
-    "MAE diff vs live",
-    "SE"
-   ],
-   "rows": [
-    [
-     "live",
-     5.65,
-     0.02,
-     null,
-     null,
-     null
-    ],
-    [
-     "ours",
-     5.88,
-     -0.68,
-     2,
-     0.24,
-     0.17
-    ],
-    [
-     "GJ",
-     5.82,
-     1.11,
+     5.99,
+     0.81,
      3,
      0.17,
      0.08
     ],
     [
      "median",
-     5.62,
-     0.46,
+     5.81,
+     0.27,
      6,
-     -0.03,
+     -0.01,
      0.07
     ]
    ],
@@ -13777,13 +14214,13 @@
    "feeds": "2e (final projection) -> 3a and 5a-7a."
   },
   "final_bias": {
-   "value": -0.02,
-   "n": 656
+   "value": 0.177,
+   "n": 664
   },
   "1b": {
-   "value": "ours 4.84 vs GJ 3.62 min (MAE)",
-   "verdict": "Keep (corrected downstream)",
-   "n": 1096,
+   "value": "ours 4.88 vs GJ 3.63 min (MAE)",
+   "verdict": "Test it",
+   "n": 1092,
    "nights": 7,
    "window": "rolling 7",
    "baseline": "Gajewski",
@@ -13799,15 +14236,6 @@
     "SE"
    ],
    "rows": [
-    [
-     "2026-12-11_157993",
-     121,
-     4.76,
-     3.77,
-     -0.96,
-     1.0,
-     0.33
-    ],
     [
      "2026-12-12_157995",
      298,
@@ -13861,13 +14289,22 @@
      1.21,
      1.87,
      0.49
+    ],
+    [
+     "2026-12-17_158431",
+     117,
+     5.03,
+     3.86,
+     0.14,
+     1.16,
+     0.39
     ]
    ]
   },
   "2c": {
-   "value": "5 of 7 flagged really out (71%)",
+   "value": "7 of 9 flagged really out (78%)",
    "verdict": "Working",
-   "n": 7,
+   "n": 9,
    "nights": 9,
    "window": "last 9 nights, pooled",
    "baseline": "20% really out",
@@ -13875,9 +14312,9 @@
    "feeds": "the Outs the field and the bank see (3a through the Out set; 5a-7a)."
   },
   "2d": {
-   "value": "2 of 92 scored 15+ DK (2%)",
+   "value": "2 of 98 scored 15+ DK (2%)",
    "verdict": "Keep",
-   "n": 92,
+   "n": 98,
    "nights": 9,
    "window": "last 9 nights",
    "baseline": "0 (out of the pool)",
@@ -13888,12 +14325,6 @@
     "Error of 0 - error of ours"
    ],
    "rows": [
-    [
-     "2026-12-09_157973",
-     6,
-     0,
-     -0.27
-    ],
     [
      "2026-12-10_157975",
      8,
@@ -13941,15 +14372,21 @@
      12,
      1,
      -1.92
+    ],
+    [
+     "2026-12-17_158431",
+     12,
+     0,
+     -2.21
     ]
    ],
    "method": "Players X'd (Gajewski under 6 minutes, out of the pool by default): how many scored 15+ DK, and the error of 0 against the error of ours on them. \"Test it\" if ours is closer on 7 of 9 nights by more than 2 x SE.",
    "feeds": "the pool (5a-7a); 3a through the Out set."
   },
   "2f": {
-   "value": "8 of 439 played 10+ min (2%)",
+   "value": "10 of 416 played 10+ min (2%)",
    "verdict": "Keep",
-   "n": 439,
+   "n": 416,
    "nights": 9,
    "window": "last 9 nights",
    "baseline": "0 (Out)",
@@ -13960,12 +14397,6 @@
     "Error of 0 - error of ours"
    ],
    "rows": [
-    [
-     "2026-12-09_157973",
-     50,
-     0,
-     -1.64
-    ],
     [
      "2026-12-10_157975",
      27,
@@ -14013,6 +14444,12 @@
      34,
      0,
      -3.4
+    ],
+    [
+     "2026-12-17_158431",
+     27,
+     2,
+     -1.49
     ]
    ],
    "method": "Players set Out (DK Out, the out rule, Questionable with Gajewski 0): how many played 10+ minutes, and the error of 0 against ours on them, as 2d.",
@@ -14022,7 +14459,7 @@
    "value": "MAE 5.14, bias +3.40 on 26 played",
    "verdict": "Keep",
    "n": 26,
-   "nights": 23,
+   "nights": 24,
    "window": "season",
    "baseline": "ours, RotoWire",
    "method": "The page's play-back value (rule 6, 12-15) for a player Gajewski has at 0 whom we play over 8 minutes and not Out, on the ones who played: mean of ours and RotoWire (ours alone without RotoWire) against ours and RotoWire, season MAE and bias. \"Test it\" if an alternative's season MAE is lower by more than 2 x SE (paired, 10+ players).",

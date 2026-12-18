@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:32:27Z",
+ "generated_at": "2026-12-18T11:27:34Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,13 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 5,
-  "out_played": 13,
-  "low_played": 23,
-  "rw_not_listed": 18
+  "start_short": 6,
+  "out_played": 15,
+  "low_played": 27,
+  "rw_not_listed": 23
  },
  "pending": [
-  "2026-12-17_158431",
   "2026-12-18_158507"
  ],
  "slates": [
@@ -875,6 +874,145 @@
        "cat": "low_played",
        "sources": [
         "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-17_158431",
+   "date": "2026-12-17",
+   "players": [
+    {
+     "dk_id": "45378196",
+     "player": "Cameron Williams",
+     "team": "DUKE",
+     "proj": {
+      "US": 5.3,
+      "GJ": 14.0,
+      "RW": 15.0
+     },
+     "actual": 24.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45378204",
+     "player": "Imoh Erims",
+     "team": "GRAM",
+     "proj": {
+      "US": 0.3,
+      "GJ": 6.0,
+      "RW": "not listed"
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45378200",
+     "player": "Luka Jovanovic",
+     "team": "MTSU",
+     "proj": {
+      "US": 4.0,
+      "GJ": 16.0,
+      "RW": "not listed"
+     },
+     "actual": 22.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45378083",
+     "player": "Justyn Fernandez",
+     "team": "UAB",
+     "proj": {
+      "US": 27.4,
+      "GJ": 28.0,
+      "RW": "not listed"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45378299",
+     "player": "Korie Corbett",
+     "team": "UAB",
+     "proj": {
+      "US": 1.9,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 18.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      },
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45378202",
+     "player": "Tim Holliday",
+     "team": "UAB",
+     "proj": {
+      "US": 0.2,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 11.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
         "GJ"
        ]
       }
