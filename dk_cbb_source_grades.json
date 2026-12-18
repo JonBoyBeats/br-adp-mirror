@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:25:48Z",
+ "generated_at": "2026-12-18T22:34:57Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -537,6 +537,42 @@
    "ours_matched": 117,
    "teams_covered": 8,
    "teams": 8,
+   "teams_missing": []
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-18_all.csv",
+   "slate": "2026-12-18_158507",
+   "superseded": true,
+   "matched": 188,
+   "chosen": "2026-12-18_all_3.csv"
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-18_all_2.csv",
+   "slate": "2026-12-18_158507",
+   "superseded": true,
+   "matched": 188,
+   "chosen": "2026-12-18_all_3.csv"
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-18_all_3.csv",
+   "slate": "2026-12-18_158507",
+   "rows": 1315,
+   "matched": 188,
+   "slate_players": 188,
+   "how": {
+    "full": 188,
+    "name+salary": 0,
+    "none": 1127
+   },
+   "rate": 0.143,
+   "own_column": false,
+   "lock_players": 180,
+   "ours_matched": 180,
+   "teams_covered": 12,
+   "teams": 12,
    "teams_missing": []
   },
   {
@@ -1220,6 +1256,35 @@
     "MTSU",
     "MURR",
     "UAB"
+   ]
+  },
+  {
+   "source": "rotowire",
+   "file": "2026-12-18_all.csv",
+   "slate": "2026-12-18_158507",
+   "rows": 81,
+   "matched": 44,
+   "slate_players": 188,
+   "how": {
+    "name+team": 43,
+    "last name + initial, team": 1,
+    "name only": 0,
+    "none": 37
+   },
+   "rate": 0.5432,
+   "own_column": false,
+   "lock_players": 180,
+   "ours_matched": 44,
+   "teams_covered": 5,
+   "teams": 12,
+   "teams_missing": [
+    "DAV",
+    "DRA",
+    "GRACA",
+    "HIGHP",
+    "SJSU",
+    "UCIR",
+    "UNM"
    ]
   }
  ],
@@ -3501,6 +3566,17 @@
        "bias_ours": 0.08768829419956939,
        "bias_source": -0.0663241703070769
       }
+     }
+    },
+    {
+     "slate": "2026-12-18_158507",
+     "status": "not final",
+     "coverage": {
+      "ours_matched": 180,
+      "lock_players": 180,
+      "teams_covered": 12,
+      "teams": 12,
+      "teams_missing": []
      }
     }
    ]
@@ -5964,6 +6040,25 @@
        "bias_ours": 0.20035466013114991,
        "bias_source": 0.24535891168328244
       }
+     }
+    },
+    {
+     "slate": "2026-12-18_158507",
+     "status": "not final",
+     "coverage": {
+      "ours_matched": 44,
+      "lock_players": 180,
+      "teams_covered": 5,
+      "teams": 12,
+      "teams_missing": [
+       "DAV",
+       "DRA",
+       "GRACA",
+       "HIGHP",
+       "SJSU",
+       "UCIR",
+       "UNM"
+      ]
      }
     }
    ]
@@ -12329,6 +12424,13 @@
       "nl_played": 2
      }
     }
+   },
+   {
+    "slate": "2026-12-18_158507",
+    "status": "not final",
+    "players": 176,
+    "changed": 125,
+    "splits": 15
    }
   ],
   "graded_slates": 24
@@ -12337,7 +12439,7 @@
   "status": "ok",
   "slates": 9,
   "players": 43,
-  "pending": 1,
+  "pending": 2,
   "counts": {
    "start_short": 6,
    "out_played": 15,
@@ -12607,7 +12709,7 @@
   "status": "ok",
   "slates": 8,
   "players": 29,
-  "pending": 2
+  "pending": 3
  },
  "component": {
   "status": "off: the CBB freeze (2026-12-16 -> the week of 2027-01-04)"
@@ -14087,17 +14189,17 @@
   "status": "ok",
   "file": "dk_cbb_own_shown.json",
   "slates": {
-   "2026-12-17_158431": {
-    "model": "VA",
-    "players": 117,
-    "as_of": "2026-12-17T22:25:29Z",
-    "stale_note": "the last heavy run before lock (2026-12-17 23:00Z): news after 22:25Z is not in this file (heavy runs 11/14/16/22/23 UTC)"
-   },
    "2026-12-18_158507": {
     "model": "V0",
     "players": 180,
     "as_of": "2026-12-18T16:26:02Z",
     "stale_note": "a later heavy run (22:00Z) comes before lock (22:30Z); this is refreshed then"
+   },
+   "2026-12-19_158509": {
+    "model": "V0",
+    "players": 292,
+    "as_of": "2026-12-18T22:35:08Z",
+    "stale_note": "a later heavy run (23:00Z) comes before lock (17:00Z); this is refreshed then"
    }
   },
   "skipped": {}
