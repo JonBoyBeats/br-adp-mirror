@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:30:36Z",
+ "generated_at": "2026-12-19T22:29:31Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -587,6 +587,14 @@
    "source": "gajewski",
    "file": "2026-12-19_all.csv",
    "slate": "2026-12-19_158509",
+   "superseded": true,
+   "matched": 304,
+   "chosen": "2026-12-19_all_2.csv"
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-19_all_2.csv",
+   "slate": "2026-12-19_158509",
    "rows": 1315,
    "matched": 304,
    "slate_players": 305,
@@ -607,38 +615,29 @@
    "source": "gajewski",
    "file": "2026-12-19_all.csv",
    "slate": "2026-12-19_158512",
-   "rows": 1315,
+   "superseded": true,
    "matched": 0,
+   "chosen": "2026-12-19_all_2.csv"
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-19_all_2.csv",
+   "slate": "2026-12-19_158512",
+   "rows": 1315,
+   "matched": 245,
    "slate_players": 245,
    "how": {
-    "full": 0,
+    "full": 245,
     "name+salary": 0,
-    "none": 1315
+    "none": 1070
    },
-   "rate": 0.0,
+   "rate": 0.1863,
    "own_column": false,
    "lock_players": 243,
-   "ours_matched": 0,
-   "teams_covered": 0,
+   "ours_matched": 243,
+   "teams_covered": 16,
    "teams": 16,
-   "teams_missing": [
-    "ARIZ",
-    "ARK",
-    "BAY",
-    "BYU",
-    "CINCY",
-    "CLEM",
-    "CRE",
-    "DPU",
-    "MARQ",
-    "MISS",
-    "NCST",
-    "SDSU",
-    "STJN",
-    "UW",
-    "VU",
-    "XAV"
-   ]
+   "teams_missing": []
   },
   {
    "source": "rotowire",
@@ -1356,6 +1355,14 @@
    "source": "rotowire",
    "file": "2026-12-19_all.csv",
    "slate": "2026-12-19_158509",
+   "superseded": true,
+   "matched": 165,
+   "chosen": "2026-12-19_all_2.csv"
+  },
+  {
+   "source": "rotowire",
+   "file": "2026-12-19_all_2.csv",
+   "slate": "2026-12-19_158509",
    "rows": 420,
    "matched": 165,
    "slate_players": 305,
@@ -1379,6 +1386,14 @@
   {
    "source": "rotowire",
    "file": "2026-12-19_all.csv",
+   "slate": "2026-12-19_158512",
+   "superseded": true,
+   "matched": 139,
+   "chosen": "2026-12-19_all_2.csv"
+  },
+  {
+   "source": "rotowire",
+   "file": "2026-12-19_all_2.csv",
    "slate": "2026-12-19_158512",
    "rows": 420,
    "matched": 139,
@@ -3787,6 +3802,17 @@
       "lock_players": 292,
       "teams_covered": 20,
       "teams": 20,
+      "teams_missing": []
+     }
+    },
+    {
+     "slate": "2026-12-19_158512",
+     "status": "not final",
+     "coverage": {
+      "ours_matched": 243,
+      "lock_players": 243,
+      "teams_covered": 16,
+      "teams": 16,
       "teams_missing": []
      }
     }
@@ -13019,15 +13045,15 @@
     "slate": "2026-12-19_158509",
     "status": "not final",
     "players": 281,
-    "changed": 183,
+    "changed": 184,
     "splits": 18
    },
    {
     "slate": "2026-12-19_158512",
     "status": "not final",
-    "players": 132,
-    "changed": 132,
-    "splits": 11
+    "players": 228,
+    "changed": 149,
+    "splits": 18
    }
   ],
   "graded_slates": 25
@@ -13036,7 +13062,7 @@
   "status": "ok",
   "slates": 10,
   "players": 51,
-  "pending": 2,
+  "pending": 3,
   "counts": {
    "start_short": 9,
    "out_played": 17,
@@ -13308,7 +13334,7 @@
   "status": "ok",
   "slates": 8,
   "players": 29,
-  "pending": 4
+  "pending": 5
  },
  "component": {
   "status": "off: the CBB freeze (2026-12-16 -> the week of 2027-01-04)"
@@ -14788,12 +14814,6 @@
   "status": "ok",
   "file": "dk_cbb_own_shown.json",
   "slates": {
-   "2026-12-18_158507": {
-    "model": "V0",
-    "players": 180,
-    "as_of": "2026-12-18T16:26:02Z",
-    "stale_note": "a later heavy run (22:00Z) comes before lock (22:30Z); this is refreshed then"
-   },
    "2026-12-19_158509": {
     "model": "VA",
     "players": 292,
@@ -14801,10 +14821,16 @@
     "stale_note": "the last heavy run before lock (2026-12-19 17:00Z): news after 16:30Z is not in this file (heavy runs 11/14/16/22/23 UTC)"
    },
    "2026-12-19_158512": {
-    "model": "V0",
+    "model": "VA",
     "players": 243,
-    "as_of": "2026-12-19T16:30:57Z",
-    "stale_note": "a later heavy run (22:00Z) comes before lock (23:30Z); this is refreshed then"
+    "as_of": "2026-12-19T22:29:49Z",
+    "stale_note": "a later heavy run (23:00Z) comes before lock (23:30Z); this is refreshed then"
+   },
+   "2026-12-20_158514": {
+    "model": "V0",
+    "players": 181,
+    "as_of": "2026-12-19T22:29:49Z",
+    "stale_note": "a later heavy run (23:00Z) comes before lock (18:00Z); this is refreshed then"
    }
   },
   "skipped": {}
