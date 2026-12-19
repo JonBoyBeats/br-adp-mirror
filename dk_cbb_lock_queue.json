@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:26:37Z",
+ "generated_at": "2026-12-19T11:29:52Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,14 +13,14 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 6,
-  "out_played": 15,
-  "low_played": 27,
-  "rw_not_listed": 23
+  "start_short": 9,
+  "out_played": 17,
+  "low_played": 30,
+  "rw_not_listed": 27
  },
  "pending": [
-  "2026-12-18_158507",
-  "2026-12-19_158509"
+  "2026-12-19_158509",
+  "2026-12-19_158512"
  ],
  "slates": [
   {
@@ -1014,6 +1014,179 @@
       {
        "cat": "out_played",
        "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-18_158507",
+   "date": "2026-12-18",
+   "players": [
+    {
+     "dk_id": "45387952",
+     "player": "Skyy Clark",
+     "team": "LSU",
+     "proj": {
+      "US": "Out",
+      "GJ": 30.0,
+      "RW": 0.0
+     },
+     "actual": 32.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "US",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45388117",
+     "player": "Aaron Rowe",
+     "team": "MIZZ",
+     "proj": {
+      "US": 3.7,
+      "GJ": 8.0,
+      "RW": "not listed"
+     },
+     "actual": 16.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45387900",
+     "player": "Mark Mitchell",
+     "team": "MIZZ",
+     "proj": {
+      "US": 23.3,
+      "GJ": 0.0,
+      "RW": 28.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45387988",
+     "player": "Austin Maurer",
+     "team": "STAN",
+     "proj": {
+      "US": 27.9,
+      "GJ": 0.0,
+      "RW": 19.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45388053",
+     "player": "Donavin Young",
+     "team": "STAN",
+     "proj": {
+      "US": 1.5,
+      "GJ": 10.0,
+      "RW": 10.0
+     },
+     "actual": 21.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45388021",
+     "player": "Harrison Carrington",
+     "team": "UCIR",
+     "proj": {
+      "US": 0.1,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 14.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45388039",
+     "player": "Chris Howell",
+     "team": "UNM",
+     "proj": {
+      "US": 13.1,
+      "GJ": 6.0,
+      "RW": "not listed"
+     },
+     "actual": 26.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45387907",
+     "player": "Hudson Mayes",
+     "team": "UNM",
+     "proj": {
+      "US": 27.2,
+      "GJ": 28.0,
+      "RW": "not listed"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
         "GJ"
        ]
       }
