@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:28:15Z",
+ "generated_at": "2026-12-20T23:26:28Z",
  "about": "Our projected ownership as the DK page (dk.html) shows it with Gajewski's file loaded: VA + the 12-10 stack, capped at 80 (own); VA previous capped at 85 (own_prev, what Ownership: VA (previous) shows). Our ownership only: no source's points, minutes or value. battle-royale-research scripts/dk_own_shown.py.",
  "schema": "slates[<date>_<draft group>].players[dk_id] = {name, team, own, own_prev}",
  "heavy_runs_utc": [
@@ -11,1489 +11,11 @@
  ],
  "skipped": {},
  "slates": {
-  "2026-12-19_158512": {
-   "date": "2026-12-19",
-   "draft_group": "158512",
-   "start": "2026-12-19T23:30:00+00:00",
-   "locked": true,
-   "model": "VA",
-   "version": "own-2026-12-12-field-view",
-   "coef_version": "frozen at 12-09",
-   "coef_fitted_at": "2026-12-09T16:28:27Z",
-   "cap": 80.0,
-   "gj_file": "2026-12-19_all_2.csv",
-   "gj_file_at": "2026-12-19T22:29:49Z",
-   "gj_file_at_from": "first seen by the nightly",
-   "statuses_at": "2026-12-19T23:24:02Z",
-   "field_at": "2026-12-19T23:24:36Z",
-   "as_of": "2026-12-19T23:29:13Z",
-   "stale_note": "the last heavy run before lock (2026-12-19 23:30Z): news after 23:29Z is not in this file (heavy runs 11/14/16/22/23 UTC)",
-   "players": {
-    "45405016": {
-     "name": "Tyler Tejada",
-     "team": "CINCY",
-     "own": 38.29,
-     "own_prev": 44.32
-    },
-    "45405045": {
-     "name": "Tae Simmons",
-     "team": "SDSU",
-     "own": 37.27,
-     "own_prev": 40.09
-    },
-    "45405006": {
-     "name": "Jaxon Kohler",
-     "team": "BYU",
-     "own": 24.23,
-     "own_prev": 23.25
-    },
-    "45404935": {
-     "name": "Ivan Kharchenkov",
-     "team": "ARIZ",
-     "own": 24.05,
-     "own_prev": 23.36
-    },
-    "45404982": {
-     "name": "Royce Parham",
-     "team": "MARQ",
-     "own": 21.35,
-     "own_prev": 23.26
-    },
-    "45405112": {
-     "name": "Nolan Minessale",
-     "team": "MARQ",
-     "own": 19.18,
-     "own_prev": 17.29
-    },
-    "45405098": {
-     "name": "Jackson McAndrew",
-     "team": "CRE",
-     "own": 19.09,
-     "own_prev": 22.97
-    },
-    "45404963": {
-     "name": "Kayden Mingo",
-     "team": "BAY",
-     "own": 18.81,
-     "own_prev": 20.46
-    },
-    "45405000": {
-     "name": "Latrell Davis",
-     "team": "SDSU",
-     "own": 18.37,
-     "own_prev": 19.38
-    },
-    "45405081": {
-     "name": "Ruben Prey",
-     "team": "STJN",
-     "own": 16.02,
-     "own_prev": 17.35
-    },
-    "45404929": {
-     "name": "Motiejus Krivas",
-     "team": "ARIZ",
-     "own": 15.91,
-     "own_prev": 11.26
-    },
-    "45405065": {
-     "name": "Elijah Crawford",
-     "team": "VU",
-     "own": 14.56,
-     "own_prev": 17.76
-    },
-    "45405055": {
-     "name": "Tyler Betsey",
-     "team": "BYU",
-     "own": 14.22,
-     "own_prev": 13.86
-    },
-    "45405130": {
-     "name": "Chance Westry",
-     "team": "XAV",
-     "own": 14.22,
-     "own_prev": 13.35
-    },
-    "45404990": {
-     "name": "Davion Thompson",
-     "team": "ARK",
-     "own": 13.86,
-     "own_prev": 11.0
-    },
-    "45405061": {
-     "name": "Adrien Stevens",
-     "team": "MARQ",
-     "own": 13.5,
-     "own_prev": 14.67
-    },
-    "45405138": {
-     "name": "Katrelle Harmon",
-     "team": "CRE",
-     "own": 13.23,
-     "own_prev": 15.55
-    },
-    "45405008": {
-     "name": "Dylan Mingo",
-     "team": "BAY",
-     "own": 12.83,
-     "own_prev": 13.99
-    },
-    "45405004": {
-     "name": "Nigel James Jr.",
-     "team": "MARQ",
-     "own": 12.61,
-     "own_prev": 14.04
-    },
-    "45404996": {
-     "name": "Wes Enis",
-     "team": "CRE",
-     "own": 12.5,
-     "own_prev": 14.71
-    },
-    "45405126": {
-     "name": "Derek Dixon",
-     "team": "ARIZ",
-     "own": 11.25,
-     "own_prev": 11.13
-    },
-    "45404965": {
-     "name": "LeJuan Watts",
-     "team": "UW",
-     "own": 11.12,
-     "own_prev": 15.1
-    },
-    "45405057": {
-     "name": "Cooper Bowser",
-     "team": "ARK",
-     "own": 11.09,
-     "own_prev": 9.49
-    },
-    "45404941": {
-     "name": "BJ Davis",
-     "team": "CRE",
-     "own": 10.83,
-     "own_prev": 9.49
-    },
-    "45404939": {
-     "name": "Keyshawn Hall",
-     "team": "STJN",
-     "own": 10.48,
-     "own_prev": 8.31
-    },
-    "45404953": {
-     "name": "Luigi Suigo",
-     "team": "VU",
-     "own": 10.33,
-     "own_prev": 12.74
-    },
-    "45404978": {
-     "name": "Tounde Yessoufou",
-     "team": "STJN",
-     "own": 10.17,
-     "own_prev": 10.98
-    },
-    "45405020": {
-     "name": "Sananda Fru",
-     "team": "MARQ",
-     "own": 10.15,
-     "own_prev": 9.0
-    },
-    "45405053": {
-     "name": "Chance Gladden",
-     "team": "SDSU",
-     "own": 10.15,
-     "own_prev": 9.29
-    },
-    "45405132": {
-     "name": "Patton Pinkins",
-     "team": "MISS",
-     "own": 10.13,
-     "own_prev": 9.0
-    },
-    "45404937": {
-     "name": "Robert Wright III",
-     "team": "BYU",
-     "own": 9.91,
-     "own_prev": 7.82
-    },
-    "45405036": {
-     "name": "Elzie Harrington",
-     "team": "SDSU",
-     "own": 9.87,
-     "own_prev": 10.23
-    },
-    "45405083": {
-     "name": "JJ Mandaquit",
-     "team": "ARIZ",
-     "own": 9.79,
-     "own_prev": 7.73
-    },
-    "45404955": {
-     "name": "Quinn Ellis",
-     "team": "STJN",
-     "own": 9.67,
-     "own_prev": 7.92
-    },
-    "45405108": {
-     "name": "Elijah Williams",
-     "team": "BAY",
-     "own": 9.33,
-     "own_prev": 7.63
-    },
-    "45405014": {
-     "name": "Ben Henshall",
-     "team": "MISS",
-     "own": 9.19,
-     "own_prev": 8.31
-    },
-    "45405042": {
-     "name": "Liutauras Lelevicius",
-     "team": "CLEM",
-     "own": 9.19,
-     "own_prev": 9.63
-    },
-    "45404988": {
-     "name": "Bear Cherry",
-     "team": "SDSU",
-     "own": 9.18,
-     "own_prev": 8.02
-    },
-    "45404984": {
-     "name": "Corey Stephenson",
-     "team": "MISS",
-     "own": 8.96,
-     "own_prev": 11.47
-    },
-    "45404998": {
-     "name": "Dylan Faulkner",
-     "team": "CLEM",
-     "own": 8.85,
-     "own_prev": 13.44
-    },
-    "45405026": {
-     "name": "Kwame Evans Jr.",
-     "team": "VU",
-     "own": 8.58,
-     "own_prev": 6.06
-    },
-    "45405012": {
-     "name": "Magoon Gwath",
-     "team": "DPU",
-     "own": 8.36,
-     "own_prev": 12.5
-    },
-    "45405073": {
-     "name": "Jake Fiegen",
-     "team": "VU",
-     "own": 8.32,
-     "own_prev": 7.73
-    },
-    "45404949": {
-     "name": "Jordan Smith Jr.",
-     "team": "ARK",
-     "own": 8.16,
-     "own_prev": 9.16
-    },
-    "45404986": {
-     "name": "Tru Washington",
-     "team": "XAV",
-     "own": 7.62,
-     "own_prev": 7.73
-    },
-    "45405024": {
-     "name": "Noah Meeusen",
-     "team": "DPU",
-     "own": 7.58,
-     "own_prev": 8.9
-    },
-    "45405094": {
-     "name": "Austin Swartz",
-     "team": "CRE",
-     "own": 7.25,
-     "own_prev": 6.55
-    },
-    "45404994": {
-     "name": "Devin Royal",
-     "team": "VU",
-     "own": 6.47,
-     "own_prev": 5.77
-    },
-    "45405049": {
-     "name": "Santiago Trouet",
-     "team": "MISS",
-     "own": 6.31,
-     "own_prev": 8.13
-    },
-    "45405134": {
-     "name": "Jake Wahlin",
-     "team": "BYU",
-     "own": 6.27,
-     "own_prev": 4.4
-    },
-    "45405092": {
-     "name": "Chase Thompson",
-     "team": "CLEM",
-     "own": 6.21,
-     "own_prev": 9.82
-    },
-    "45405047": {
-     "name": "Isaac Celiscar",
-     "team": "BAY",
-     "own": 6.06,
-     "own_prev": 4.79
-    },
-    "45404951": {
-     "name": "Adam Clark",
-     "team": "MISS",
-     "own": 6.03,
-     "own_prev": 5.18
-    },
-    "45405146": {
-     "name": "Isaiah Sy",
-     "team": "SDSU",
-     "own": 6.01,
-     "own_prev": 5.57
-    },
-    "45404931": {
-     "name": "Caleb Holt",
-     "team": "ARIZ",
-     "own": 6.0,
-     "own_prev": 4.4
-    },
-    "45405034": {
-     "name": "Filip Borovicanin",
-     "team": "XAV",
-     "own": 5.94,
-     "own_prev": 5.67
-    },
-    "45404968": {
-     "name": "Ace Buckner",
-     "team": "CLEM",
-     "own": 5.77,
-     "own_prev": 6.06
-    },
-    "45404961": {
-     "name": "Tyler Perkins",
-     "team": "VU",
-     "own": 5.71,
-     "own_prev": 4.99
-    },
-    "45404959": {
-     "name": "Bruce Branch III",
-     "team": "BYU",
-     "own": 5.61,
-     "own_prev": 4.01
-    },
-    "45405002": {
-     "name": "Layden Blocker",
-     "team": "DPU",
-     "own": 5.57,
-     "own_prev": 5.67
-    },
-    "45405186": {
-     "name": "Hudson Greer",
-     "team": "CRE",
-     "own": 5.39,
-     "own_prev": 4.69
-    },
-    "45405028": {
-     "name": "Ian Jackson",
-     "team": "STJN",
-     "own": 4.83,
-     "own_prev": 4.2
-    },
-    "45405090": {
-     "name": "Ade Popoola",
-     "team": "DPU",
-     "own": 4.76,
-     "own_prev": 5.87
-    },
-    "45405102": {
-     "name": "Caden Powell",
-     "team": "BAY",
-     "own": 4.33,
-     "own_prev": 2.84
-    },
-    "45405010": {
-     "name": "MJ Collins Jr.",
-     "team": "CINCY",
-     "own": 4.24,
-     "own_prev": 3.62
-    },
-    "45405096": {
-     "name": "Lathan Sommerville",
-     "team": "UW",
-     "own": 4.1,
-     "own_prev": 4.01
-    },
-    "45405032": {
-     "name": "Jovan Milicevic",
-     "team": "XAV",
-     "own": 4.04,
-     "own_prev": 3.42
-    },
-    "45405140": {
-     "name": "Koree Cotton",
-     "team": "DPU",
-     "own": 3.79,
-     "own_prev": 5.45
-    },
-    "45404943": {
-     "name": "Billy Richmond III",
-     "team": "ARK",
-     "own": 3.67,
-     "own_prev": 2.84
-    },
-    "45404980": {
-     "name": "Nikola Dzepina",
-     "team": "UW",
-     "own": 3.37,
-     "own_prev": 3.03
-    },
-    "45405166": {
-     "name": "Khadim Mboup",
-     "team": "BYU",
-     "own": 3.24,
-     "own_prev": 2.05
-    },
-    "45405110": {
-     "name": "Nikos Chitikoudis",
-     "team": "XAV",
-     "own": 3.2,
-     "own_prev": 3.13
-    },
-    "45405174": {
-     "name": "Damarius Owens",
-     "team": "MARQ",
-     "own": 3.06,
-     "own_prev": 2.05
-    },
-    "45405190": {
-     "name": "Micah Handlogten",
-     "team": "MISS",
-     "own": 3.06,
-     "own_prev": 1.86
-    },
-    "45404945": {
-     "name": "Ven-Allen Lubin",
-     "team": "NCST",
-     "own": 2.59,
-     "own_prev": 3.62
-    },
-    "45405087": {
-     "name": "Steele Venters",
-     "team": "UW",
-     "own": 2.44,
-     "own_prev": 2.15
-    },
-    "45405116": {
-     "name": "Joshua Clark",
-     "team": "MARQ",
-     "own": 2.38,
-     "own_prev": 1.47
-    },
-    "45405079": {
-     "name": "Elijah Perryman",
-     "team": "CINCY",
-     "own": 1.95,
-     "own_prev": 1.08
-    },
-    "45404974": {
-     "name": "Mike Nwoko",
-     "team": "XAV",
-     "own": 1.92,
-     "own_prev": 1.47
-    },
-    "45405038": {
-     "name": "Cole Certa",
-     "team": "CLEM",
-     "own": 1.91,
-     "own_prev": 1.47
-    },
-    "45405106": {
-     "name": "Kahmare Holmes",
-     "team": "DPU",
-     "own": 1.8,
-     "own_prev": 1.27
-    },
-    "45405030": {
-     "name": "Isaac Williams IV",
-     "team": "BAY",
-     "own": 1.54,
-     "own_prev": 1.08
-    },
-    "45405118": {
-     "name": "JJ Andrews",
-     "team": "ARK",
-     "own": 1.54,
-     "own_prev": 0.88
-    },
-    "45404976": {
-     "name": "Preston Edmead",
-     "team": "NCST",
-     "own": 1.5,
-     "own_prev": 1.47
-    },
-    "45404970": {
-     "name": "Ryan Beasley",
-     "team": "UW",
-     "own": 1.49,
-     "own_prev": 1.27
-    },
-    "45405059": {
-     "name": "Brett Decker Jr.",
-     "team": "BAY",
-     "own": 1.43,
-     "own_prev": 1.17
-    },
-    "45404933": {
-     "name": "Paul McNeil Jr.",
-     "team": "NCST",
-     "own": 1.32,
-     "own_prev": 1.47
-    },
-    "45405208": {
-     "name": "Ruben Dominguez",
-     "team": "XAV",
-     "own": 1.29,
-     "own_prev": 0.29
-    },
-    "45405075": {
-     "name": "Christian Hammond",
-     "team": "NCST",
-     "own": 1.23,
-     "own_prev": 2.15
-    },
-    "45405188": {
-     "name": "Lefteris Liotopoulos",
-     "team": "STJN",
-     "own": 1.16,
-     "own_prev": 0.68
-    },
-    "45405063": {
-     "name": "Miikka Muurinen",
-     "team": "ARK",
-     "own": 1.14,
-     "own_prev": 0.59
-    },
-    "45405114": {
-     "name": "Roman Siulepa",
-     "team": "MISS",
-     "own": 0.98,
-     "own_prev": 0.88
-    },
-    "45405067": {
-     "name": "Zymicah Wilkins",
-     "team": "NCST",
-     "own": 0.95,
-     "own_prev": 0.59
-    },
-    "45405220": {
-     "name": "Oswin Erhunmwunse",
-     "team": "CRE",
-     "own": 0.9,
-     "own_prev": 0.39
-    },
-    "45405128": {
-     "name": "Riley Allenspach",
-     "team": "CINCY",
-     "own": 0.87,
-     "own_prev": 0.0
-    },
-    "45405120": {
-     "name": "Evan Chatman",
-     "team": "BAY",
-     "own": 0.82,
-     "own_prev": 0.29
-    },
-    "45404992": {
-     "name": "Ilias Kamardine",
-     "team": "MISS",
-     "own": 0.79,
-     "own_prev": 0.39
-    },
-    "45405164": {
-     "name": "Brooks Bahr",
-     "team": "BYU",
-     "own": 0.79,
-     "own_prev": 1.37
-    },
-    "45405100": {
-     "name": "Myles Colvin",
-     "team": "CINCY",
-     "own": 0.55,
-     "own_prev": 0.59
-    },
-    "45405069": {
-     "name": "David Fuchs",
-     "team": "CLEM",
-     "own": 0.43,
-     "own_prev": 0.2
-    },
-    "45405051": {
-     "name": "Kruz McClure",
-     "team": "DPU",
-     "own": 0.29,
-     "own_prev": 0.2
-    },
-    "45405156": {
-     "name": "R.J. Keene II",
-     "team": "NCST",
-     "own": 0.25,
-     "own_prev": 0.0
-    },
-    "45405158": {
-     "name": "Tayshawn Comer",
-     "team": "UW",
-     "own": 0.23,
-     "own_prev": 0.29
-    },
-    "45405136": {
-     "name": "Gabriel Pozzato",
-     "team": "XAV",
-     "own": 0.17,
-     "own_prev": 0.0
-    },
-    "45405142": {
-     "name": "Dallas Thomas",
-     "team": "CLEM",
-     "own": 0.17,
-     "own_prev": 0.1
-    },
-    "45405204": {
-     "name": "Robert Jurkovic",
-     "team": "NCST",
-     "own": 0.14,
-     "own_prev": 0.0
-    },
-    "45405162": {
-     "name": "Jasen Green",
-     "team": "CRE",
-     "own": 0.1,
-     "own_prev": 0.1
-    },
-    "45405182": {
-     "name": "Luca Vincini",
-     "team": "SDSU",
-     "own": 0.09,
-     "own_prev": 0.1
-    },
-    "45405238": {
-     "name": "Abdou Toure",
-     "team": "ARK",
-     "own": 0.09,
-     "own_prev": 0.1
-    },
-    "45405276": {
-     "name": "Parker Friedrichsen",
-     "team": "UW",
-     "own": 0.08,
-     "own_prev": 0.1
-    },
-    "45404947": {
-     "name": "Collin Chandler",
-     "team": "BYU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45404957": {
-     "name": "Javontae Campbell",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45404972": {
-     "name": "Tylen Riley",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405018": {
-     "name": "Jeremiah Wilkinson",
-     "team": "ARK",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405022": {
-     "name": "RJ Godfrey",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405040": {
-     "name": "Kalek House",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405071": {
-     "name": "Kyle Evans",
-     "team": "NCST",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405077": {
-     "name": "Jayden Hastings",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405085": {
-     "name": "Wesley Yates III",
-     "team": "UW",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405104": {
-     "name": "Amani Lyles",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405122": {
-     "name": "Fredrick King",
-     "team": "CRE",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405124": {
-     "name": "Babacar Sane",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405144": {
-     "name": "Nico Onyekwere",
-     "team": "VU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405148": {
-     "name": "Eric Mahaffey",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405150": {
-     "name": "Lazar Stojkovic",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405152": {
-     "name": "David Iweze",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405154": {
-     "name": "Maksim Brnovic",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405160": {
-     "name": "Adlan Elamin",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405168": {
-     "name": "Darius Adams",
-     "team": "NCST",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405170": {
-     "name": "Fabian Flores",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405172": {
-     "name": "Rolyns Aligbe",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405176": {
-     "name": "Cameron Holmes",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405178": {
-     "name": "Nate Pickens",
-     "team": "BYU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405180": {
-     "name": "Theo Pierre-Justin",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405184": {
-     "name": "Trevon Carter-Givens",
-     "team": "CRE",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405192": {
-     "name": "Luka Skoric",
-     "team": "SDSU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405194": {
-     "name": "Reed Bailey",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405196": {
-     "name": "Colin Porter",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405198": {
-     "name": "Trevian Carson",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405200": {
-     "name": "Michael Phillips II",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405202": {
-     "name": "Caedin Hamilton",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405206": {
-     "name": "Dean Rueckert",
-     "team": "BYU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405210": {
-     "name": "Brandon Maclin",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405212": {
-     "name": "Akai Fleming",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405214": {
-     "name": "Wini Braga",
-     "team": "UW",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405216": {
-     "name": "Evan Otten",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405218": {
-     "name": "Zsombor Maronka",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405222": {
-     "name": "David Torresani",
-     "team": "SDSU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405224": {
-     "name": "Dovydas Buika",
-     "team": "BYU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405226": {
-     "name": "Harris Reynolds",
-     "team": "CLEM",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405228": {
-     "name": "Kyle Cuffe Jr.",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405230": {
-     "name": "Juslin Bodo Bodo",
-     "team": "BAY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405232": {
-     "name": "Alex Egbuonu",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405234": {
-     "name": "Kason Westphal",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405236": {
-     "name": "Caleb Ourigou",
-     "team": "ARK",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405240": {
-     "name": "Bryce James",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405242": {
-     "name": "Ethan Johnston",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405244": {
-     "name": "Avery Brown",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405246": {
-     "name": "Jasir Rencher",
-     "team": "UW",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405248": {
-     "name": "Eemeli Yalaho",
-     "team": "NCST",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405250": {
-     "name": "Ian Miletic",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405252": {
-     "name": "Blake Davidson",
-     "team": "CLEM",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405254": {
-     "name": "Dawson Baker",
-     "team": "BYU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405256": {
-     "name": "Darryl Simmons II",
-     "team": "VU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405258": {
-     "name": "Yohance Connor",
-     "team": "MISS",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405260": {
-     "name": "Gedeon Basson",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405262": {
-     "name": "Ugnius Jarusevicius",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405264": {
-     "name": "Brody Kozlowski",
-     "team": "BYU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405266": {
-     "name": "Christian Brown",
-     "team": "MISS",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405268": {
-     "name": "Maper Maker",
-     "team": "ARK",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405270": {
-     "name": "Brody Robinson",
-     "team": "CRE",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405272": {
-     "name": "Zach White",
-     "team": "SDSU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405274": {
-     "name": "Adam Oumiddoch",
-     "team": "VU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405278": {
-     "name": "Harun Zrno",
-     "team": "UW",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405280": {
-     "name": "Theo Edema",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405282": {
-     "name": "Harrison Aligbe",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405284": {
-     "name": "Shah Hall",
-     "team": "NCST",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405286": {
-     "name": "Endurance Aiyamenkhue",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405288": {
-     "name": "Mabil Mawut",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405290": {
-     "name": "Tegra Makabu",
-     "team": "BAY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405292": {
-     "name": "Comeh Emuobor",
-     "team": "NCST",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405294": {
-     "name": "Thokbor Majak",
-     "team": "SDSU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405296": {
-     "name": "Abdou Samb",
-     "team": "VU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405298": {
-     "name": "Will Stevens",
-     "team": "CLEM",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405300": {
-     "name": "Henry Thole",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405302": {
-     "name": "Wesly Rosa",
-     "team": "CRE",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405304": {
-     "name": "Deshaun Vaden",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405306": {
-     "name": "Braeden Brenn",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405308": {
-     "name": "Maikcol Perez",
-     "team": "BAY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405310": {
-     "name": "Jonas Johnson",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405312": {
-     "name": "Andrew Jensen",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405314": {
-     "name": "Petar Ostojic",
-     "team": "BYU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405316": {
-     "name": "Ilia Frolov",
-     "team": "ARK",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405318": {
-     "name": "Asher Elson",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405320": {
-     "name": "Daniel Patton",
-     "team": "MISS",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405322": {
-     "name": "Stefan Cicic",
-     "team": "MISS",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405324": {
-     "name": "Isaac Traudt",
-     "team": "CRE",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405326": {
-     "name": "Mayo Soyoye",
-     "team": "BAY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405328": {
-     "name": "Wilson Jacques",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405330": {
-     "name": "Trent Steinour",
-     "team": "CLEM",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405332": {
-     "name": "Dasear Haskins",
-     "team": "MISS",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405336": {
-     "name": "Mady Traore",
-     "team": "UW",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405338": {
-     "name": "Donnie Freeman",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405340": {
-     "name": "Matt Hodge",
-     "team": "VU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405342": {
-     "name": "Carter Welling",
-     "team": "CLEM",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405346": {
-     "name": "Tristan Devers",
-     "team": "UW",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405348": {
-     "name": "Jel Malek",
-     "team": "SDSU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405350": {
-     "name": "Jackson Cook",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405352": {
-     "name": "Jacari Brim",
-     "team": "NCST",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405354": {
-     "name": "BJ Roy",
-     "team": "UW",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405356": {
-     "name": "Cooper Cornelius",
-     "team": "SDSU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405358": {
-     "name": "Joaquin Rigdon",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405360": {
-     "name": "Wade Chiddick",
-     "team": "VU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405362": {
-     "name": "Braden Appelhans",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405364": {
-     "name": "Michael Wolf",
-     "team": "XAV",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405366": {
-     "name": "Raymar Gonzales",
-     "team": "SDSU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405368": {
-     "name": "Shane Thomas",
-     "team": "CRE",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405370": {
-     "name": "Brady Muller",
-     "team": "VU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405372": {
-     "name": "Amare James",
-     "team": "CLEM",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405374": {
-     "name": "Fotis Konstantinidis",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405376": {
-     "name": "Nash Walker",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405378": {
-     "name": "Colton Crowdis",
-     "team": "MARQ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405380": {
-     "name": "James Goodis",
-     "team": "BAY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405382": {
-     "name": "Amere Brown",
-     "team": "ARK",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405384": {
-     "name": "Noah Smith",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405386": {
-     "name": "Drew Perry",
-     "team": "BAY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405388": {
-     "name": "Ayden Kelley",
-     "team": "ARK",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405390": {
-     "name": "Addison Arnold",
-     "team": "ARIZ",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405392": {
-     "name": "Kayden Edwards",
-     "team": "CRE",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405394": {
-     "name": "Casper Pohto",
-     "team": "STJN",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405396": {
-     "name": "Carter Fisk",
-     "team": "VU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405398": {
-     "name": "Nate Kasher",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405400": {
-     "name": "Jaron Saulsberry",
-     "team": "MISS",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405402": {
-     "name": "Kingston Whitty",
-     "team": "NCST",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405404": {
-     "name": "Zach Day",
-     "team": "MISS",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405406": {
-     "name": "Grant Darbyshire",
-     "team": "CINCY",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405408": {
-     "name": "Nick Anderson",
-     "team": "SDSU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405410": {
-     "name": "Honor Huff",
-     "team": "CLEM",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405412": {
-     "name": "Zac Foster",
-     "team": "CLEM",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405414": {
-     "name": "Mason Lockett IV",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405416": {
-     "name": "Amsal Delalic",
-     "team": "DPU",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405418": {
-     "name": "Lat Ford",
-     "team": "UW",
-     "own": 0.0,
-     "own_prev": 0.0
-    },
-    "45405421": {
-     "name": "Andre Iguodala II",
-     "team": "BAY",
-     "own": 0.0,
-     "own_prev": 0.0
-    }
-   }
-  },
   "2026-12-20_158514": {
    "date": "2026-12-20",
    "draft_group": "158514",
    "start": "2026-12-20T18:00:00+00:00",
-   "locked": false,
+   "locked": true,
    "model": "V0",
    "version": "field file (no Gajewski file)",
    "coef_version": null,
@@ -2590,6 +1112,1064 @@
     "45415940": {
      "name": "Bryce Ford",
      "team": "ASU",
+     "own": 0.0,
+     "own_prev": null
+    }
+   }
+  },
+  "2026-12-21_158516": {
+   "date": "2026-12-21",
+   "draft_group": "158516",
+   "start": "2026-12-21T22:30:00+00:00",
+   "locked": false,
+   "model": "V0",
+   "version": "field file (no Gajewski file)",
+   "coef_version": null,
+   "coef_fitted_at": null,
+   "cap": null,
+   "gj_file": null,
+   "gj_file_at": null,
+   "gj_file_at_from": null,
+   "statuses_at": "2026-12-20T23:23:46Z",
+   "field_at": "2026-12-20T23:24:01Z",
+   "as_of": "2026-12-20T23:26:28Z",
+   "stale_note": "a later heavy run (11:00Z) comes before lock (22:30Z); this is refreshed then",
+   "players": {
+    "45423959": {
+     "name": "Max Weisbrod",
+     "team": "NIU",
+     "own": 63.78,
+     "own_prev": null
+    },
+    "45423950": {
+     "name": "Spencer Ahrens",
+     "team": "BSU",
+     "own": 62.26,
+     "own_prev": null
+    },
+    "45423985": {
+     "name": "David Douglas Jr.",
+     "team": "NIU",
+     "own": 59.98,
+     "own_prev": null
+    },
+    "45423869": {
+     "name": "Motiejus Krivas",
+     "team": "ARIZ",
+     "own": 41.61,
+     "own_prev": null
+    },
+    "45423893": {
+     "name": "Dovydas Butka",
+     "team": "BSU",
+     "own": 31.58,
+     "own_prev": null
+    },
+    "45423919": {
+     "name": "Trevin Jirak",
+     "team": "IOWA",
+     "own": 27.41,
+     "own_prev": null
+    },
+    "45423871": {
+     "name": "Mason Falslev",
+     "team": "UTST",
+     "own": 26.03,
+     "own_prev": null
+    },
+    "45423946": {
+     "name": "Aginaldo Neto",
+     "team": "BSU",
+     "own": 24.3,
+     "own_prev": null
+    },
+    "45423991": {
+     "name": "Derek Dixon",
+     "team": "ARIZ",
+     "own": 21.15,
+     "own_prev": null
+    },
+    "45423879": {
+     "name": "Jake Hall",
+     "team": "UNM",
+     "own": 21.05,
+     "own_prev": null
+    },
+    "45423954": {
+     "name": "Sash Gavalyugov",
+     "team": "STC",
+     "own": 18.61,
+     "own_prev": null
+    },
+    "45423938": {
+     "name": "Will Hornseth",
+     "team": "UTST",
+     "own": 17.43,
+     "own_prev": null
+    },
+    "45423883": {
+     "name": "Daniel Freitag",
+     "team": "ORST",
+     "own": 15.98,
+     "own_prev": null
+    },
+    "45423891": {
+     "name": "Dallin Hall",
+     "team": "UTST",
+     "own": 14.86,
+     "own_prev": null
+    },
+    "45423928": {
+     "name": "Jamichael Stillwell",
+     "team": "TTU",
+     "own": 14.69,
+     "own_prev": null
+    },
+    "45423921": {
+     "name": "Damari Wheeler-Thomas",
+     "team": "BSU",
+     "own": 13.65,
+     "own_prev": null
+    },
+    "45423873": {
+     "name": "Caleb Holt",
+     "team": "ARIZ",
+     "own": 13.41,
+     "own_prev": null
+    },
+    "45423979": {
+     "name": "JJ Mandaquit",
+     "team": "ARIZ",
+     "own": 13.2,
+     "own_prev": null
+    },
+    "45424023": {
+     "name": "Chris Tadjo",
+     "team": "STC",
+     "own": 13.02,
+     "own_prev": null
+    },
+    "45424048": {
+     "name": "Fedor Zugic",
+     "team": "STC",
+     "own": 12.07,
+     "own_prev": null
+    },
+    "45423930": {
+     "name": "Uriah Tenette",
+     "team": "UNM",
+     "own": 11.35,
+     "own_prev": null
+    },
+    "45423981": {
+     "name": "KJ Cochran",
+     "team": "STC",
+     "own": 11.33,
+     "own_prev": null
+    },
+    "45424031": {
+     "name": "Julian Bowie",
+     "team": "BSU",
+     "own": 10.7,
+     "own_prev": null
+    },
+    "45423942": {
+     "name": "Jean Aranguren",
+     "team": "GW",
+     "own": 9.59,
+     "own_prev": null
+    },
+    "45423975": {
+     "name": "Brandon Garrison",
+     "team": "BAMA",
+     "own": 9.59,
+     "own_prev": null
+    },
+    "45423895": {
+     "name": "Cruz Davis",
+     "team": "TTU",
+     "own": 8.96,
+     "own_prev": null
+    },
+    "45423944": {
+     "name": "Darrion Williams",
+     "team": "TTU",
+     "own": 8.96,
+     "own_prev": null
+    },
+    "45423881": {
+     "name": "Amari Allen",
+     "team": "BAMA",
+     "own": 8.75,
+     "own_prev": null
+    },
+    "45423932": {
+     "name": "Karson Templin",
+     "team": "UTST",
+     "own": 8.53,
+     "own_prev": null
+    },
+    "45423969": {
+     "name": "Solomon Callaghan",
+     "team": "UTST",
+     "own": 8.53,
+     "own_prev": null
+    },
+    "45424074": {
+     "name": "Jamarion Davis-Fleming",
+     "team": "BAMA",
+     "own": 8.22,
+     "own_prev": null
+    },
+    "45423999": {
+     "name": "Jake Ensminger",
+     "team": "STC",
+     "own": 8.17,
+     "own_prev": null
+    },
+    "45424050": {
+     "name": "Dax Hall",
+     "team": "UNM",
+     "own": 7.7,
+     "own_prev": null
+    },
+    "45423948": {
+     "name": "Drew Fielder",
+     "team": "BAMA",
+     "own": 6.43,
+     "own_prev": null
+    },
+    "45423909": {
+     "name": "Tunde Vahlberg Fasasi",
+     "team": "UNM",
+     "own": 6.22,
+     "own_prev": null
+    },
+    "45423885": {
+     "name": "Josiah Lake II",
+     "team": "ORST",
+     "own": 6.12,
+     "own_prev": null
+    },
+    "45423917": {
+     "name": "Elijah Mahi",
+     "team": "STC",
+     "own": 5.59,
+     "own_prev": null
+    },
+    "45423963": {
+     "name": "Chris Johnson",
+     "team": "ORST",
+     "own": 5.48,
+     "own_prev": null
+    },
+    "45423956": {
+     "name": "Kingston Tosi",
+     "team": "UTST",
+     "own": 5.17,
+     "own_prev": null
+    },
+    "45423901": {
+     "name": "Cooper Koch",
+     "team": "IOWA",
+     "own": 4.96,
+     "own_prev": null
+    },
+    "45423973": {
+     "name": "Brayden Gross",
+     "team": "NIU",
+     "own": 4.96,
+     "own_prev": null
+    },
+    "45424163": {
+     "name": "Andrija Vukovic",
+     "team": "GW",
+     "own": 4.96,
+     "own_prev": null
+    },
+    "45423934": {
+     "name": "Dra Gibbs-Lawhorn",
+     "team": "TTU",
+     "own": 4.85,
+     "own_prev": null
+    },
+    "45424025": {
+     "name": "Fynn Lastring",
+     "team": "UNM",
+     "own": 4.64,
+     "own_prev": null
+    },
+    "45423915": {
+     "name": "Isaia Howard",
+     "team": "IOWA",
+     "own": 4.53,
+     "own_prev": null
+    },
+    "45423965": {
+     "name": "Xavion Staton",
+     "team": "ORST",
+     "own": 4.11,
+     "own_prev": null
+    },
+    "45424013": {
+     "name": "Thierry Darlan",
+     "team": "STC",
+     "own": 4.11,
+     "own_prev": null
+    },
+    "45424094": {
+     "name": "Benjamin Schuch",
+     "team": "UNM",
+     "own": 4.11,
+     "own_prev": null
+    },
+    "45424191": {
+     "name": "Trevor Polite",
+     "team": "NIU",
+     "own": 4.11,
+     "own_prev": null
+    },
+    "45424054": {
+     "name": "Dennis Evans",
+     "team": "ORST",
+     "own": 4.01,
+     "own_prev": null
+    },
+    "45424003": {
+     "name": "London Jemison",
+     "team": "BAMA",
+     "own": 3.9,
+     "own_prev": null
+    },
+    "45424052": {
+     "name": "Keitenn Bristow",
+     "team": "BAMA",
+     "own": 3.9,
+     "own_prev": null
+    },
+    "45423936": {
+     "name": "Tate Sage",
+     "team": "IOWA",
+     "own": 3.37,
+     "own_prev": null
+    },
+    "45424046": {
+     "name": "Chris Howell",
+     "team": "UNM",
+     "own": 3.37,
+     "own_prev": null
+    },
+    "45423889": {
+     "name": "Dylan James",
+     "team": "GW",
+     "own": 3.27,
+     "own_prev": null
+    },
+    "45423887": {
+     "name": "DeShawn Gory",
+     "team": "ORST",
+     "own": 2.85,
+     "own_prev": null
+    },
+    "45424027": {
+     "name": "Connor Turnbull",
+     "team": "UTST",
+     "own": 2.85,
+     "own_prev": null
+    },
+    "45423925": {
+     "name": "Dame Sarr",
+     "team": "DUKE",
+     "own": 2.64,
+     "own_prev": null
+    },
+    "45423961": {
+     "name": "Damarion Dennis",
+     "team": "TTU",
+     "own": 2.43,
+     "own_prev": null
+    },
+    "45424017": {
+     "name": "David Castillo",
+     "team": "STC",
+     "own": 2.43,
+     "own_prev": null
+    },
+    "45424082": {
+     "name": "Lamar Washington",
+     "team": "BSU",
+     "own": 2.43,
+     "own_prev": null
+    },
+    "45423989": {
+     "name": "Rytis Petraitis",
+     "team": "UNM",
+     "own": 2.32,
+     "own_prev": null
+    },
+    "45424080": {
+     "name": "Kaur Tomann",
+     "team": "BSU",
+     "own": 2.32,
+     "own_prev": null
+    },
+    "45423897": {
+     "name": "Aden Holloway",
+     "team": "BAMA",
+     "own": 2.21,
+     "own_prev": null
+    },
+    "45423907": {
+     "name": "Legend Smiley",
+     "team": "ORST",
+     "own": 2.21,
+     "own_prev": null
+    },
+    "45424021": {
+     "name": "Ty'Reek Coleman",
+     "team": "IOWA",
+     "own": 2.11,
+     "own_prev": null
+    },
+    "45423923": {
+     "name": "Lovro Urbiha",
+     "team": "GW",
+     "own": 2.0,
+     "own_prev": null
+    },
+    "45424112": {
+     "name": "Peteris Pinnis",
+     "team": "ORST",
+     "own": 2.0,
+     "own_prev": null
+    },
+    "45424007": {
+     "name": "Pearson Carmichael",
+     "team": "BSU",
+     "own": 1.9,
+     "own_prev": null
+    },
+    "45424068": {
+     "name": "Cam Manyawu",
+     "team": "IOWA",
+     "own": 1.79,
+     "own_prev": null
+    },
+    "45423903": {
+     "name": "Omari Witherspoon",
+     "team": "GW",
+     "own": 1.58,
+     "own_prev": null
+    },
+    "45423983": {
+     "name": "Brad Longcor III",
+     "team": "STC",
+     "own": 1.58,
+     "own_prev": null
+    },
+    "45424043": {
+     "name": "Sebastian Wilkins",
+     "team": "DUKE",
+     "own": 1.48,
+     "own_prev": null
+    },
+    "45423971": {
+     "name": "Qayden Samuels",
+     "team": "BAMA",
+     "own": 1.37,
+     "own_prev": null
+    },
+    "45424039": {
+     "name": "Josiah Moseley",
+     "team": "TTU",
+     "own": 1.37,
+     "own_prev": null
+    },
+    "45423952": {
+     "name": "Felix Kossaras",
+     "team": "GW",
+     "own": 1.27,
+     "own_prev": null
+    },
+    "45424064": {
+     "name": "Maksim Brnovic",
+     "team": "ARIZ",
+     "own": 1.27,
+     "own_prev": null
+    },
+    "45423987": {
+     "name": "Kael Combs",
+     "team": "IOWA",
+     "own": 1.16,
+     "own_prev": null
+    },
+    "45424015": {
+     "name": "Donovan Atwell",
+     "team": "TTU",
+     "own": 1.16,
+     "own_prev": null
+    },
+    "45423877": {
+     "name": "Patrick Ngongba II",
+     "team": "DUKE",
+     "own": 0.95,
+     "own_prev": null
+    },
+    "45423977": {
+     "name": "Promis N'Landu",
+     "team": "GW",
+     "own": 0.74,
+     "own_prev": null
+    },
+    "45424129": {
+     "name": "Brayden Boe",
+     "team": "UTST",
+     "own": 0.63,
+     "own_prev": null
+    },
+    "45423911": {
+     "name": "Joaquim Boumtje Boumtje",
+     "team": "DUKE",
+     "own": 0.53,
+     "own_prev": null
+    },
+    "45423905": {
+     "name": "Cayden Boozer",
+     "team": "DUKE",
+     "own": 0.32,
+     "own_prev": null
+    },
+    "45424005": {
+     "name": "Caleb Foster",
+     "team": "DUKE",
+     "own": 0.32,
+     "own_prev": null
+    },
+    "45424033": {
+     "name": "Sidi Gueye",
+     "team": "STC",
+     "own": 0.32,
+     "own_prev": null
+    },
+    "45423913": {
+     "name": "John Blackwell",
+     "team": "DUKE",
+     "own": 0.21,
+     "own_prev": null
+    },
+    "45424086": {
+     "name": "Cole Cloer",
+     "team": "BAMA",
+     "own": 0.21,
+     "own_prev": null
+    },
+    "45424019": {
+     "name": "Mykolas Ivanauskas",
+     "team": "NIU",
+     "own": 0.11,
+     "own_prev": null
+    },
+    "45424062": {
+     "name": "DaKari Spear",
+     "team": "TTU",
+     "own": 0.11,
+     "own_prev": null
+    },
+    "45424151": {
+     "name": "Ty Rodgers",
+     "team": "BSU",
+     "own": 0.11,
+     "own_prev": null
+    },
+    "45424213": {
+     "name": "Amari Barrett",
+     "team": "TTU",
+     "own": 0.11,
+     "own_prev": null
+    },
+    "45423875": {
+     "name": "Ivan Kharchenkov",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45423899": {
+     "name": "Hudson Mayes",
+     "team": "UNM",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45423940": {
+     "name": "RJ Godfrey",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45423967": {
+     "name": "Uzziah Buntyn",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45423993": {
+     "name": "Cameron Williams",
+     "team": "DUKE",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45423995": {
+     "name": "Colin Hardrick",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45423997": {
+     "name": "Ryder Frost",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424001": {
+     "name": "Bryson Howard",
+     "team": "DUKE",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424009": {
+     "name": "Tolu Samuels",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424011": {
+     "name": "Bennett Basich",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424029": {
+     "name": "Nino Carter-Smith",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424035": {
+     "name": "Cameron Holmes",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424037": {
+     "name": "Aidan Shaw",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424041": {
+     "name": "Jerquarius Stanback",
+     "team": "BSU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424056": {
+     "name": "AJ Bates",
+     "team": "UTST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424058": {
+     "name": "Andrew Phillips",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424060": {
+     "name": "Jackson Rasmussen",
+     "team": "ORST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424066": {
+     "name": "Terrance Arceneaux",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424070": {
+     "name": "Deron Rippey Jr.",
+     "team": "DUKE",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424072": {
+     "name": "Federico Grani",
+     "team": "UNM",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424076": {
+     "name": "Jemai Lake",
+     "team": "ORST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424078": {
+     "name": "Tarris Bouie",
+     "team": "BAMA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424084": {
+     "name": "Andrew McKeever",
+     "team": "IOWA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424088": {
+     "name": "Rayzhon Bergersen",
+     "team": "BSU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424090": {
+     "name": "Jaxon Richardson",
+     "team": "BAMA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424092": {
+     "name": "Trey Thompson",
+     "team": "IOWA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424096": {
+     "name": "Bassala Bagayoko",
+     "team": "TTU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424098": {
+     "name": "Evan Otten",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424100": {
+     "name": "Drew Scharnowski",
+     "team": "DUKE",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424102": {
+     "name": "Joey Matteoni",
+     "team": "IOWA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424104": {
+     "name": "Ethan Harris",
+     "team": "IOWA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424106": {
+     "name": "Yabi Aklog",
+     "team": "ORST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424108": {
+     "name": "Ugnius Jarusevicius",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424110": {
+     "name": "Bryce James",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424114": {
+     "name": "Alex Ensor",
+     "team": "STC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424116": {
+     "name": "Anderson Diaz",
+     "team": "BAMA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424118": {
+     "name": "Addison Arnold",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424120": {
+     "name": "Ethan Lathan",
+     "team": "BSU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424122": {
+     "name": "Jalen Rougier-Roane",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424124": {
+     "name": "Peyton McCollum",
+     "team": "IOWA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424126": {
+     "name": "Jaidyn Coon",
+     "team": "IOWA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424131": {
+     "name": "Endurance Aiyamenkhue",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424133": {
+     "name": "Noah Badibanga",
+     "team": "STC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424135": {
+     "name": "TJ St. Louis",
+     "team": "BAMA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424137": {
+     "name": "Collins Onyejiaka",
+     "team": "BAMA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424139": {
+     "name": "Preston Murphy Jr.",
+     "team": "BAMA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424141": {
+     "name": "Mabil Mawut",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424143": {
+     "name": "Jackson Cook",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424145": {
+     "name": "Joaquin Rigdon",
+     "team": "ARIZ",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424147": {
+     "name": "Bhan Buom",
+     "team": "BSU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424149": {
+     "name": "Jikany Deang",
+     "team": "BSU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424153": {
+     "name": "Brady Hennig",
+     "team": "BSU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424155": {
+     "name": "Maxime Meyer",
+     "team": "DUKE",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424157": {
+     "name": "Nick Arnold",
+     "team": "DUKE",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424159": {
+     "name": "Jacob Theodosiou",
+     "team": "DUKE",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424161": {
+     "name": "Deng Manyang",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424165": {
+     "name": "Malachi Arrington",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424167": {
+     "name": "Jayvon Rampersant",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424169": {
+     "name": "Amir Arrington",
+     "team": "GW",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424171": {
+     "name": "Jacob Koch",
+     "team": "IOWA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424173": {
+     "name": "AJ Pierre-Jerome",
+     "team": "UNM",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424175": {
+     "name": "Imran Suljanovic",
+     "team": "UNM",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424179": {
+     "name": "Akiva McBirney-Griffin",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424181": {
+     "name": "Jack Daugherty",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424183": {
+     "name": "Nathan Ramus",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424185": {
+     "name": "Izaya Larthridge",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424187": {
+     "name": "Cal Klesmit",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424189": {
+     "name": "Keller Hanson",
+     "team": "NIU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424194": {
+     "name": "Kahu Treacher",
+     "team": "ORST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424196": {
+     "name": "Sean Blakely Drummond",
+     "team": "ORST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424199": {
+     "name": "Francis Chukwudebelu",
+     "team": "STC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424201": {
+     "name": "Eli Jolin",
+     "team": "STC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424203": {
+     "name": "Brayde Kuykendall",
+     "team": "STC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424205": {
+     "name": "LaTrell Hoover",
+     "team": "TTU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424207": {
+     "name": "Marial Akuentok",
+     "team": "TTU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424209": {
+     "name": "Trey Hall",
+     "team": "TTU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424211": {
+     "name": "JT Toppin",
+     "team": "TTU",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424215": {
+     "name": "Sean Felts",
+     "team": "UTST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424217": {
+     "name": "Collin Mulholland",
+     "team": "UTST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424221": {
+     "name": "Ace Reiser",
+     "team": "UTST",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45424223": {
+     "name": "Jordan Boyd",
+     "team": "UTST",
      "own": 0.0,
      "own_prev": null
     }
