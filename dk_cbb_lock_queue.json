@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:29:03Z",
+ "generated_at": "2026-12-20T11:27:30Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,14 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 9,
-  "out_played": 17,
-  "low_played": 30,
-  "rw_not_listed": 27
+  "start_short": 14,
+  "out_played": 26,
+  "low_played": 40,
+  "rw_not_listed": 35
  },
  "pending": [
-  "2026-12-19_158509",
-  "2026-12-19_158512",
   "2026-12-20_158514"
  ],
  "slates": [
@@ -1193,6 +1191,492 @@
       }
      ],
      "rw_not_listed": true
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-19_158509",
+   "date": "2026-12-19",
+   "players": [
+    {
+     "dk_id": "45404734",
+     "player": "Trent Perry",
+     "team": "KU",
+     "proj": {
+      "US": 5.5,
+      "GJ": 8.0,
+      "RW": 29.0
+     },
+     "actual": 5.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45404658",
+     "player": "Lee Aaliya",
+     "team": "OSU",
+     "proj": {
+      "US": 9.4,
+      "GJ": 6.0,
+      "RW": 4.0
+     },
+     "actual": 23.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "GJ",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45404672",
+     "player": "Del Jones",
+     "team": "SHU",
+     "proj": {
+      "US": 0.9,
+      "GJ": 0.0,
+      "RW": 15.0
+     },
+     "actual": 21.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      },
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45404565",
+     "player": "Jermaine O'Neal Jr.",
+     "team": "SMU",
+     "proj": {
+      "US": 22.6,
+      "GJ": 0.0,
+      "RW": 21.0
+     },
+     "actual": 25.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45404614",
+     "player": "Jason Asemota",
+     "team": "UCF",
+     "proj": {
+      "US": 4.2,
+      "GJ": 8.0,
+      "RW": "not listed"
+     },
+     "actual": 21.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45404634",
+     "player": "Jeremy Foumena",
+     "team": "UNLV",
+     "proj": {
+      "US": 9.2,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 32.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45404718",
+     "player": "Terrance Ford Jr.",
+     "team": "UNLV",
+     "proj": {
+      "US": 1.9,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 38.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      },
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45404340",
+     "player": "Tyrin Jones",
+     "team": "UNLV",
+     "proj": {
+      "US": 32.6,
+      "GJ": 33.0,
+      "RW": "not listed"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45404458",
+     "player": "Finley Bizjack",
+     "team": "WVU",
+     "proj": {
+      "US": 27.2,
+      "GJ": 0.0,
+      "RW": 0.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-19_158512",
+   "date": "2026-12-19",
+   "players": [
+    {
+     "dk_id": "45404935",
+     "player": "Ivan Kharchenkov",
+     "team": "ARIZ",
+     "proj": {
+      "US": 34.6,
+      "GJ": 35.0,
+      "RW": 32.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45405236",
+     "player": "Caleb Ourigou",
+     "team": "ARK",
+     "proj": {
+      "US": 3.3,
+      "GJ": 4.0,
+      "RW": "not listed"
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45405160",
+     "player": "Adlan Elamin",
+     "team": "CINCY",
+     "proj": {
+      "US": 7.1,
+      "GJ": 12.0,
+      "RW": 14.0
+     },
+     "actual": 26.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45405077",
+     "player": "Jayden Hastings",
+     "team": "CINCY",
+     "proj": {
+      "US": 13.3,
+      "GJ": 0.0,
+      "RW": 15.0
+     },
+     "actual": 13.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45405010",
+     "player": "MJ Collins Jr.",
+     "team": "CINCY",
+     "proj": {
+      "US": 28.6,
+      "GJ": 29.0,
+      "RW": 0.0
+     },
+     "actual": 33.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45405410",
+     "player": "Honor Huff",
+     "team": "CLEM",
+     "proj": {
+      "US": "Out",
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 30.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45404941",
+     "player": "BJ Davis",
+     "team": "CRE",
+     "proj": {
+      "US": 34.6,
+      "GJ": 31.0,
+      "RW": 28.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45405270",
+     "player": "Brody Robinson",
+     "team": "CRE",
+     "proj": {
+      "US": 0.5,
+      "GJ": 1.0,
+      "RW": "not listed"
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45405184",
+     "player": "Trevon Carter-Givens",
+     "team": "CRE",
+     "proj": {
+      "US": 6.4,
+      "GJ": 11.0,
+      "RW": "not listed"
+     },
+     "actual": 15.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45405210",
+     "player": "Brandon Maclin",
+     "team": "DPU",
+     "proj": {
+      "US": 10.1,
+      "GJ": 4.0,
+      "RW": 5.0
+     },
+     "actual": 18.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "GJ",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45405071",
+     "player": "Kyle Evans",
+     "team": "NCST",
+     "proj": {
+      "US": 12.7,
+      "GJ": 0.0,
+      "RW": 16.0
+     },
+     "actual": 16.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45405156",
+     "player": "R.J. Keene II",
+     "team": "NCST",
+     "proj": {
+      "US": 19.8,
+      "GJ": 24.0,
+      "RW": 7.0
+     },
+     "actual": 26.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45405085",
+     "player": "Wesley Yates III",
+     "team": "UW",
+     "proj": {
+      "US": "Out",
+      "GJ": 0.0,
+      "RW": 0.0
+     },
+     "actual": 23.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "US",
+        "GJ",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
     }
    ],
    "sources": [
