@@ -1,5567 +1,6 @@
 {
- "generated_at": "2026-12-21T11:24:43Z",
+ "generated_at": "2026-12-21T14:24:12Z",
  "slates": [
-  {
-   "draft_group_id": 158514,
-   "start": "2026-12-20T18:00:00+00:00",
-   "games": 6,
-   "day": "2026-12-20",
-   "players": [
-    {
-     "dk_id": "45415561",
-     "name": "Paulius Murauskas",
-     "team": "ASU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 10700,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 45.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415563",
-     "name": "Pryce Sandfort",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 9700,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 34.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415565",
-     "name": "Dillan Shaw",
-     "team": "ASU",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 9400,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 33.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415568",
-     "name": "Quentin Coleman",
-     "team": "IL",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 9200,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 39.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415570",
-     "name": "Silas Demary Jr.",
-     "team": "UCONN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 9000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 34.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415572",
-     "name": "Colben Landrew",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 8900,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 30.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415574",
-     "name": "Braylon Mullins",
-     "team": "UCONN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 8800,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 28.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415576",
-     "name": "Joel Foxwell",
-     "team": "ASU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 8700,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 32.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415578",
-     "name": "Andrej Stojakovic",
-     "team": "IL",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 8600,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 36.3,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415580",
-     "name": "Thijs De Ridder",
-     "team": "UVA",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 8500,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 31.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415582",
-     "name": "Mercy Miller",
-     "team": "UH",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 8400,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 31.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415584",
-     "name": "Braden Frager",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 8300,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 27.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415586",
-     "name": "Dedan Thomas Jr.",
-     "team": "UH",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 8200,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 29.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415588",
-     "name": "Jason Crowe Jr.",
-     "team": "MIZZ",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 8100,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 28.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415590",
-     "name": "Sebastian Rancik",
-     "team": "FSU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 8000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 34.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415592",
-     "name": "Sam Lewis",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 7900,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 27.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415594",
-     "name": "Chance Mallory",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 7800,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 31.0,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415596",
-     "name": "DeWayne Brown II",
-     "team": "TENN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 7700,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 26.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415598",
-     "name": "Joseph Tugler",
-     "team": "UH",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 7600,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 26.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415600",
-     "name": "Stefan Vaaks",
-     "team": "IL",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 7500,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 28.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415602",
-     "name": "Nik Khamenia",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 7500,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 17.8,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415604",
-     "name": "Mark Mitchell",
-     "team": "MIZZ",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 7400,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 22.5,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415607",
-     "name": "Bryson Tiller",
-     "team": "MIZZ",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 7400,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 29.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415609",
-     "name": "Johann Grunloh",
-     "team": "UVA",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 7300,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 30.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415611",
-     "name": "Dusty Stromer",
-     "team": "SD",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 7200,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 24.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415613",
-     "name": "David Mirkovic",
-     "team": "IL",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 7100,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 25.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415615",
-     "name": "Na'jai Hines",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 7100,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 25.7,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415617",
-     "name": "Tomislav Ivisic",
-     "team": "IL",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 7000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 25.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415619",
-     "name": "David Jevtic",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 6900,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 23.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415621",
-     "name": "Ethan Brown",
-     "team": "IL",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 6700,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 28.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415623",
-     "name": "Marcis Ponder",
-     "team": "FSU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 6600,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 22.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415625",
-     "name": "Terrence Hill Jr.",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 6500,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 24.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415627",
-     "name": "Jadin Collins-Roberts",
-     "team": "MST",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 6200,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 25.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415629",
-     "name": "Anthony Robinson II",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 6100,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 26.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415631",
-     "name": "Boden Kapke",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 6000,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 20.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415633",
-     "name": "Jayden Ross",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5900,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 19.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415635",
-     "name": "Davion Hill",
-     "team": "SD",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5900,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 22.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415637",
-     "name": "Marqui Worthy Jr.",
-     "team": "SD",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5800,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 21.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415639",
-     "name": "Toni Bryant",
-     "team": "MIZZ",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5800,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 24.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415641",
-     "name": "Ras Elijah Godbolt",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5700,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 7.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415643",
-     "name": "Jack Graham",
-     "team": "MST",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5700,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 17.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415645",
-     "name": "Dywane Chess",
-     "team": "MST",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5600,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 21.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415647",
-     "name": "Jordan Gabriel",
-     "team": "MST",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5600,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 21.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415649",
-     "name": "Sekou Konneh",
-     "team": "SD",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5500,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 17.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415651",
-     "name": "Miles Rubin",
-     "team": "TENN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5500,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 19.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415653",
-     "name": "Jalen Haralson",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5400,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 19.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415655",
-     "name": "Sam Orme",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5400,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 14.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415657",
-     "name": "Cale Jacobsen",
-     "team": "NEB",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5300,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 20.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415659",
-     "name": "Kam Taylor",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5300,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 21.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415661",
-     "name": "Bol Agu",
-     "team": "FDU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5200,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 20.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415663",
-     "name": "Damon Wilkinson",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5200,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 19.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415665",
-     "name": "Juke Harris",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5100,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 20.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415667",
-     "name": "Jamier Jones",
-     "team": "MIZZ",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 5100,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 19.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415669",
-     "name": "Delrecco Gillespie",
-     "team": "UH",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 18.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415671",
-     "name": "Jose Roberto Tanchyn",
-     "team": "SD",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 5000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 15.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415673",
-     "name": "JR Jacobs",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4900,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 23.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415675",
-     "name": "Oskar Giltay",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4900,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 13.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415677",
-     "name": "Lincoln Williams",
-     "team": "IL",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4800,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 17.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415679",
-     "name": "Terry McMorris",
-     "team": "SD",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 4800,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 15.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415682",
-     "name": "Jalen Washington",
-     "team": "TENN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4700,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 15.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415684",
-     "name": "Taj DeGourville",
-     "team": "NEB",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4700,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 14.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415686",
-     "name": "Ben Defty",
-     "team": "ASU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4600,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 12.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415688",
-     "name": "Jevon Hill",
-     "team": "SD",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4600,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 15.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415690",
-     "name": "Chendall Weaver",
-     "team": "UH",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4600,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 18.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415692",
-     "name": "Nolan Adekunle",
-     "team": "UVA",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4500,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 16.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415694",
-     "name": "Elijah Gertrude",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4500,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 17.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415696",
-     "name": "Raysean Johnson",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4500,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 11.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415698",
-     "name": "Martay Barnes",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4400,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 12.1,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415700",
-     "name": "Jonathan Griman",
-     "team": "ASU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4400,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 13.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415702",
-     "name": "Chace Holley",
-     "team": "SD",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4400,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 15.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415704",
-     "name": "Chase McCarty",
-     "team": "UH",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4400,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 15.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415706",
-     "name": "Dai Dai Ames",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4300,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 15.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415708",
-     "name": "Emmanuel Innocenti",
-     "team": "ASU",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 4300,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 11.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415711",
-     "name": "Zavier Zens",
-     "team": "IL",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4300,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 15.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415713",
-     "name": "Corey Hadnot II",
-     "team": "UH",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4200,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 14.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415715",
-     "name": "Edward Onyia",
-     "team": "MST",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 4200,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 10.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415718",
-     "name": "Travis Torain",
-     "team": "FDU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4200,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 21.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415720",
-     "name": "Brandon Bass Jr.",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4100,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 14.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415722",
-     "name": "Trent Pierce",
-     "team": "MIZZ",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 4100,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 19.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415725",
-     "name": "Alex Steen",
-     "team": "FSU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4100,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 15.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415727",
-     "name": "Jasen Lopez",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 13.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415729",
-     "name": "Logan Rodriguez",
-     "team": "MST",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 4000,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 9.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415732",
-     "name": "Arafan Diane",
-     "team": "UH",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 4000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 11.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415734",
-     "name": "Trevan Leonhardt",
-     "team": "NEB",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 4000,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 12.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415736",
-     "name": "Marcus Vaughns",
-     "team": "ASU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3900,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415738",
-     "name": "Vophcy Prophete",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3900,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 15.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415740",
-     "name": "Pavle Stosic",
-     "team": "FDU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3900,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 16.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415742",
-     "name": "Jan Vide",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3900,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 9.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415744",
-     "name": "Connor Essegian",
-     "team": "NEB",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3900,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 9.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415746",
-     "name": "Myles Parker",
-     "team": "MST",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 3800,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 10.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415749",
-     "name": "Zvonimir Ivisic",
-     "team": "IL",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3800,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 14.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415751",
-     "name": "JRob Croy",
-     "team": "ASU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3800,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 11.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415753",
-     "name": "Elisee Assui",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3800,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 12.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415755",
-     "name": "Jacob Lanier",
-     "team": "NEB",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3700,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 12.7,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415757",
-     "name": "Diing Maiwen",
-     "team": "FDU",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 3700,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 7.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415760",
-     "name": "Kalu Anya",
-     "team": "UVA",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3700,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 8.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415762",
-     "name": "Brandon Arnold",
-     "team": "MST",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3700,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 6.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415764",
-     "name": "Tyler McQuaid",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3700,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 3.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415766",
-     "name": "Solo Ball",
-     "team": "UCONN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3600,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 15.1,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415768",
-     "name": "Junior County",
-     "team": "UCONN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3600,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 10.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415770",
-     "name": "Braedan Lue",
-     "team": "TENN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3600,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 9.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415772",
-     "name": "Kennard Davis Jr.",
-     "team": "MIZZ",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3600,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 16.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415774",
-     "name": "Martin Carrere",
-     "team": "UVA",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 3600,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 9.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415777",
-     "name": "Cooper Schwieger",
-     "team": "FSU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3500,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 7.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415779",
-     "name": "Aidan Chronister",
-     "team": "MIZZ",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3500,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 11.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415781",
-     "name": "Cameron Sweeney",
-     "team": "MST",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3500,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 3.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415783",
-     "name": "Brady MacAdams",
-     "team": "MST",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3500,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 5.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415785",
-     "name": "Jaylen Carey",
-     "team": "MIZZ",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3400,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415787",
-     "name": "Troy Henderson",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3400,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 8.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415789",
-     "name": "Sebastian Haubro",
-     "team": "FDU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3400,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415791",
-     "name": "Brannon Martinsen",
-     "team": "SD",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 3400,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 5.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415794",
-     "name": "Egor Amosov",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3400,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 5.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415796",
-     "name": "Marquis Clark",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3300,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 7.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415798",
-     "name": "Jurian Dixon",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3300,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 8.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415800",
-     "name": "Devin Wright",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3300,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 2.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415802",
-     "name": "Logan Franz",
-     "team": "MST",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3300,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": -0.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415804",
-     "name": "Braden East",
-     "team": "UH",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3300,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 9.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415806",
-     "name": "Aaron Rowe",
-     "team": "MIZZ",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3200,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 4.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415808",
-     "name": "Lucas Morillo",
-     "team": "IL",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3200,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 7.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415810",
-     "name": "Tyler Lundblade",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3200,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 11.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415812",
-     "name": "Leo Curtis",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3200,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 4.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415814",
-     "name": "Filip Malesevic",
-     "team": "ASU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3200,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 7.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415816",
-     "name": "Jason Jakstys",
-     "team": "IL",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3200,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 5.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415818",
-     "name": "Andrew Canda",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3100,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 2.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415820",
-     "name": "Bryce Jackson",
-     "team": "UH",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3100,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 4.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415822",
-     "name": "Manny Green",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3100,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 4.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415824",
-     "name": "Braylon Roman",
-     "team": "SD",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3100,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 5.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415826",
-     "name": "Cord Stansberry",
-     "team": "MIZZ",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3100,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 7.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415828",
-     "name": "Colin Rice",
-     "team": "NEB",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 3100,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 2.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415831",
-     "name": "Antonio Munoz",
-     "team": "SD",
-     "position": "G/F",
-     "roster": "G/F/UTIL",
-     "salary": 3100,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 3.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415834",
-     "name": "Christian Harmon",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3100,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 3.1,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415836",
-     "name": "Shon Abaev",
-     "team": "FSU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 27.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415838",
-     "name": "Collin Paul",
-     "team": "FSU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415840",
-     "name": "AJ Swinton",
-     "team": "FSU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415842",
-     "name": "Annor Boateng",
-     "team": "MIZZ",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415844",
-     "name": "Chris Washington Jr.",
-     "team": "TENN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 1.8,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415846",
-     "name": "Christian Fermin",
-     "team": "TENN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 2.8,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415848",
-     "name": "Tarik Watson",
-     "team": "MST",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 7.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415850",
-     "name": "Henry Burt",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 1.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415852",
-     "name": "Luke Northweather",
-     "team": "MIZZ",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 0.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415854",
-     "name": "Ralph Scott",
-     "team": "TENN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415856",
-     "name": "Jake Davis",
-     "team": "IL",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 7.3,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45415858",
-     "name": "Elmir Dzafic",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 0.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415860",
-     "name": "Djafar Silimana",
-     "team": "UH",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 0.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415862",
-     "name": "Will Cooper",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 2.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415864",
-     "name": "Isaiah Shaw",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415866",
-     "name": "Carter Lang",
-     "team": "UVA",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 2.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415868",
-     "name": "Jacob Ross",
-     "team": "UCONN",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 0.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415870",
-     "name": "Nate Garcia",
-     "team": "ASU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 3.9,
-     "status": null
-    },
-    {
-     "dk_id": "45415872",
-     "name": "Kadyn Betts",
-     "team": "NEB",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "FDU",
-     "home": true,
-     "dk_avg": 2.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415874",
-     "name": "Ajak Nyuon",
-     "team": "ASU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 5.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415876",
-     "name": "Landon Davis",
-     "team": "IL",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 6.8,
-     "status": null
-    },
-    {
-     "dk_id": "45415878",
-     "name": "Desmond Roberts",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415880",
-     "name": "Owen Odom",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 1.4,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45415882",
-     "name": "Nicholas Randall",
-     "team": "MIZZ",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 2.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415884",
-     "name": "Austin Ratliff",
-     "team": "FDU",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 5.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415886",
-     "name": "Silas Barksdale",
-     "team": "UVA",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 2.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415888",
-     "name": "Favour Ibe",
-     "team": "UVA",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 3.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415890",
-     "name": "Trent Burns",
-     "team": "MIZZ",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 5.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415892",
-     "name": "Alejandro Aviles",
-     "team": "SD",
-     "position": "F",
-     "roster": "F/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415894",
-     "name": "JD Jones",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 0.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415896",
-     "name": "Jalen Crawford",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 1.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415898",
-     "name": "Gavin Paull",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": -0.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415900",
-     "name": "Danzelle Bullock Coles",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 1.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415902",
-     "name": "Drew Diaz",
-     "team": "MST",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "TENN",
-     "home": false,
-     "dk_avg": 4.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415904",
-     "name": "Boden Grant",
-     "team": "SD",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415906",
-     "name": "Nick Del Bosque",
-     "team": "SD",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415908",
-     "name": "Campbell Duncan",
-     "team": "TENN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "MST@TENN",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MST",
-     "home": true,
-     "dk_avg": 2.2,
-     "status": null
-    },
-    {
-     "dk_id": "45415910",
-     "name": "Myles Dickerson",
-     "team": "FDU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "FDU@NEB",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "NEB",
-     "home": false,
-     "dk_avg": 0.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415912",
-     "name": "Caleb Versher",
-     "team": "SD",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "ASU",
-     "home": false,
-     "dk_avg": 0.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415914",
-     "name": "Amare Robinson",
-     "team": "FSU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "UH",
-     "home": true,
-     "dk_avg": 1.1,
-     "status": null
-    },
-    {
-     "dk_id": "45415916",
-     "name": "Jokubas Rudaitis",
-     "team": "ASU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 1.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415918",
-     "name": "Tyus Thomas",
-     "team": "UH",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415920",
-     "name": "Nick Rotter",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 0.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415922",
-     "name": "Quincy Watson",
-     "team": "UVA",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UCONN",
-     "home": false,
-     "dk_avg": 0.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415924",
-     "name": "Vijay Wallace",
-     "team": "ASU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 1.5,
-     "status": null
-    },
-    {
-     "dk_id": "45415926",
-     "name": "Ikenna Alozie",
-     "team": "UH",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 0.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415928",
-     "name": "Quentin McCoy",
-     "team": "IL",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 1.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415930",
-     "name": "Jordan Crawford",
-     "team": "MIZZ",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "IL",
-     "home": true,
-     "dk_avg": 3.3,
-     "status": null
-    },
-    {
-     "dk_id": "45415932",
-     "name": "Blake Fagbemi",
-     "team": "IL",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "IL@MIZZ",
-     "game_start": "2026-12-21T00:30Z",
-     "opp": "MIZZ",
-     "home": false,
-     "dk_avg": 5.0,
-     "status": null
-    },
-    {
-     "dk_id": "45415934",
-     "name": "Nils Machowski",
-     "team": "UCONN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 4.7,
-     "status": null
-    },
-    {
-     "dk_id": "45415936",
-     "name": "Jaye Nash",
-     "team": "UCONN",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UVA@UCONN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "UVA",
-     "home": true,
-     "dk_avg": 0.6,
-     "status": null
-    },
-    {
-     "dk_id": "45415938",
-     "name": "Kordel Jefferson",
-     "team": "UH",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "UH@FSU",
-     "game_start": "2026-12-20T18:00Z",
-     "opp": "FSU",
-     "home": false,
-     "dk_avg": 5.4,
-     "status": null
-    },
-    {
-     "dk_id": "45415940",
-     "name": "Bryce Ford",
-     "team": "ASU",
-     "position": "G",
-     "roster": "G/UTIL",
-     "salary": 3000,
-     "game": "SD@ASU",
-     "game_start": "2026-12-21T00:00Z",
-     "opp": "SD",
-     "home": true,
-     "dk_avg": 7.6,
-     "status": null
-    }
-   ],
-   "contests": [
-    {
-     "id": 198966212,
-     "name": "CBB $1.5K Pull Up Jumper",
-     "entry_fee": 15,
-     "size": 117,
-     "entries": 67,
-     "prizes": 1500.0,
-     "max_per_user": 3,
-     "payouts": [
-      [
-       1,
-       1,
-       300.0
-      ],
-      [
-       2,
-       2,
-       160.0
-      ],
-      [
-       3,
-       3,
-       100.0
-      ],
-      [
-       4,
-       4,
-       80.0
-      ],
-      [
-       5,
-       5,
-       70.0
-      ],
-      [
-       6,
-       7,
-       60.0
-      ],
-      [
-       8,
-       10,
-       50.0
-      ],
-      [
-       11,
-       13,
-       40.0
-      ],
-      [
-       14,
-       16,
-       35.0
-      ],
-      [
-       17,
-       20,
-       30.0
-      ],
-      [
-       21,
-       27,
-       25.0
-      ]
-     ]
-    },
-    {
-     "id": 198966214,
-     "name": "CBB $600 And-One",
-     "entry_fee": 1,
-     "size": 713,
-     "entries": 661,
-     "prizes": 600.0,
-     "max_per_user": 20,
-     "payouts": [
-      [
-       1,
-       1,
-       60.0
-      ],
-      [
-       2,
-       2,
-       40.0
-      ],
-      [
-       3,
-       3,
-       30.0
-      ],
-      [
-       4,
-       4,
-       25.0
-      ],
-      [
-       5,
-       5,
-       20.0
-      ],
-      [
-       6,
-       7,
-       15.0
-      ],
-      [
-       8,
-       10,
-       10.0
-      ],
-      [
-       11,
-       15,
-       8.0
-      ],
-      [
-       16,
-       20,
-       6.0
-      ],
-      [
-       21,
-       30,
-       4.0
-      ],
-      [
-       31,
-       49,
-       3.0
-      ],
-      [
-       50,
-       88,
-       2.0
-      ],
-      [
-       89,
-       168,
-       1.5
-      ]
-     ]
-    },
-    {
-     "id": 198984071,
-     "name": "CBB Satellite to NFL 1-3 Ultimate Main Event [Must Fill]",
-     "entry_fee": 1413,
-     "size": 3,
-     "entries": 0,
-     "prizes": 4000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       4000.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984065,
-     "name": "CBB $1,060 Winner Take All [$3K to 1st, Must Fill]",
-     "entry_fee": 1060,
-     "size": 3,
-     "entries": 1,
-     "prizes": 3000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       3000.0
-      ]
-     ]
-    },
-    {
-     "id": 198966217,
-     "name": "CBB $250 High Five [Single Entry]",
-     "entry_fee": 5,
-     "size": 59,
-     "entries": 58,
-     "prizes": 250.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       50.0
-      ],
-      [
-       2,
-       2,
-       30.0
-      ],
-      [
-       3,
-       3,
-       25.0
-      ],
-      [
-       4,
-       5,
-       20.0
-      ],
-      [
-       6,
-       8,
-       15.0
-      ],
-      [
-       9,
-       14,
-       10.0
-      ]
-     ]
-    },
-    {
-     "id": 198984036,
-     "name": "CBB $267 Winner Take All [$1K to 1st, Must Fill]",
-     "entry_fee": 267,
-     "size": 4,
-     "entries": 2,
-     "prizes": 1000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       1000.0
-      ]
-     ]
-    },
-    {
-     "id": 198984067,
-     "name": "CBB Satellite to 2-11 $888 PGA People's Open Special [Must Fill]",
-     "entry_fee": 322,
-     "size": 3,
-     "entries": 0,
-     "prizes": 888.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       888.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984215,
-     "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off",
-     "entry_fee": 4,
-     "size": 7,
-     "entries": 3,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984073,
-     "name": "CBB Satellite to NHL 2-23 $555 Barn Bash [Must Fill]",
-     "entry_fee": 201,
-     "size": 3,
-     "entries": 0,
-     "prizes": 555.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       555.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984070,
-     "name": "CBB $520 King of the Bracket Qualifier Satellite [Must Fill]",
-     "entry_fee": 188,
-     "size": 3,
-     "entries": 0,
-     "prizes": 520.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       520.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984064,
-     "name": "CBB $100 Winner Take All [$460 to 1st, Must Fill]",
-     "entry_fee": 100,
-     "size": 5,
-     "entries": 1,
-     "prizes": 460.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       460.0
-      ]
-     ]
-    },
-    {
-     "id": 198984068,
-     "name": "CBB $30 King of the Bracket Qualifier Satellite [Must Fill]",
-     "entry_fee": 11,
-     "size": 3,
-     "entries": 0,
-     "prizes": 30.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984072,
-     "name": "CBB Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill]",
-     "entry_fee": 9,
-     "size": 3,
-     "entries": 0,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       5,
-       5.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198966213,
-     "name": "CBB $100 Buzzer Beater",
-     "entry_fee": 3,
-     "size": 39,
-     "entries": 23,
-     "prizes": 100.0,
-     "max_per_user": 3,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ],
-      [
-       2,
-       2,
-       18.0
-      ],
-      [
-       3,
-       3,
-       15.0
-      ],
-      [
-       4,
-       4,
-       12.0
-      ],
-      [
-       5,
-       5,
-       10.0
-      ],
-      [
-       6,
-       6,
-       8.0
-      ],
-      [
-       7,
-       8,
-       6.0
-      ]
-     ]
-    },
-    {
-     "id": 199018218,
-     "name": "CBB $25 Winner Take All [$110 to 1st]",
-     "entry_fee": 25,
-     "size": 5,
-     "entries": 4,
-     "prizes": 110.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       110.0
-      ]
-     ]
-    },
-    {
-     "id": 198966211,
-     "name": "CBB $285 Full Court Press",
-     "entry_fee": 33,
-     "size": 10,
-     "entries": 8,
-     "prizes": 285.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       135.0
-      ],
-      [
-       2,
-       2,
-       90.0
-      ],
-      [
-       3,
-       3,
-       60.0
-      ]
-     ]
-    },
-    {
-     "id": 198984066,
-     "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off [Must Fill]",
-     "entry_fee": 9,
-     "size": 3,
-     "entries": 0,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984069,
-     "name": "CBB $150 King of the Bracket Qualifier Satellite [Must Fill]",
-     "entry_fee": 55,
-     "size": 3,
-     "entries": 0,
-     "prizes": 150.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       150.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984222,
-     "name": "CBB SUPERSatellite to CBB 2-20 $20 Shootaround Special [2x]",
-     "entry_fee": 2,
-     "size": 23,
-     "entries": 2,
-     "prizes": 40.0,
-     "max_per_user": 2,
-     "payouts": [
-      [
-       1,
-       2,
-       20.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984221,
-     "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special",
-     "entry_fee": 2,
-     "size": 11,
-     "entries": 3,
-     "prizes": 20.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       20.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984220,
-     "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special",
-     "entry_fee": 1,
-     "size": 23,
-     "entries": 7,
-     "prizes": 20.0,
-     "max_per_user": 2,
-     "payouts": [
-      [
-       1,
-       1,
-       20.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984219,
-     "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special",
-     "entry_fee": 0.5,
-     "size": 47,
-     "entries": 12,
-     "prizes": 20.0,
-     "max_per_user": 3,
-     "payouts": [
-      [
-       1,
-       1,
-       20.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984218,
-     "name": "CBB Satellite to CBB 1-30 $222 Slam Jam Special",
-     "entry_fee": 20,
-     "size": 13,
-     "entries": 3,
-     "prizes": 222.0,
-     "max_per_user": 2,
-     "payouts": [
-      [
-       1,
-       1,
-       222.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984217,
-     "name": "CBB Satellite to NHL 2-19 $5 Poke Check",
-     "entry_fee": 0.25,
-     "size": 23,
-     "entries": 8,
-     "prizes": 5.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       5.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984216,
-     "name": "CBB $30 King of the Bracket Qualifier Satellite",
-     "entry_fee": 5,
-     "size": 7,
-     "entries": 3,
-     "prizes": 30.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984212,
-     "name": "CBB $10 Double Up",
-     "entry_fee": 10,
-     "size": 11,
-     "entries": 8,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984211,
-     "name": "CBB $5 Double Up",
-     "entry_fee": 5,
-     "size": 23,
-     "entries": 19,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199024586,
-     "name": "CBB $1 Double Up",
-     "entry_fee": 1,
-     "size": 23,
-     "entries": 7,
-     "prizes": 20.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984209,
-     "name": "CBB $1 Double Up",
-     "entry_fee": 1,
-     "size": 23,
-     "entries": 22,
-     "prizes": 20.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199015932,
-     "name": "CBB FREE 200-Player",
-     "entry_fee": 0,
-     "size": 200,
-     "entries": 17,
-     "prizes": 0,
-     "max_per_user": 1,
-     "payouts": null
-    },
-    {
-     "id": 198984074,
-     "name": "CBB Satellite to NHL 2-19 $5 Poke Check [Must Fill]",
-     "entry_fee": 1.85,
-     "size": 3,
-     "entries": 1,
-     "prizes": 5.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       5.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198983983,
-     "name": "CBB $50 50-50",
-     "entry_fee": 50,
-     "size": 4,
-     "entries": 1,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984063,
-     "name": "CBB $50 5-Player",
-     "entry_fee": 50,
-     "size": 5,
-     "entries": 1,
-     "prizes": 225.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       150.0
-      ],
-      [
-       2,
-       2,
-       75.0
-      ]
-     ]
-    },
-    {
-     "id": 198983969,
-     "name": "CBB $50 3-Player",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 1,
-     "prizes": 135.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       135.0
-      ]
-     ]
-    },
-    {
-     "id": 198983970,
-     "name": "CBB $50 3-Player",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 1,
-     "prizes": 135.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       135.0
-      ]
-     ]
-    },
-    {
-     "id": 198983971,
-     "name": "CBB $50 3-Player",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 1,
-     "prizes": 135.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       135.0
-      ]
-     ]
-    },
-    {
-     "id": 198984035,
-     "name": "CBB $50 Double Up",
-     "entry_fee": 50,
-     "size": 22,
-     "entries": 1,
-     "prizes": 1000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984034,
-     "name": "CBB $50 Double Up",
-     "entry_fee": 50,
-     "size": 11,
-     "entries": 1,
-     "prizes": 500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984033,
-     "name": "CBB $25 Double Up",
-     "entry_fee": 25,
-     "size": 22,
-     "entries": 1,
-     "prizes": 500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984032,
-     "name": "CBB $25 Double Up",
-     "entry_fee": 25,
-     "size": 11,
-     "entries": 1,
-     "prizes": 250.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983977,
-     "name": "CBB $20 50-50",
-     "entry_fee": 20,
-     "size": 10,
-     "entries": 1,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984005,
-     "name": "CBB $20 50-50",
-     "entry_fee": 20,
-     "size": 4,
-     "entries": 1,
-     "prizes": 72.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983997,
-     "name": "CBB $20 5-Player",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       60.0
-      ],
-      [
-       2,
-       2,
-       30.0
-      ]
-     ]
-    },
-    {
-     "id": 198983998,
-     "name": "CBB $20 5-Player",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       60.0
-      ],
-      [
-       2,
-       2,
-       30.0
-      ]
-     ]
-    },
-    {
-     "id": 198983999,
-     "name": "CBB $20 5-Player",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       60.0
-      ],
-      [
-       2,
-       2,
-       30.0
-      ]
-     ]
-    },
-    {
-     "id": 198983964,
-     "name": "CBB $20 3-Player",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       54.0
-      ]
-     ]
-    },
-    {
-     "id": 198983965,
-     "name": "CBB $20 3-Player",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       54.0
-      ]
-     ]
-    },
-    {
-     "id": 198983966,
-     "name": "CBB $20 3-Player",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       54.0
-      ]
-     ]
-    },
-    {
-     "id": 198983976,
-     "name": "CBB $10 50-50",
-     "entry_fee": 10,
-     "size": 10,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984055,
-     "name": "CBB $10 50-50",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 1,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984056,
-     "name": "CBB $10 50-50",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 1,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983994,
-     "name": "CBB $10 5-Player",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ]
-     ]
-    },
-    {
-     "id": 198983995,
-     "name": "CBB $10 5-Player",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ]
-     ]
-    },
-    {
-     "id": 198983996,
-     "name": "CBB $10 5-Player",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ]
-     ]
-    },
-    {
-     "id": 198983961,
-     "name": "CBB $10 3-Player",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       27.0
-      ]
-     ]
-    },
-    {
-     "id": 198983962,
-     "name": "CBB $10 3-Player",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       27.0
-      ]
-     ]
-    },
-    {
-     "id": 198983963,
-     "name": "CBB $10 3-Player",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       27.0
-      ]
-     ]
-    },
-    {
-     "id": 198984031,
-     "name": "CBB $10 Double Up",
-     "entry_fee": 10,
-     "size": 11,
-     "entries": 2,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199012876,
-     "name": "CBB $10 Double Up",
-     "entry_fee": 10,
-     "size": 11,
-     "entries": 2,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983975,
-     "name": "CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984057,
-     "name": "CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 4,
-     "entries": 1,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984058,
-     "name": "CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 4,
-     "entries": 1,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983991,
-     "name": "CBB $5 5-Player",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       15.0
-      ],
-      [
-       2,
-       2,
-       7.5
-      ]
-     ]
-    },
-    {
-     "id": 198983992,
-     "name": "CBB $5 5-Player",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       15.0
-      ],
-      [
-       2,
-       2,
-       7.5
-      ]
-     ]
-    },
-    {
-     "id": 198983993,
-     "name": "CBB $5 5-Player",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       15.0
-      ],
-      [
-       2,
-       2,
-       7.5
-      ]
-     ]
-    },
-    {
-     "id": 198983958,
-     "name": "CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       13.5
-      ]
-     ]
-    },
-    {
-     "id": 198983959,
-     "name": "CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       13.5
-      ]
-     ]
-    },
-    {
-     "id": 198983960,
-     "name": "CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       13.5
-      ]
-     ]
-    },
-    {
-     "id": 198983979,
-     "name": "CBB $2 50-50",
-     "entry_fee": 2,
-     "size": 20,
-     "entries": 1,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984004,
-     "name": "CBB $2 50-50",
-     "entry_fee": 2,
-     "size": 10,
-     "entries": 1,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984061,
-     "name": "CBB $2 50-50",
-     "entry_fee": 2,
-     "size": 4,
-     "entries": 1,
-     "prizes": 7.2,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984062,
-     "name": "CBB $2 50-50",
-     "entry_fee": 2,
-     "size": 4,
-     "entries": 1,
-     "prizes": 7.2,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983988,
-     "name": "CBB $2 5-Player",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 1,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983989,
-     "name": "CBB $2 5-Player",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 1,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983990,
-     "name": "CBB $2 5-Player",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 1,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983955,
-     "name": "CBB $2 3-Player",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 2,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983956,
-     "name": "CBB $2 3-Player",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 1,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983957,
-     "name": "CBB $2 3-Player",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 1,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983978,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 20,
-     "entries": 1,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984002,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 1,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984003,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 1,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984059,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 4,
-     "entries": 2,
-     "prizes": 3.6,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984060,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 4,
-     "entries": 2,
-     "prizes": 3.6,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983985,
-     "name": "CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 4,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983986,
-     "name": "CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 2,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983987,
-     "name": "CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 2,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198999622,
-     "name": "CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 2,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983954,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 2,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 199013756,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 2,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018290,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 1,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018291,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 1,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984075,
-     "name": "CBB Satellite to CBB 1-30 $222 Slam Jam Special [Must Fill]",
-     "entry_fee": 82,
-     "size": 3,
-     "entries": 0,
-     "prizes": 222.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       222.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984076,
-     "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special [Must Fill]",
-     "entry_fee": 7.4,
-     "size": 3,
-     "entries": 0,
-     "prizes": 20.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       20.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198984045,
-     "name": "Beginner CBB $20 3-Player",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984039,
-     "name": "Beginner CBB $10 50-50",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984046,
-     "name": "Beginner CBB $10 3-Player",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984040,
-     "name": "Beginner CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984041,
-     "name": "Beginner CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 4,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984047,
-     "name": "Beginner CBB $5 5-Player",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984048,
-     "name": "Beginner CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984042,
-     "name": "Beginner CBB $3 50-50",
-     "entry_fee": 3,
-     "size": 10,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984043,
-     "name": "Beginner CBB $3 50-50",
-     "entry_fee": 3,
-     "size": 4,
-     "entries": 0,
-     "prizes": 10.8,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984049,
-     "name": "Beginner CBB $2 5-Player",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984050,
-     "name": "Beginner CBB $2 3-Player",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984044,
-     "name": "Beginner CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984054,
-     "name": "Beginner CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 4,
-     "entries": 0,
-     "prizes": 3.6,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984051,
-     "name": "Beginner CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 0,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984053,
-     "name": "Beginner CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984019,
-     "name": "Casual CBB $20 3-Player",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984013,
-     "name": "Casual CBB $10 50-50",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984020,
-     "name": "Casual CBB $10 3-Player",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984023,
-     "name": "Casual CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984014,
-     "name": "Casual CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 4,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984015,
-     "name": "Casual CBB $5 5-Player",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984016,
-     "name": "Casual CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984024,
-     "name": "Casual CBB $3 50-50",
-     "entry_fee": 3,
-     "size": 10,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984037,
-     "name": "Casual CBB $3 50-50",
-     "entry_fee": 3,
-     "size": 4,
-     "entries": 0,
-     "prizes": 10.8,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984021,
-     "name": "Casual CBB $2 5-Player",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984022,
-     "name": "Casual CBB $2 3-Player",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984025,
-     "name": "Casual CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984038,
-     "name": "Casual CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 4,
-     "entries": 0,
-     "prizes": 3.6,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984017,
-     "name": "Casual CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 0,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984018,
-     "name": "Casual CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984001,
-     "name": "CBB $10,600 3-Player",
-     "entry_fee": 10600,
-     "size": 3,
-     "entries": 0,
-     "prizes": 30000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30000.0
-      ]
-     ]
-    },
-    {
-     "id": 198984027,
-     "name": "CBB $5,300 50-50",
-     "entry_fee": 5300,
-     "size": 4,
-     "entries": 0,
-     "prizes": 20000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984026,
-     "name": "CBB $5,300 5-Player",
-     "entry_fee": 5300,
-     "size": 5,
-     "entries": 0,
-     "prizes": 25000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       17500.0
-      ],
-      [
-       2,
-       2,
-       7500.0
-      ]
-     ]
-    },
-    {
-     "id": 198984000,
-     "name": "CBB $5,300 3-Player",
-     "entry_fee": 5300,
-     "size": 3,
-     "entries": 0,
-     "prizes": 15000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       15000.0
-      ]
-     ]
-    },
-    {
-     "id": 198984006,
-     "name": "CBB $2,120 50-50",
-     "entry_fee": 2120,
-     "size": 4,
-     "entries": 0,
-     "prizes": 8000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984028,
-     "name": "CBB $2,120 5-Player",
-     "entry_fee": 2120,
-     "size": 5,
-     "entries": 0,
-     "prizes": 10000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       6000.0
-      ],
-      [
-       2,
-       2,
-       4000.0
-      ]
-     ]
-    },
-    {
-     "id": 198984007,
-     "name": "CBB $2,120 3-Player",
-     "entry_fee": 2120,
-     "size": 3,
-     "entries": 0,
-     "prizes": 6000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       6000.0
-      ]
-     ]
-    },
-    {
-     "id": 198983980,
-     "name": "CBB $1,060 50-50",
-     "entry_fee": 1060,
-     "size": 4,
-     "entries": 0,
-     "prizes": 4000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984008,
-     "name": "CBB $1,060 5-Player",
-     "entry_fee": 1060,
-     "size": 5,
-     "entries": 0,
-     "prizes": 5000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       3500.0
-      ],
-      [
-       2,
-       2,
-       1500.0
-      ]
-     ]
-    },
-    {
-     "id": 198983972,
-     "name": "CBB $1,060 3-Player",
-     "entry_fee": 1060,
-     "size": 3,
-     "entries": 0,
-     "prizes": 3000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       3000.0
-      ]
-     ]
-    },
-    {
-     "id": 198983981,
-     "name": "CBB $530 50-50",
-     "entry_fee": 530,
-     "size": 4,
-     "entries": 0,
-     "prizes": 2000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984029,
-     "name": "CBB $530 5-Player",
-     "entry_fee": 530,
-     "size": 5,
-     "entries": 0,
-     "prizes": 2500.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       1500.0
-      ],
-      [
-       2,
-       2,
-       1000.0
-      ]
-     ]
-    },
-    {
-     "id": 198983967,
-     "name": "CBB $530 3-Player",
-     "entry_fee": 530,
-     "size": 3,
-     "entries": 0,
-     "prizes": 1500.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       1500.0
-      ]
-     ]
-    },
-    {
-     "id": 198984009,
-     "name": "CBB $270 50-50",
-     "entry_fee": 270,
-     "size": 4,
-     "entries": 0,
-     "prizes": 1000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984030,
-     "name": "CBB $270 5-Player",
-     "entry_fee": 270,
-     "size": 5,
-     "entries": 0,
-     "prizes": 1250.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       750.0
-      ],
-      [
-       2,
-       2,
-       500.0
-      ]
-     ]
-    },
-    {
-     "id": 198984010,
-     "name": "CBB $270 3-Player",
-     "entry_fee": 270,
-     "size": 3,
-     "entries": 0,
-     "prizes": 750.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       750.0
-      ]
-     ]
-    },
-    {
-     "id": 198983974,
-     "name": "CBB $215 50-50",
-     "entry_fee": 215,
-     "size": 4,
-     "entries": 0,
-     "prizes": 800.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983982,
-     "name": "CBB $215 3-Player",
-     "entry_fee": 215,
-     "size": 3,
-     "entries": 0,
-     "prizes": 600.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       600.0
-      ]
-     ]
-    },
-    {
-     "id": 198984011,
-     "name": "CBB $162 50-50",
-     "entry_fee": 162,
-     "size": 4,
-     "entries": 0,
-     "prizes": 600.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198984012,
-     "name": "CBB $162 3-Player",
-     "entry_fee": 162,
-     "size": 3,
-     "entries": 0,
-     "prizes": 450.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       450.0
-      ]
-     ]
-    },
-    {
-     "id": 198983973,
-     "name": "CBB $109 50-50",
-     "entry_fee": 109,
-     "size": 4,
-     "entries": 0,
-     "prizes": 400.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198983984,
-     "name": "CBB $109 5-Player",
-     "entry_fee": 109,
-     "size": 5,
-     "entries": 0,
-     "prizes": 500.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       340.0
-      ],
-      [
-       2,
-       2,
-       160.0
-      ]
-     ]
-    },
-    {
-     "id": 198983968,
-     "name": "CBB $109 3-Player",
-     "entry_fee": 109,
-     "size": 3,
-     "entries": 0,
-     "prizes": 300.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       300.0
-      ]
-     ]
-    },
-    {
-     "id": 199018312,
-     "name": "CBB $50 50-50",
-     "entry_fee": 50,
-     "size": 4,
-     "entries": 0,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018345,
-     "name": "CBB $50 5-Player",
-     "entry_fee": 50,
-     "size": 5,
-     "entries": 0,
-     "prizes": 225.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       150.0
-      ],
-      [
-       2,
-       2,
-       75.0
-      ]
-     ]
-    },
-    {
-     "id": 199018304,
-     "name": "CBB $50 3-Player",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 0,
-     "prizes": 135.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       135.0
-      ]
-     ]
-    },
-    {
-     "id": 199018305,
-     "name": "CBB $50 3-Player",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 0,
-     "prizes": 135.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       135.0
-      ]
-     ]
-    },
-    {
-     "id": 199018306,
-     "name": "CBB $50 3-Player",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 0,
-     "prizes": 135.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       135.0
-      ]
-     ]
-    },
-    {
-     "id": 199018336,
-     "name": "CBB $50 Double Up",
-     "entry_fee": 50,
-     "size": 22,
-     "entries": 0,
-     "prizes": 1000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018335,
-     "name": "CBB $50 Double Up",
-     "entry_fee": 50,
-     "size": 11,
-     "entries": 0,
-     "prizes": 500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018334,
-     "name": "CBB $25 Double Up",
-     "entry_fee": 25,
-     "size": 22,
-     "entries": 0,
-     "prizes": 500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018333,
-     "name": "CBB $25 Double Up",
-     "entry_fee": 25,
-     "size": 11,
-     "entries": 0,
-     "prizes": 250.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018309,
-     "name": "CBB $20 50-50",
-     "entry_fee": 20,
-     "size": 10,
-     "entries": 0,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018331,
-     "name": "CBB $20 50-50",
-     "entry_fee": 20,
-     "size": 4,
-     "entries": 0,
-     "prizes": 72.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018325,
-     "name": "CBB $20 5-Player",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       60.0
-      ],
-      [
-       2,
-       2,
-       30.0
-      ]
-     ]
-    },
-    {
-     "id": 199018326,
-     "name": "CBB $20 5-Player",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       60.0
-      ],
-      [
-       2,
-       2,
-       30.0
-      ]
-     ]
-    },
-    {
-     "id": 199018327,
-     "name": "CBB $20 5-Player",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       60.0
-      ],
-      [
-       2,
-       2,
-       30.0
-      ]
-     ]
-    },
-    {
-     "id": 199018301,
-     "name": "CBB $20 3-Player",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       54.0
-      ]
-     ]
-    },
-    {
-     "id": 199018302,
-     "name": "CBB $20 3-Player",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       54.0
-      ]
-     ]
-    },
-    {
-     "id": 199018303,
-     "name": "CBB $20 3-Player",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       54.0
-      ]
-     ]
-    },
-    {
-     "id": 199018308,
-     "name": "CBB $10 50-50",
-     "entry_fee": 10,
-     "size": 10,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018337,
-     "name": "CBB $10 50-50",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018338,
-     "name": "CBB $10 50-50",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018322,
-     "name": "CBB $10 5-Player",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ]
-     ]
-    },
-    {
-     "id": 199018323,
-     "name": "CBB $10 5-Player",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ]
-     ]
-    },
-    {
-     "id": 199018324,
-     "name": "CBB $10 5-Player",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ]
-     ]
-    },
-    {
-     "id": 199018298,
-     "name": "CBB $10 3-Player",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       27.0
-      ]
-     ]
-    },
-    {
-     "id": 199018299,
-     "name": "CBB $10 3-Player",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       27.0
-      ]
-     ]
-    },
-    {
-     "id": 199018300,
-     "name": "CBB $10 3-Player",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       27.0
-      ]
-     ]
-    },
-    {
-     "id": 199018332,
-     "name": "CBB $10 Double Up",
-     "entry_fee": 10,
-     "size": 11,
-     "entries": 0,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018307,
-     "name": "CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018339,
-     "name": "CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 4,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018340,
-     "name": "CBB $5 50-50",
-     "entry_fee": 5,
-     "size": 4,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018319,
-     "name": "CBB $5 5-Player",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       15.0
-      ],
-      [
-       2,
-       2,
-       7.5
-      ]
-     ]
-    },
-    {
-     "id": 199018320,
-     "name": "CBB $5 5-Player",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       15.0
-      ],
-      [
-       2,
-       2,
-       7.5
-      ]
-     ]
-    },
-    {
-     "id": 199018321,
-     "name": "CBB $5 5-Player",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       15.0
-      ],
-      [
-       2,
-       2,
-       7.5
-      ]
-     ]
-    },
-    {
-     "id": 199018295,
-     "name": "CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       13.5
-      ]
-     ]
-    },
-    {
-     "id": 199018296,
-     "name": "CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       13.5
-      ]
-     ]
-    },
-    {
-     "id": 199018297,
-     "name": "CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       13.5
-      ]
-     ]
-    },
-    {
-     "id": 199018311,
-     "name": "CBB $2 50-50",
-     "entry_fee": 2,
-     "size": 20,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018330,
-     "name": "CBB $2 50-50",
-     "entry_fee": 2,
-     "size": 10,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018343,
-     "name": "CBB $2 50-50",
-     "entry_fee": 2,
-     "size": 4,
-     "entries": 0,
-     "prizes": 7.2,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018344,
-     "name": "CBB $2 50-50",
-     "entry_fee": 2,
-     "size": 4,
-     "entries": 0,
-     "prizes": 7.2,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018316,
-     "name": "CBB $2 5-Player",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018317,
-     "name": "CBB $2 5-Player",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018318,
-     "name": "CBB $2 5-Player",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018292,
-     "name": "CBB $2 3-Player",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018293,
-     "name": "CBB $2 3-Player",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018294,
-     "name": "CBB $2 3-Player",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018310,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 20,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018328,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018329,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018341,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 4,
-     "entries": 0,
-     "prizes": 3.6,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018342,
-     "name": "CBB $1 50-50",
-     "entry_fee": 1,
-     "size": 4,
-     "entries": 0,
-     "prizes": 3.6,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018313,
-     "name": "CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 0,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018314,
-     "name": "CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 0,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018315,
-     "name": "CBB $1 5-Player",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 0,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199018289,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 199025447,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 199025448,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 198966216,
-     "name": "CBB $540 Swish [Single Entry, Top 2 Win]",
-     "entry_fee": 100,
-     "size": 6,
-     "entries": 6,
-     "prizes": 540.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       390.0
-      ],
-      [
-       2,
-       2,
-       150.0
-      ]
-     ],
-     "full": true
-    },
-    {
-     "id": 198966215,
-     "name": "CBB $100 Quarter Jukebox [Just $0.25!]",
-     "entry_fee": 0.25,
-     "size": 475,
-     "entries": 475,
-     "prizes": 100.0,
-     "max_per_user": 14,
-     "payouts": [
-      [
-       1,
-       1,
-       10.0
-      ],
-      [
-       2,
-       2,
-       6.0
-      ],
-      [
-       3,
-       3,
-       5.0
-      ],
-      [
-       4,
-       4,
-       4.0
-      ],
-      [
-       5,
-       6,
-       3.0
-      ],
-      [
-       7,
-       8,
-       2.0
-      ],
-      [
-       9,
-       11,
-       1.5
-      ],
-      [
-       12,
-       21,
-       1.0
-      ],
-      [
-       22,
-       45,
-       0.75
-      ],
-      [
-       46,
-       110,
-       0.5
-      ]
-     ],
-     "full": true
-    },
-    {
-     "id": 198984213,
-     "name": "CBB $50 Dime Time [Just $0.10!]",
-     "entry_fee": 0.1,
-     "size": 594,
-     "entries": 594,
-     "prizes": 50.0,
-     "max_per_user": 17,
-     "payouts": [
-      [
-       1,
-       1,
-       5.0
-      ],
-      [
-       2,
-       2,
-       3.0
-      ],
-      [
-       3,
-       3,
-       2.0
-      ],
-      [
-       4,
-       4,
-       1.5
-      ],
-      [
-       5,
-       6,
-       1.0
-      ],
-      [
-       7,
-       10,
-       0.75
-      ],
-      [
-       11,
-       17,
-       0.5
-      ],
-      [
-       18,
-       32,
-       0.4
-      ],
-      [
-       33,
-       62,
-       0.3
-      ],
-      [
-       63,
-       137,
-       0.2
-      ]
-     ],
-     "full": true
-    },
-    {
-     "id": 198984210,
-     "name": "CBB $1 Double Up",
-     "entry_fee": 1,
-     "size": 23,
-     "entries": 23,
-     "prizes": 20.0,
-     "max_per_user": 1,
-     "full": true
-    },
-    {
-     "id": 199001689,
-     "name": "CBB $1 6-Player (Winner Takes All)",
-     "entry_fee": 1,
-     "size": 6,
-     "entries": 6,
-     "prizes": 5.4,
-     "max_per_user": 1,
-     "full": true
-    },
-    {
-     "id": 198983953,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 3,
-     "prizes": 2.7,
-     "max_per_user": 1,
-     "full": true
-    },
-    {
-     "id": 198984214,
-     "name": "CBB $25 Winner Take All [$110 to 1st]",
-     "entry_fee": 25,
-     "size": 5,
-     "entries": 5,
-     "prizes": 110.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       110.0
-      ]
-     ],
-     "full": true
-    },
-    {
-     "id": 199002225,
-     "name": "CBB FREE 12-Player",
-     "entry_fee": 0,
-     "size": 12,
-     "entries": 12,
-     "prizes": 0,
-     "max_per_user": 1,
-     "full": true
-    },
-    {
-     "id": 198983952,
-     "name": "CBB $1 3-Player",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 3,
-     "prizes": 2.7,
-     "max_per_user": 1,
-     "full": true
-    }
-   ],
-   "contests_at": "2026-12-20T16:23:47+00:00"
-  },
   {
    "draft_group_id": 158516,
    "start": "2026-12-21T22:30:00+00:00",
@@ -8039,7 +2478,7 @@
      "name": "CBB $4K Pull Up Jumper [$1K to 1st]",
      "entry_fee": 15,
      "size": 313,
-     "entries": 67,
+     "entries": 129,
      "prizes": 4000.0,
      "max_per_user": 9,
      "payouts": [
@@ -8115,7 +2554,7 @@
      "name": "CBB $2.6K Slam Jam [2 Entry Max]",
      "entry_fee": 222,
      "size": 13,
-     "entries": 4,
+     "entries": 8,
      "prizes": 2600.0,
      "max_per_user": 2,
      "payouts": [
@@ -8141,7 +2580,7 @@
      "name": "CBB $500 High Five [Single Entry]",
      "entry_fee": 5,
      "size": 118,
-     "entries": 30,
+     "entries": 55,
      "prizes": 500.0,
      "max_per_user": 1,
      "payouts": [
@@ -8188,11 +2627,47 @@
      ]
     },
     {
+     "id": 198966226,
+     "name": "CBB $750 Full Court Press [2 Entry Max]",
+     "entry_fee": 33,
+     "size": 26,
+     "entries": 8,
+     "prizes": 750.0,
+     "max_per_user": 2,
+     "payouts": [
+      [
+       1,
+       1,
+       225.0
+      ],
+      [
+       2,
+       2,
+       150.0
+      ],
+      [
+       3,
+       3,
+       125.0
+      ],
+      [
+       4,
+       4,
+       100.0
+      ],
+      [
+       5,
+       6,
+       75.0
+      ]
+     ]
+    },
+    {
      "id": 198966229,
      "name": "CBB $1K And-One",
      "entry_fee": 1,
      "size": 1189,
-     "entries": 337,
+     "entries": 507,
      "prizes": 1000.0,
      "max_per_user": 20,
      "payouts": [
@@ -8284,47 +2759,11 @@
      ]
     },
     {
-     "id": 198966226,
-     "name": "CBB $750 Full Court Press [2 Entry Max]",
-     "entry_fee": 33,
-     "size": 26,
-     "entries": 3,
-     "prizes": 750.0,
-     "max_per_user": 2,
-     "payouts": [
-      [
-       1,
-       1,
-       225.0
-      ],
-      [
-       2,
-       2,
-       150.0
-      ],
-      [
-       3,
-       3,
-       125.0
-      ],
-      [
-       4,
-       4,
-       100.0
-      ],
-      [
-       5,
-       6,
-       75.0
-      ]
-     ]
-    },
-    {
      "id": 198966231,
      "name": "CBB $540 Swish [Single Entry, Top 2 Win]",
      "entry_fee": 100,
      "size": 6,
-     "entries": 3,
+     "entries": 4,
      "prizes": 540.0,
      "max_per_user": 1,
      "payouts": [
@@ -8339,6 +2778,31 @@
        150.0
       ]
      ]
+    },
+    {
+     "id": 199021490,
+     "name": "CBB $1,060 Winner Take All [$3K to 1st, Must Fill]",
+     "entry_fee": 1060,
+     "size": 3,
+     "entries": 1,
+     "prizes": 3000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       3000.0
+      ]
+     ]
+    },
+    {
+     "id": 198966234,
+     "name": "CBB $5 Double Up",
+     "entry_fee": 5,
+     "size": 46,
+     "entries": 20,
+     "prizes": 200.0,
+     "max_per_user": 3
     },
     {
      "id": 199021496,
@@ -8358,36 +2822,11 @@
      "tickets": true
     },
     {
-     "id": 198966234,
-     "name": "CBB $5 Double Up",
-     "entry_fee": 5,
-     "size": 46,
-     "entries": 12,
-     "prizes": 200.0,
-     "max_per_user": 3
-    },
-    {
-     "id": 199021490,
-     "name": "CBB $1,060 Winner Take All [$3K to 1st, Must Fill]",
-     "entry_fee": 1060,
-     "size": 3,
-     "entries": 0,
-     "prizes": 3000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       3000.0
-      ]
-     ]
-    },
-    {
      "id": 199021462,
      "name": "CBB $267 Winner Take All [$1K to 1st, Must Fill]",
      "entry_fee": 267,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 1000.0,
      "max_per_user": 1,
      "payouts": [
@@ -8420,7 +2859,7 @@
      "name": "CBB $10 Double Up",
      "entry_fee": 10,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 200.0,
      "max_per_user": 2
     },
@@ -8480,7 +2919,7 @@
      "name": "CBB $100 Winner Take All [$460 to 1st, Must Fill]",
      "entry_fee": 100,
      "size": 5,
-     "entries": 0,
+     "entries": 1,
      "prizes": 460.0,
      "max_per_user": 1,
      "payouts": [
@@ -8496,7 +2935,7 @@
      "name": "CBB $200 Big Five",
      "entry_fee": 5,
      "size": 47,
-     "entries": 8,
+     "entries": 19,
      "prizes": 200.0,
      "max_per_user": 3,
      "payouts": [
@@ -8552,7 +2991,7 @@
      "name": "CBB $25 Winner Take All [$110 to 1st]",
      "entry_fee": 25,
      "size": 5,
-     "entries": 2,
+     "entries": 4,
      "prizes": 110.0,
      "max_per_user": 1,
      "payouts": [
@@ -8568,7 +3007,7 @@
      "name": "CBB $85 Winner Take All [$300 to 1st]",
      "entry_fee": 85,
      "size": 4,
-     "entries": 1,
+     "entries": 2,
      "prizes": 300.0,
      "max_per_user": 1,
      "payouts": [
@@ -8584,7 +3023,7 @@
      "name": "CBB $265 Fadeaway [Single Entry]",
      "entry_fee": 50,
      "size": 6,
-     "entries": 1,
+     "entries": 2,
      "prizes": 265.0,
      "max_per_user": 1,
      "payouts": [
@@ -8605,7 +3044,7 @@
      "name": "CBB $200 Quarter Jukebox",
      "entry_fee": 0.25,
      "size": 951,
-     "entries": 352,
+     "entries": 458,
      "prizes": 200.0,
      "max_per_user": 20,
      "payouts": [
@@ -8671,7 +3110,7 @@
      "name": "CBB $100 Dime Time [Just $0.10!]",
      "entry_fee": 0.1,
      "size": 1189,
-     "entries": 508,
+     "entries": 685,
      "prizes": 100.0,
      "max_per_user": 20,
      "payouts": [
@@ -8742,7 +3181,7 @@
      "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off",
      "entry_fee": 1,
      "size": 29,
-     "entries": 2,
+     "entries": 3,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -8827,7 +3266,7 @@
      "name": "CBB SUPERSatellite to CBB 2-20 $20 Shootaround Special [2x]",
      "entry_fee": 2,
      "size": 23,
-     "entries": 1,
+     "entries": 2,
      "prizes": 40.0,
      "max_per_user": 2,
      "payouts": [
@@ -8844,7 +3283,7 @@
      "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special",
      "entry_fee": 2,
      "size": 11,
-     "entries": 1,
+     "entries": 2,
      "prizes": 20.0,
      "max_per_user": 1,
      "payouts": [
@@ -8861,7 +3300,7 @@
      "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special",
      "entry_fee": 1,
      "size": 23,
-     "entries": 3,
+     "entries": 5,
      "prizes": 20.0,
      "max_per_user": 2,
      "payouts": [
@@ -8878,7 +3317,7 @@
      "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special",
      "entry_fee": 0.5,
      "size": 47,
-     "entries": 9,
+     "entries": 15,
      "prizes": 20.0,
      "max_per_user": 3,
      "payouts": [
@@ -8895,7 +3334,7 @@
      "name": "CBB Satellite to CBB 1-30 $222 Slam Jam Special",
      "entry_fee": 20,
      "size": 13,
-     "entries": 0,
+     "entries": 3,
      "prizes": 222.0,
      "max_per_user": 2,
      "payouts": [
@@ -8912,7 +3351,7 @@
      "name": "CBB Satellite to NHL 2-19 $5 Poke Check",
      "entry_fee": 0.25,
      "size": 23,
-     "entries": 4,
+     "entries": 6,
      "prizes": 5.0,
      "max_per_user": 1,
      "payouts": [
@@ -8929,7 +3368,7 @@
      "name": "CBB $30 King of the Bracket Qualifier Satellite",
      "entry_fee": 5,
      "size": 7,
-     "entries": 0,
+     "entries": 2,
      "prizes": 30.0,
      "max_per_user": 1,
      "payouts": [
@@ -8946,7 +3385,7 @@
      "name": "CBB $30 King of the Bracket Qualifier Satellite",
      "entry_fee": 1,
      "size": 35,
-     "entries": 8,
+     "entries": 12,
      "prizes": 30.0,
      "max_per_user": 2,
      "payouts": [
@@ -8963,7 +3402,7 @@
      "name": "CBB $150 King of the Bracket Qualifier Satellite",
      "entry_fee": 11,
      "size": 16,
-     "entries": 2,
+     "entries": 6,
      "prizes": 150.0,
      "max_per_user": 2,
      "payouts": [
@@ -8980,7 +3419,7 @@
      "name": "CBB $520 King of the Bracket Qualifier Satellite",
      "entry_fee": 46,
      "size": 13,
-     "entries": 2,
+     "entries": 5,
      "prizes": 520.0,
      "max_per_user": 2,
      "payouts": [
@@ -8997,7 +3436,7 @@
      "name": "CBB $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 7,
+     "entries": 10,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -9006,7 +3445,7 @@
      "name": "CBB $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 1,
+     "entries": 2,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -9015,7 +3454,7 @@
      "name": "CBB $10 Double Up",
      "entry_fee": 10,
      "size": 11,
-     "entries": 3,
+     "entries": 4,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -9024,7 +3463,7 @@
      "name": "CBB $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 5,
+     "entries": 8,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -9033,7 +3472,7 @@
      "name": "CBB $3 Double Up",
      "entry_fee": 3,
      "size": 23,
-     "entries": 5,
+     "entries": 9,
      "prizes": 60.0,
      "max_per_user": 1
     },
@@ -9042,7 +3481,7 @@
      "name": "CBB $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 11,
+     "entries": 16,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -9051,19 +3490,9 @@
      "name": "CBB $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 7,
+     "entries": 10,
      "prizes": 20.0,
      "max_per_user": 1
-    },
-    {
-     "id": 199045763,
-     "name": "CBB FREE 20-Player",
-     "entry_fee": 0,
-     "size": 20,
-     "entries": 18,
-     "prizes": 0,
-     "max_per_user": 1,
-     "payouts": null
     },
     {
      "id": 199021435,
@@ -9130,7 +3559,53 @@
      ]
     },
     {
+     "id": 199021408,
+     "name": "CBB $50 50-50",
+     "entry_fee": 50,
+     "size": 4,
+     "entries": 1,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021488,
+     "name": "CBB $50 5-Player",
+     "entry_fee": 50,
+     "size": 5,
+     "entries": 1,
+     "prizes": 225.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       150.0
+      ],
+      [
+       2,
+       2,
+       75.0
+      ]
+     ]
+    },
+    {
      "id": 199021394,
+     "name": "CBB $50 3-Player",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 2,
+     "prizes": 135.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       135.0
+      ]
+     ]
+    },
+    {
+     "id": 199021395,
      "name": "CBB $50 3-Player",
      "entry_fee": 50,
      "size": 3,
@@ -9146,7 +3621,172 @@
      ]
     },
     {
+     "id": 199021396,
+     "name": "CBB $50 3-Player",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 1,
+     "prizes": 135.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       135.0
+      ]
+     ]
+    },
+    {
+     "id": 199054176,
+     "name": "CBB $50 3-Player",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 1,
+     "prizes": 135.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       135.0
+      ]
+     ]
+    },
+    {
+     "id": 199021461,
+     "name": "CBB $50 Double Up",
+     "entry_fee": 50,
+     "size": 22,
+     "entries": 1,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021460,
+     "name": "CBB $50 Double Up",
+     "entry_fee": 50,
+     "size": 11,
+     "entries": 1,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021459,
+     "name": "CBB $25 Double Up",
+     "entry_fee": 25,
+     "size": 22,
+     "entries": 1,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021458,
+     "name": "CBB $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 1,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021402,
+     "name": "CBB $20 50-50",
+     "entry_fee": 20,
+     "size": 10,
+     "entries": 1,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021430,
+     "name": "CBB $20 50-50",
+     "entry_fee": 20,
+     "size": 4,
+     "entries": 1,
+     "prizes": 72.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021422,
+     "name": "CBB $20 5-Player",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 1,
+     "prizes": 90.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       60.0
+      ],
+      [
+       2,
+       2,
+       30.0
+      ]
+     ]
+    },
+    {
+     "id": 199021423,
+     "name": "CBB $20 5-Player",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 1,
+     "prizes": 90.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       60.0
+      ],
+      [
+       2,
+       2,
+       30.0
+      ]
+     ]
+    },
+    {
+     "id": 199021424,
+     "name": "CBB $20 5-Player",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 1,
+     "prizes": 90.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       60.0
+      ],
+      [
+       2,
+       2,
+       30.0
+      ]
+     ]
+    },
+    {
      "id": 199021389,
+     "name": "CBB $20 3-Player",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 2,
+     "prizes": 54.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       54.0
+      ]
+     ]
+    },
+    {
+     "id": 199021390,
      "name": "CBB $20 3-Player",
      "entry_fee": 20,
      "size": 3,
@@ -9162,7 +3802,177 @@
      ]
     },
     {
+     "id": 199021391,
+     "name": "CBB $20 3-Player",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       54.0
+      ]
+     ]
+    },
+    {
+     "id": 199054175,
+     "name": "CBB $20 3-Player",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       54.0
+      ]
+     ]
+    },
+    {
+     "id": 199021401,
+     "name": "CBB $10 50-50",
+     "entry_fee": 10,
+     "size": 10,
+     "entries": 1,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021480,
+     "name": "CBB $10 50-50",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 1,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021481,
+     "name": "CBB $10 50-50",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 1,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021419,
+     "name": "CBB $10 5-Player",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 1,
+     "prizes": 45.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ]
+     ]
+    },
+    {
+     "id": 199021420,
+     "name": "CBB $10 5-Player",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 1,
+     "prizes": 45.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ]
+     ]
+    },
+    {
+     "id": 199021421,
+     "name": "CBB $10 5-Player",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 1,
+     "prizes": 45.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ]
+     ]
+    },
+    {
      "id": 199021386,
+     "name": "CBB $10 3-Player",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 2,
+     "prizes": 27.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       27.0
+      ]
+     ]
+    },
+    {
+     "id": 199021387,
+     "name": "CBB $10 3-Player",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       27.0
+      ]
+     ]
+    },
+    {
+     "id": 199021388,
+     "name": "CBB $10 3-Player",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       27.0
+      ]
+     ]
+    },
+    {
+     "id": 199054174,
      "name": "CBB $10 3-Player",
      "entry_fee": 10,
      "size": 3,
@@ -9182,16 +3992,115 @@
      "name": "CBB $10 Double Up",
      "entry_fee": 10,
      "size": 11,
+     "entries": 2,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199058364,
+     "name": "CBB $10 Double Up",
+     "entry_fee": 10,
+     "size": 11,
      "entries": 1,
      "prizes": 100.0,
      "max_per_user": 1
     },
     {
-     "id": 199021383,
+     "id": 199021400,
+     "name": "CBB $5 50-50",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 1,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021482,
+     "name": "CBB $5 50-50",
+     "entry_fee": 5,
+     "size": 4,
+     "entries": 1,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021483,
+     "name": "CBB $5 50-50",
+     "entry_fee": 5,
+     "size": 4,
+     "entries": 1,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021416,
+     "name": "CBB $5 5-Player",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 1,
+     "prizes": 22.5,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       15.0
+      ],
+      [
+       2,
+       2,
+       7.5
+      ]
+     ]
+    },
+    {
+     "id": 199021417,
+     "name": "CBB $5 5-Player",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 1,
+     "prizes": 22.5,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       15.0
+      ],
+      [
+       2,
+       2,
+       7.5
+      ]
+     ]
+    },
+    {
+     "id": 199021418,
+     "name": "CBB $5 5-Player",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 1,
+     "prizes": 22.5,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       15.0
+      ],
+      [
+       2,
+       2,
+       7.5
+      ]
+     ]
+    },
+    {
+     "id": 199021384,
      "name": "CBB $5 3-Player",
      "entry_fee": 5,
      "size": 3,
-     "entries": 2,
+     "entries": 1,
      "prizes": 13.5,
      "max_per_user": 1,
      "payouts": [
@@ -9203,12 +4112,233 @@
      ]
     },
     {
-     "id": 199021411,
+     "id": 199021385,
+     "name": "CBB $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       13.5
+      ]
+     ]
+    },
+    {
+     "id": 199054173,
+     "name": "CBB $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       13.5
+      ]
+     ]
+    },
+    {
+     "id": 199021404,
+     "name": "CBB $2 50-50",
+     "entry_fee": 2,
+     "size": 20,
+     "entries": 1,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021429,
+     "name": "CBB $2 50-50",
+     "entry_fee": 2,
+     "size": 10,
+     "entries": 1,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021486,
+     "name": "CBB $2 50-50",
+     "entry_fee": 2,
+     "size": 4,
+     "entries": 1,
+     "prizes": 7.2,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021487,
+     "name": "CBB $2 50-50",
+     "entry_fee": 2,
+     "size": 4,
+     "entries": 1,
+     "prizes": 7.2,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021413,
+     "name": "CBB $2 5-Player",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021414,
+     "name": "CBB $2 5-Player",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021415,
+     "name": "CBB $2 5-Player",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021380,
+     "name": "CBB $2 3-Player",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021381,
+     "name": "CBB $2 3-Player",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021382,
+     "name": "CBB $2 3-Player",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021403,
+     "name": "CBB $1 50-50",
+     "entry_fee": 1,
+     "size": 20,
+     "entries": 1,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021427,
+     "name": "CBB $1 50-50",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021428,
+     "name": "CBB $1 50-50",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021484,
+     "name": "CBB $1 50-50",
+     "entry_fee": 1,
+     "size": 4,
+     "entries": 1,
+     "prizes": 3.6,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021485,
+     "name": "CBB $1 50-50",
+     "entry_fee": 1,
+     "size": 4,
+     "entries": 1,
+     "prizes": 3.6,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021410,
      "name": "CBB $1 5-Player",
      "entry_fee": 1,
      "size": 5,
      "entries": 1,
      "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021411,
+     "name": "CBB $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 2,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021412,
+     "name": "CBB $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 1,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199056446,
+     "name": "CBB $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 1,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021377,
+     "name": "CBB $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021378,
+     "name": "CBB $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199021379,
+     "name": "CBB $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
      "max_per_user": 1
     },
     {
@@ -9875,7 +5005,7 @@
      ]
     },
     {
-     "id": 199021408,
+     "id": 199059910,
      "name": "CBB $50 50-50",
      "entry_fee": 50,
      "size": 4,
@@ -9884,7 +5014,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021488,
+     "id": 199059943,
      "name": "CBB $50 5-Player",
      "entry_fee": 50,
      "size": 5,
@@ -9905,7 +5035,7 @@
      ]
     },
     {
-     "id": 199021395,
+     "id": 199059902,
      "name": "CBB $50 3-Player",
      "entry_fee": 50,
      "size": 3,
@@ -9921,7 +5051,7 @@
      ]
     },
     {
-     "id": 199021396,
+     "id": 199059903,
      "name": "CBB $50 3-Player",
      "entry_fee": 50,
      "size": 3,
@@ -9937,7 +5067,7 @@
      ]
     },
     {
-     "id": 199054176,
+     "id": 199059904,
      "name": "CBB $50 3-Player",
      "entry_fee": 50,
      "size": 3,
@@ -9953,7 +5083,7 @@
      ]
     },
     {
-     "id": 199021461,
+     "id": 199059934,
      "name": "CBB $50 Double Up",
      "entry_fee": 50,
      "size": 22,
@@ -9962,7 +5092,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021460,
+     "id": 199059933,
      "name": "CBB $50 Double Up",
      "entry_fee": 50,
      "size": 11,
@@ -9971,7 +5101,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021459,
+     "id": 199059932,
      "name": "CBB $25 Double Up",
      "entry_fee": 25,
      "size": 22,
@@ -9980,7 +5110,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021458,
+     "id": 199059931,
      "name": "CBB $25 Double Up",
      "entry_fee": 25,
      "size": 11,
@@ -9989,7 +5119,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021402,
+     "id": 199059907,
      "name": "CBB $20 50-50",
      "entry_fee": 20,
      "size": 10,
@@ -9998,7 +5128,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021430,
+     "id": 199059929,
      "name": "CBB $20 50-50",
      "entry_fee": 20,
      "size": 4,
@@ -10007,7 +5137,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021422,
+     "id": 199059923,
      "name": "CBB $20 5-Player",
      "entry_fee": 20,
      "size": 5,
@@ -10028,7 +5158,7 @@
      ]
     },
     {
-     "id": 199021423,
+     "id": 199059924,
      "name": "CBB $20 5-Player",
      "entry_fee": 20,
      "size": 5,
@@ -10049,7 +5179,7 @@
      ]
     },
     {
-     "id": 199021424,
+     "id": 199059925,
      "name": "CBB $20 5-Player",
      "entry_fee": 20,
      "size": 5,
@@ -10070,7 +5200,7 @@
      ]
     },
     {
-     "id": 199021390,
+     "id": 199059899,
      "name": "CBB $20 3-Player",
      "entry_fee": 20,
      "size": 3,
@@ -10086,7 +5216,7 @@
      ]
     },
     {
-     "id": 199021391,
+     "id": 199059900,
      "name": "CBB $20 3-Player",
      "entry_fee": 20,
      "size": 3,
@@ -10102,7 +5232,7 @@
      ]
     },
     {
-     "id": 199054175,
+     "id": 199059901,
      "name": "CBB $20 3-Player",
      "entry_fee": 20,
      "size": 3,
@@ -10118,7 +5248,7 @@
      ]
     },
     {
-     "id": 199021401,
+     "id": 199059906,
      "name": "CBB $10 50-50",
      "entry_fee": 10,
      "size": 10,
@@ -10127,7 +5257,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021480,
+     "id": 199059935,
      "name": "CBB $10 50-50",
      "entry_fee": 10,
      "size": 4,
@@ -10136,7 +5266,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021481,
+     "id": 199059936,
      "name": "CBB $10 50-50",
      "entry_fee": 10,
      "size": 4,
@@ -10145,7 +5275,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021419,
+     "id": 199059920,
      "name": "CBB $10 5-Player",
      "entry_fee": 10,
      "size": 5,
@@ -10166,7 +5296,7 @@
      ]
     },
     {
-     "id": 199021420,
+     "id": 199059921,
      "name": "CBB $10 5-Player",
      "entry_fee": 10,
      "size": 5,
@@ -10187,7 +5317,7 @@
      ]
     },
     {
-     "id": 199021421,
+     "id": 199059922,
      "name": "CBB $10 5-Player",
      "entry_fee": 10,
      "size": 5,
@@ -10208,7 +5338,7 @@
      ]
     },
     {
-     "id": 199021387,
+     "id": 199059896,
      "name": "CBB $10 3-Player",
      "entry_fee": 10,
      "size": 3,
@@ -10224,7 +5354,7 @@
      ]
     },
     {
-     "id": 199021388,
+     "id": 199059897,
      "name": "CBB $10 3-Player",
      "entry_fee": 10,
      "size": 3,
@@ -10240,7 +5370,7 @@
      ]
     },
     {
-     "id": 199054174,
+     "id": 199059898,
      "name": "CBB $10 3-Player",
      "entry_fee": 10,
      "size": 3,
@@ -10256,7 +5386,7 @@
      ]
     },
     {
-     "id": 199058364,
+     "id": 199059930,
      "name": "CBB $10 Double Up",
      "entry_fee": 10,
      "size": 11,
@@ -10265,7 +5395,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021400,
+     "id": 199059905,
      "name": "CBB $5 50-50",
      "entry_fee": 5,
      "size": 10,
@@ -10274,7 +5404,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021482,
+     "id": 199059937,
      "name": "CBB $5 50-50",
      "entry_fee": 5,
      "size": 4,
@@ -10283,7 +5413,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021483,
+     "id": 199059938,
      "name": "CBB $5 50-50",
      "entry_fee": 5,
      "size": 4,
@@ -10292,7 +5422,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021416,
+     "id": 199059917,
      "name": "CBB $5 5-Player",
      "entry_fee": 5,
      "size": 5,
@@ -10313,7 +5443,7 @@
      ]
     },
     {
-     "id": 199021417,
+     "id": 199059918,
      "name": "CBB $5 5-Player",
      "entry_fee": 5,
      "size": 5,
@@ -10334,7 +5464,7 @@
      ]
     },
     {
-     "id": 199021418,
+     "id": 199059919,
      "name": "CBB $5 5-Player",
      "entry_fee": 5,
      "size": 5,
@@ -10355,7 +5485,7 @@
      ]
     },
     {
-     "id": 199021384,
+     "id": 199059893,
      "name": "CBB $5 3-Player",
      "entry_fee": 5,
      "size": 3,
@@ -10371,7 +5501,7 @@
      ]
     },
     {
-     "id": 199021385,
+     "id": 199059894,
      "name": "CBB $5 3-Player",
      "entry_fee": 5,
      "size": 3,
@@ -10387,7 +5517,7 @@
      ]
     },
     {
-     "id": 199054173,
+     "id": 199059895,
      "name": "CBB $5 3-Player",
      "entry_fee": 5,
      "size": 3,
@@ -10403,7 +5533,7 @@
      ]
     },
     {
-     "id": 199021404,
+     "id": 199059909,
      "name": "CBB $2 50-50",
      "entry_fee": 2,
      "size": 20,
@@ -10412,7 +5542,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021429,
+     "id": 199059928,
      "name": "CBB $2 50-50",
      "entry_fee": 2,
      "size": 10,
@@ -10421,7 +5551,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021486,
+     "id": 199059941,
      "name": "CBB $2 50-50",
      "entry_fee": 2,
      "size": 4,
@@ -10430,7 +5560,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021487,
+     "id": 199059942,
      "name": "CBB $2 50-50",
      "entry_fee": 2,
      "size": 4,
@@ -10439,7 +5569,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021413,
+     "id": 199059914,
      "name": "CBB $2 5-Player",
      "entry_fee": 2,
      "size": 5,
@@ -10448,7 +5578,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021414,
+     "id": 199059915,
      "name": "CBB $2 5-Player",
      "entry_fee": 2,
      "size": 5,
@@ -10457,7 +5587,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021415,
+     "id": 199059916,
      "name": "CBB $2 5-Player",
      "entry_fee": 2,
      "size": 5,
@@ -10466,7 +5596,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021380,
+     "id": 199059890,
      "name": "CBB $2 3-Player",
      "entry_fee": 2,
      "size": 3,
@@ -10475,7 +5605,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021381,
+     "id": 199059891,
      "name": "CBB $2 3-Player",
      "entry_fee": 2,
      "size": 3,
@@ -10484,7 +5614,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021382,
+     "id": 199059892,
      "name": "CBB $2 3-Player",
      "entry_fee": 2,
      "size": 3,
@@ -10493,7 +5623,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021403,
+     "id": 199059908,
      "name": "CBB $1 50-50",
      "entry_fee": 1,
      "size": 20,
@@ -10502,7 +5632,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021427,
+     "id": 199059926,
      "name": "CBB $1 50-50",
      "entry_fee": 1,
      "size": 10,
@@ -10511,7 +5641,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021428,
+     "id": 199059927,
      "name": "CBB $1 50-50",
      "entry_fee": 1,
      "size": 10,
@@ -10520,7 +5650,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021484,
+     "id": 199059939,
      "name": "CBB $1 50-50",
      "entry_fee": 1,
      "size": 4,
@@ -10529,7 +5659,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021485,
+     "id": 199059940,
      "name": "CBB $1 50-50",
      "entry_fee": 1,
      "size": 4,
@@ -10538,7 +5668,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021410,
+     "id": 199059911,
      "name": "CBB $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -10547,7 +5677,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021412,
+     "id": 199059912,
      "name": "CBB $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -10556,7 +5686,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199056446,
+     "id": 199059913,
      "name": "CBB $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -10565,7 +5695,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021377,
+     "id": 199059887,
      "name": "CBB $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -10574,7 +5704,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199021378,
+     "id": 199059888,
      "name": "CBB $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -10583,16 +5713,44 @@
      "max_per_user": 1
     },
     {
-     "id": 199021379,
+     "id": 199059889,
      "name": "CBB $1 3-Player",
      "entry_fee": 1,
      "size": 3,
      "entries": 0,
      "prizes": 2.7,
      "max_per_user": 1
+    },
+    {
+     "id": 199045763,
+     "name": "CBB FREE 20-Player",
+     "entry_fee": 0,
+     "size": 20,
+     "entries": 20,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null,
+     "full": true
+    },
+    {
+     "id": 199021383,
+     "name": "CBB $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 3,
+     "prizes": 13.5,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       13.5
+      ]
+     ],
+     "full": true
     }
    ],
-   "contests_at": "2026-12-21T11:24:43+00:00"
+   "contests_at": "2026-12-21T14:24:12+00:00"
   }
  ]
 }
