@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:26:20Z",
+ "generated_at": "2026-12-21T11:26:42Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,13 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 14,
-  "out_played": 26,
-  "low_played": 40,
-  "rw_not_listed": 35
+  "start_short": 16,
+  "out_played": 30,
+  "low_played": 43,
+  "rw_not_listed": 37
  },
  "pending": [
-  "2026-12-20_158514",
   "2026-12-21_158516"
  ],
  "slates": [
@@ -1674,6 +1673,202 @@
         "US",
         "GJ",
         "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-20_158514",
+   "date": "2026-12-20",
+   "players": [
+    {
+     "dk_id": "45415800",
+     "player": "Devin Wright",
+     "team": "FDU",
+     "proj": {
+      "US": 0.2,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 13.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45415629",
+     "player": "Anthony Robinson II",
+     "team": "FSU",
+     "proj": {
+      "US": "Out",
+      "GJ": 0.0,
+      "RW": 0.0
+     },
+     "actual": 30.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "US",
+        "GJ",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45415698",
+     "player": "Martay Barnes",
+     "team": "FSU",
+     "proj": {
+      "US": 17.1,
+      "GJ": 0.0,
+      "RW": 12.0
+     },
+     "actual": 11.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45415604",
+     "player": "Mark Mitchell",
+     "team": "MIZZ",
+     "proj": {
+      "US": 23.6,
+      "GJ": 0.0,
+      "RW": 28.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45415744",
+     "player": "Connor Essegian",
+     "team": "NEB",
+     "proj": {
+      "US": 4.8,
+      "GJ": 10.5,
+      "RW": 7.0
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45415824",
+     "player": "Braylon Roman",
+     "team": "SD",
+     "proj": {
+      "US": 2.6,
+      "GJ": 4.9,
+      "RW": "not listed"
+     },
+     "actual": 15.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45415615",
+     "player": "Na'jai Hines",
+     "team": "UCONN",
+     "proj": {
+      "US": 26.3,
+      "GJ": 0.0,
+      "RW": 22.0
+     },
+     "actual": 32.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45415804",
+     "player": "Braden East",
+     "team": "UH",
+     "proj": {
+      "US": 6.3,
+      "GJ": 8.2,
+      "RW": 15.0
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45415582",
+     "player": "Mercy Miller",
+     "team": "UH",
+     "proj": {
+      "US": 32.4,
+      "GJ": 31.0,
+      "RW": 26.0
+     },
+     "actual": 6.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ"
        ]
       }
      ],
