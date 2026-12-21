@@ -1,4160 +1,6 @@
 {
- "generated_at": "2026-12-21T14:24:47Z",
+ "generated_at": "2026-12-21T16:23:50Z",
  "slates": [
-  {
-   "draft_group_id": 158615,
-   "start": "2026-12-20T20:00:00+00:00",
-   "games": 3,
-   "day": "2026-12-20",
-   "players": [
-    {
-     "dk_id": "45416250",
-     "name": "Scottie Barnes",
-     "team": "TOR",
-     "position": "PG/SF",
-     "roster": "PG/SF/F/G/UTIL",
-     "salary": 10000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 49.7,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416255",
-     "name": "Alperen Sengun",
-     "team": "HOU",
-     "position": "PF/C",
-     "roster": "PF/C/F/UTIL",
-     "salary": 9800,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 47.9,
-     "status": null
-    },
-    {
-     "dk_id": "45416259",
-     "name": "Anthony Davis",
-     "team": "WAS",
-     "position": "PF/C",
-     "roster": "PF/C/F/UTIL",
-     "salary": 9500,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 48.3,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416263",
-     "name": "Cameron Boozer",
-     "team": "MEM",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 8600,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 39.2,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416265",
-     "name": "Devin Booker",
-     "team": "PHX",
-     "position": "SG",
-     "roster": "SG/G/UTIL",
-     "salary": 8400,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 39.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416268",
-     "name": "Cedric Coward",
-     "team": "MEM",
-     "position": "SG",
-     "roster": "SG/G/UTIL",
-     "salary": 8300,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 36.3,
-     "status": null
-    },
-    {
-     "dk_id": "45416271",
-     "name": "Kawhi Leonard",
-     "team": "TOR",
-     "position": "SF",
-     "roster": "SF/F/UTIL",
-     "salary": 8000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 39.1,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416274",
-     "name": "Ty Jerome",
-     "team": "MEM",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 7900,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 35.9,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416277",
-     "name": "Julius Randle",
-     "team": "BKN",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 7800,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 38.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416280",
-     "name": "RJ Barrett",
-     "team": "TOR",
-     "position": "SF",
-     "roster": "SF/F/UTIL",
-     "salary": 7700,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 35.4,
-     "status": null
-    },
-    {
-     "dk_id": "45416283",
-     "name": "Kevin Durant",
-     "team": "HOU",
-     "position": "SF",
-     "roster": "SF/F/UTIL",
-     "salary": 7600,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 35.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416286",
-     "name": "Immanuel Quickley",
-     "team": "TOR",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 7500,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 35.2,
-     "status": null
-    },
-    {
-     "dk_id": "45416289",
-     "name": "Cam Spencer",
-     "team": "MEM",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 7400,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 29.4,
-     "status": null
-    },
-    {
-     "dk_id": "45416292",
-     "name": "Trae Young",
-     "team": "WAS",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 7300,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 37.1,
-     "status": null
-    },
-    {
-     "dk_id": "45416295",
-     "name": "Amen Thompson",
-     "team": "HOU",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 7200,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 33.5,
-     "status": null
-    },
-    {
-     "dk_id": "45416299",
-     "name": "AJ Dybantsa",
-     "team": "WAS",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 7100,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 33.3,
-     "status": null
-    },
-    {
-     "dk_id": "45416303",
-     "name": "Kyshawn George",
-     "team": "WAS",
-     "position": "SG",
-     "roster": "SG/G/UTIL",
-     "salary": 6800,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 34.2,
-     "status": null
-    },
-    {
-     "dk_id": "45416306",
-     "name": "Miles Bridges",
-     "team": "PHX",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 6500,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 31.2,
-     "status": null
-    },
-    {
-     "dk_id": "45416309",
-     "name": "Trey Murphy III",
-     "team": "BKN",
-     "position": "SG/SF",
-     "roster": "SG/SF/F/G/UTIL",
-     "salary": 6200,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 31.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416314",
-     "name": "Day'Ron Sharpe",
-     "team": "BKN",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 6100,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 29.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416316",
-     "name": "Jabari Smith Jr.",
-     "team": "HOU",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 6000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 30.1,
-     "status": null
-    },
-    {
-     "dk_id": "45416320",
-     "name": "Jakob Poeltl",
-     "team": "TOR",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 5900,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 25.8,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416322",
-     "name": "Dillon Brooks",
-     "team": "PHX",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 5800,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 26.5,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416326",
-     "name": "Mikel Brown Jr.",
-     "team": "BKN",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 5700,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 25.1,
-     "status": null
-    },
-    {
-     "dk_id": "45416329",
-     "name": "Fred VanVleet",
-     "team": "HOU",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 5600,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 29.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416332",
-     "name": "Dejounte Murray",
-     "team": "PHX",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 5500,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 25.2,
-     "status": null
-    },
-    {
-     "dk_id": "45416335",
-     "name": "Collin Gillespie",
-     "team": "PHX",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 5300,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 23.8,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416339",
-     "name": "Alexandre Sarr",
-     "team": "WAS",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 5200,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 24.5,
-     "status": null
-    },
-    {
-     "dk_id": "45416341",
-     "name": "Tari Eason",
-     "team": "HOU",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 5100,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 24.5,
-     "status": null
-    },
-    {
-     "dk_id": "45416345",
-     "name": "Collin Murray-Boyles",
-     "team": "TOR",
-     "position": "PF/C",
-     "roster": "PF/C/F/UTIL",
-     "salary": 5000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 24.2,
-     "status": null
-    },
-    {
-     "dk_id": "45416349",
-     "name": "Jordan Goodwin",
-     "team": "PHX",
-     "position": "SG/SF",
-     "roster": "SG/SF/F/G/UTIL",
-     "salary": 4900,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 20.3,
-     "status": null
-    },
-    {
-     "dk_id": "45416354",
-     "name": "Nolan Traore",
-     "team": "BKN",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 4800,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 22.2,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416358",
-     "name": "Jamal Shead",
-     "team": "TOR",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 4700,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 21.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416362",
-     "name": "Danny Wolf",
-     "team": "BKN",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 4600,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 21.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416366",
-     "name": "Jamison Battle",
-     "team": "TOR",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 4500,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 16.2,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416370",
-     "name": "Zach Edey",
-     "team": "MEM",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 4400,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 21.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416372",
-     "name": "Ja'Kobe Walter",
-     "team": "TOR",
-     "position": "SG/SF",
-     "roster": "SG/SF/F/G/UTIL",
-     "salary": 4300,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 22.6,
-     "status": null
-    },
-    {
-     "dk_id": "45416377",
-     "name": "Khaman Maluach",
-     "team": "PHX",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 4200,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 19.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416379",
-     "name": "Allen Graves",
-     "team": "TOR",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 4200,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 15.1,
-     "status": null
-    },
-    {
-     "dk_id": "45416383",
-     "name": "Noah Clowney",
-     "team": "BKN",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 4100,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 17.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416387",
-     "name": "Kris Murray",
-     "team": "MEM",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 4100,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 13.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416390",
-     "name": "Mark Williams",
-     "team": "PHX",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 4000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416392",
-     "name": "Oso Ighodaro",
-     "team": "PHX",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3900,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 18.2,
-     "status": null
-    },
-    {
-     "dk_id": "45416394",
-     "name": "Isaiah Stewart",
-     "team": "MEM",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3900,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 18.9,
-     "status": null
-    },
-    {
-     "dk_id": "45416396",
-     "name": "Deandre Ayton",
-     "team": "WAS",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3800,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 10.5,
-     "status": null
-    },
-    {
-     "dk_id": "45416398",
-     "name": "Marcus Smart",
-     "team": "HOU",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3800,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 16.9,
-     "status": null
-    },
-    {
-     "dk_id": "45416402",
-     "name": "Javon Small",
-     "team": "MEM",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3800,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 20.5,
-     "status": null
-    },
-    {
-     "dk_id": "45416406",
-     "name": "Tristan Vukcevic",
-     "team": "WAS",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3800,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416408",
-     "name": "Jaylen Wells",
-     "team": "MEM",
-     "position": "SF",
-     "roster": "SF/F/UTIL",
-     "salary": 3700,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 18.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416411",
-     "name": "Reed Sheppard",
-     "team": "HOU",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3600,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 18.5,
-     "status": null
-    },
-    {
-     "dk_id": "45416415",
-     "name": "Jordan Poole",
-     "team": "BKN",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3600,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 19.6,
-     "status": null
-    },
-    {
-     "dk_id": "45416419",
-     "name": "Egor Demin",
-     "team": "BKN",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3600,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 19.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416423",
-     "name": "Jerami Grant",
-     "team": "MEM",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3600,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 18.3,
-     "status": null
-    },
-    {
-     "dk_id": "45416427",
-     "name": "Will Riley",
-     "team": "WAS",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 3500,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 7.6,
-     "status": null
-    },
-    {
-     "dk_id": "45416430",
-     "name": "Luke Kennard",
-     "team": "PHX",
-     "position": "SG/SF",
-     "roster": "SG/SF/F/G/UTIL",
-     "salary": 3500,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 12.8,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416435",
-     "name": "Moritz Wagner",
-     "team": "BKN",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3500,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 16.3,
-     "status": null
-    },
-    {
-     "dk_id": "45416437",
-     "name": "Steven Adams",
-     "team": "HOU",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3500,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 13.0,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416439",
-     "name": "Scotty Pippen Jr.",
-     "team": "MEM",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3500,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 13.9,
-     "status": null
-    },
-    {
-     "dk_id": "45416443",
-     "name": "Ryan Dunn",
-     "team": "PHX",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3400,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 12.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416447",
-     "name": "Bilal Coulibaly",
-     "team": "WAS",
-     "position": "SG/SF",
-     "roster": "SG/SF/F/G/UTIL",
-     "salary": 3400,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 15.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416452",
-     "name": "Taylor Hendricks",
-     "team": "MEM",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3400,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 15.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416456",
-     "name": "Alijah Martin",
-     "team": "TOR",
-     "position": "SG",
-     "roster": "SG/G/UTIL",
-     "salary": 3300,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 9.6,
-     "status": null
-    },
-    {
-     "dk_id": "45416459",
-     "name": "Grant Nelson",
-     "team": "BKN",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3300,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 12.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416461",
-     "name": "Keon Ellis",
-     "team": "BKN",
-     "position": "SG/SF",
-     "roster": "SG/SF/F/G/UTIL",
-     "salary": 3200,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 11.3,
-     "status": null
-    },
-    {
-     "dk_id": "45416466",
-     "name": "Tre Johnson",
-     "team": "WAS",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3200,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 12.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416470",
-     "name": "Jamaree Bouyea",
-     "team": "PHX",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3200,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 7.1,
-     "status": null
-    },
-    {
-     "dk_id": "45416474",
-     "name": "Bogdan Bogdanovic",
-     "team": "HOU",
-     "position": "SF",
-     "roster": "SF/F/UTIL",
-     "salary": 3100,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 8.9,
-     "status": null
-    },
-    {
-     "dk_id": "45416477",
-     "name": "Khris Middleton",
-     "team": "WAS",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3100,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 8.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416481",
-     "name": "Jahmai Mashack",
-     "team": "MEM",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3100,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 7.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416485",
-     "name": "Bub Carrington",
-     "team": "WAS",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 9.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416488",
-     "name": "Olivier-Maxence Prosper",
-     "team": "MEM",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 8.9,
-     "status": null
-    },
-    {
-     "dk_id": "45416492",
-     "name": "Chaney Johnson",
-     "team": "BKN",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 8.9,
-     "status": null
-    },
-    {
-     "dk_id": "45416496",
-     "name": "Isaiah Crawford",
-     "team": "HOU",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 3.8,
-     "status": null
-    },
-    {
-     "dk_id": "45416500",
-     "name": "Quinten Post",
-     "team": "MEM",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 7.3,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416502",
-     "name": "Josh Minott",
-     "team": "BKN",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 5.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416506",
-     "name": "Kyle Anderson",
-     "team": "TOR",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 5.6,
-     "status": null
-    },
-    {
-     "dk_id": "45416510",
-     "name": "Trayce Jackson-Davis",
-     "team": "TOR",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 10.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416512",
-     "name": "Bruce Thornton",
-     "team": "HOU",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 2.9,
-     "status": null
-    },
-    {
-     "dk_id": "45416516",
-     "name": "Jae'Sean Tate",
-     "team": "HOU",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 2.3,
-     "status": null
-    },
-    {
-     "dk_id": "45416520",
-     "name": "Koa Peat",
-     "team": "PHX",
-     "position": "PF/C",
-     "roster": "PF/C/F/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 3.8,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416524",
-     "name": "Tre Mann",
-     "team": "WAS",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 3.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416527",
-     "name": "Gregory Jackson",
-     "team": "MEM",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 13.4,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416530",
-     "name": "Rasheer Fleming",
-     "team": "PHX",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 3.6,
-     "status": null
-    },
-    {
-     "dk_id": "45416534",
-     "name": "Clint Capela",
-     "team": "HOU",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 11.2,
-     "status": null
-    },
-    {
-     "dk_id": "45416536",
-     "name": "Oscar Tshiebwe",
-     "team": "HOU",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 8.4,
-     "status": null
-    },
-    {
-     "dk_id": "45416538",
-     "name": "Jaden Bradley",
-     "team": "TOR",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 4.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416542",
-     "name": "Duop Reath",
-     "team": "PHX",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 4.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416544",
-     "name": "Malachi Smith",
-     "team": "TOR",
-     "position": "PG/SG",
-     "roster": "PG/SG/G/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 7.1,
-     "status": null
-    },
-    {
-     "dk_id": "45416548",
-     "name": "Anthony Gill",
-     "team": "WAS",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 2.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416550",
-     "name": "Pat Spencer",
-     "team": "PHX",
-     "position": "SG",
-     "roster": "SG/G/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 3.6,
-     "status": null
-    },
-    {
-     "dk_id": "45416553",
-     "name": "Karim Lopez",
-     "team": "MEM",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 3.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416556",
-     "name": "Drake Powell",
-     "team": "BKN",
-     "position": "SG/SF",
-     "roster": "SG/SF/F/G/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 4.6,
-     "status": null
-    },
-    {
-     "dk_id": "45416561",
-     "name": "Nate Bittle",
-     "team": "TOR",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 4.3,
-     "status": null
-    },
-    {
-     "dk_id": "45416563",
-     "name": "Felix Okpara",
-     "team": "WAS",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 2.4,
-     "status": null
-    },
-    {
-     "dk_id": "45416565",
-     "name": "Justin Champagnie",
-     "team": "WAS",
-     "position": "SF",
-     "roster": "SF/F/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 21.1,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416568",
-     "name": "Tyler Bilodeau",
-     "team": "BKN",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 2.7,
-     "status": null
-    },
-    {
-     "dk_id": "45416571",
-     "name": "Ben Saraf",
-     "team": "BKN",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 7.1,
-     "status": null
-    },
-    {
-     "dk_id": "45416574",
-     "name": "John Ukomadu",
-     "team": "WAS",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 2.1,
-     "status": null
-    },
-    {
-     "dk_id": "45416577",
-     "name": "Joshua Jefferson",
-     "team": "BKN",
-     "position": "PF",
-     "roster": "PF/F/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "WAS",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416580",
-     "name": "Drew Timme",
-     "team": "PHX",
-     "position": "C",
-     "roster": "C/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "MEM",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416582",
-     "name": "Richie Saunders",
-     "team": "MEM",
-     "position": "SG",
-     "roster": "SG/G/UTIL",
-     "salary": 3000,
-     "game": "PHX@MEM",
-     "game_start": "2026-12-20T21:00Z",
-     "opp": "PHX",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416585",
-     "name": "Kevin McCullar Jr.",
-     "team": "TOR",
-     "position": "SF",
-     "roster": "SF/F/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "HOU",
-     "home": true,
-     "dk_avg": 0.0,
-     "status": "Q"
-    },
-    {
-     "dk_id": "45416588",
-     "name": "Jamir Watkins",
-     "team": "WAS",
-     "position": "SG",
-     "roster": "SG/G/UTIL",
-     "salary": 3000,
-     "game": "WAS@BKN",
-     "game_start": "2026-12-20T20:00Z",
-     "opp": "BKN",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": "OUT"
-    },
-    {
-     "dk_id": "45416591",
-     "name": "Quadir Copeland",
-     "team": "HOU",
-     "position": "PG",
-     "roster": "PG/G/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": null
-    },
-    {
-     "dk_id": "45416594",
-     "name": "Julian Phillips",
-     "team": "HOU",
-     "position": "SF/PF",
-     "roster": "SF/PF/F/UTIL",
-     "salary": 3000,
-     "game": "HOU@TOR",
-     "game_start": "2026-12-20T20:30Z",
-     "opp": "TOR",
-     "home": false,
-     "dk_avg": 0.0,
-     "status": null
-    }
-   ],
-   "contests": [
-    {
-     "id": 198995576,
-     "name": "NBA $8K Fadeaway [$2K to 1st] (Early)",
-     "entry_fee": 15,
-     "size": 627,
-     "entries": 409,
-     "prizes": 8000.0,
-     "max_per_user": 18,
-     "payouts": [
-      [
-       1,
-       1,
-       2000.0
-      ],
-      [
-       2,
-       2,
-       1000.0
-      ],
-      [
-       3,
-       3,
-       500.0
-      ],
-      [
-       4,
-       4,
-       300.0
-      ],
-      [
-       5,
-       5,
-       200.0
-      ],
-      [
-       6,
-       6,
-       125.0
-      ],
-      [
-       7,
-       7,
-       100.0
-      ],
-      [
-       8,
-       8,
-       80.0
-      ],
-      [
-       9,
-       10,
-       60.0
-      ],
-      [
-       11,
-       15,
-       50.0
-      ],
-      [
-       16,
-       25,
-       40.0
-      ],
-      [
-       26,
-       55,
-       30.0
-      ],
-      [
-       56,
-       136,
-       25.0
-      ]
-     ]
-    },
-    {
-     "id": 199032228,
-     "name": "NBA $1.08K Showtime [Single Entry] (Early)",
-     "entry_fee": 100,
-     "size": 12,
-     "entries": 4,
-     "prizes": 1080.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199026365,
-     "name": "NBA $1.25K Zone (Early)",
-     "entry_fee": 5,
-     "size": 297,
-     "entries": 63,
-     "prizes": 1250.0,
-     "max_per_user": 8,
-     "payouts": [
-      [
-       1,
-       1,
-       150.0
-      ],
-      [
-       2,
-       2,
-       100.0
-      ],
-      [
-       3,
-       3,
-       80.0
-      ],
-      [
-       4,
-       4,
-       60.0
-      ],
-      [
-       5,
-       5,
-       50.0
-      ],
-      [
-       6,
-       6,
-       40.0
-      ],
-      [
-       7,
-       7,
-       35.0
-      ],
-      [
-       8,
-       8,
-       30.0
-      ],
-      [
-       9,
-       10,
-       25.0
-      ],
-      [
-       11,
-       15,
-       20.0
-      ],
-      [
-       16,
-       20,
-       15.0
-      ],
-      [
-       21,
-       30,
-       12.0
-      ],
-      [
-       31,
-       46,
-       10.0
-      ],
-      [
-       47,
-       71,
-       8.0
-      ]
-     ]
-    },
-    {
-     "id": 198995578,
-     "name": "NBA $2K And-One [20 Entry Max] (Early)",
-     "entry_fee": 1,
-     "size": 2378,
-     "entries": 1817,
-     "prizes": 2000.0,
-     "max_per_user": 20,
-     "payouts": [
-      [
-       1,
-       1,
-       200.0
-      ],
-      [
-       2,
-       2,
-       100.0
-      ],
-      [
-       3,
-       3,
-       60.0
-      ],
-      [
-       4,
-       4,
-       45.0
-      ],
-      [
-       5,
-       5,
-       35.0
-      ],
-      [
-       6,
-       7,
-       25.0
-      ],
-      [
-       8,
-       10,
-       20.0
-      ],
-      [
-       11,
-       15,
-       15.0
-      ],
-      [
-       16,
-       20,
-       10.0
-      ],
-      [
-       21,
-       25,
-       8.0
-      ],
-      [
-       26,
-       35,
-       6.0
-      ],
-      [
-       36,
-       55,
-       5.0
-      ],
-      [
-       56,
-       95,
-       4.0
-      ],
-      [
-       96,
-       165,
-       3.0
-      ],
-      [
-       166,
-       322,
-       2.0
-      ],
-      [
-       323,
-       616,
-       1.5
-      ]
-     ]
-    },
-    {
-     "id": 198995580,
-     "name": "NBA $2.1K mini-MAX [150 Entry Max] (Early)",
-     "entry_fee": 0.5,
-     "size": 5112,
-     "entries": 3918,
-     "prizes": 2150.0,
-     "max_per_user": 150,
-     "payouts": [
-      [
-       1,
-       1,
-       500.0
-      ],
-      [
-       2,
-       2,
-       100.0
-      ],
-      [
-       3,
-       3,
-       50.0
-      ],
-      [
-       4,
-       4,
-       40.0
-      ],
-      [
-       5,
-       5,
-       30.0
-      ],
-      [
-       6,
-       6,
-       25.0
-      ],
-      [
-       7,
-       7,
-       20.0
-      ],
-      [
-       8,
-       8,
-       15.0
-      ],
-      [
-       9,
-       10,
-       10.0
-      ],
-      [
-       11,
-       15,
-       8.0
-      ],
-      [
-       16,
-       20,
-       6.0
-      ],
-      [
-       21,
-       30,
-       5.0
-      ],
-      [
-       31,
-       40,
-       4.0
-      ],
-      [
-       41,
-       60,
-       3.0
-      ],
-      [
-       61,
-       125,
-       2.0
-      ],
-      [
-       126,
-       325,
-       1.5
-      ],
-      [
-       326,
-       1025,
-       1.0
-      ]
-     ]
-    },
-    {
-     "id": 198995583,
-     "name": "NBA $500 High Five [Single Entry] (Early)",
-     "entry_fee": 5,
-     "size": 118,
-     "entries": 82,
-     "prizes": 500.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       80.0
-      ],
-      [
-       2,
-       2,
-       61.0
-      ],
-      [
-       3,
-       3,
-       40.0
-      ],
-      [
-       4,
-       4,
-       30.0
-      ],
-      [
-       5,
-       6,
-       20.0
-      ],
-      [
-       7,
-       9,
-       15.0
-      ],
-      [
-       10,
-       16,
-       12.0
-      ],
-      [
-       17,
-       28,
-       10.0
-      ]
-     ]
-    },
-    {
-     "id": 198990450,
-     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec) [Must Fill] (Early)",
-     "entry_fee": 880,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2500.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1000,
-       2.5
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990457,
-     "name": "NBA Satellite to NFL 1-3 Ultimate Main Event [Must Fill] (Early)",
-     "entry_fee": 1413,
-     "size": 3,
-     "entries": 0,
-     "prizes": 4000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       4000.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990446,
-     "name": "NBA $4K All-Star (Must Fill) (Early)",
-     "entry_fee": 1060,
-     "size": 4,
-     "entries": 0,
-     "prizes": 4000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990448,
-     "name": "NBA $408 Winner Take All [$1.5K to 1st, Must Fill] (Early)",
-     "entry_fee": 408,
-     "size": 4,
-     "entries": 0,
-     "prizes": 1500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990454,
-     "name": "NBA Satellite to 2-11 $888 PGA People's Open Special [Must Fill] (Early)",
-     "entry_fee": 322,
-     "size": 3,
-     "entries": 0,
-     "prizes": 888.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       888.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990461,
-     "name": "NBA Satellite to NBA $888 MEGA 8's Special (Jan) [Must Fill] (Early)",
-     "entry_fee": 322,
-     "size": 3,
-     "entries": 0,
-     "prizes": 888.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       888.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990459,
-     "name": "NBA Satellite to NHL 2-23 $555 Barn Bash [Must Fill] (Early)",
-     "entry_fee": 201,
-     "size": 3,
-     "entries": 0,
-     "prizes": 555.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       555.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990447,
-     "name": "NBA $267 Winner Take All [$1K to 1st] (Must Fill) (Early)",
-     "entry_fee": 267,
-     "size": 4,
-     "entries": 0,
-     "prizes": 1000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990176,
-     "name": "NBA $85 Winner Take All [$300 to 1st] (Early)",
-     "entry_fee": 85,
-     "size": 4,
-     "entries": 3,
-     "prizes": 300.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198995582,
-     "name": "NBA $155 Pick and Roll [Single Entry] (Early)",
-     "entry_fee": 12,
-     "size": 15,
-     "entries": 13,
-     "prizes": 155.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198995575,
-     "name": "NBA $285 Triple Threat [Single Entry] (Early)",
-     "entry_fee": 33,
-     "size": 10,
-     "entries": 7,
-     "prizes": 285.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198995574,
-     "name": "NBA $50 Winner Take All [$220 to 1st] (Early)",
-     "entry_fee": 50,
-     "size": 5,
-     "entries": 1,
-     "prizes": 220.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198995579,
-     "name": "NBA $400 Quarter Jukebox [Just $0.25!] (Early)",
-     "entry_fee": 0.25,
-     "size": 1902,
-     "entries": 1542,
-     "prizes": 400.0,
-     "max_per_user": 20,
-     "payouts": [
-      [
-       1,
-       1,
-       40.0
-      ],
-      [
-       2,
-       2,
-       20.0
-      ],
-      [
-       3,
-       3,
-       15.0
-      ],
-      [
-       4,
-       4,
-       10.0
-      ],
-      [
-       5,
-       5,
-       8.0
-      ],
-      [
-       6,
-       6,
-       6.0
-      ],
-      [
-       7,
-       7,
-       5.0
-      ],
-      [
-       8,
-       8,
-       4.0
-      ],
-      [
-       9,
-       10,
-       3.0
-      ],
-      [
-       11,
-       15,
-       2.0
-      ],
-      [
-       16,
-       30,
-       1.5
-      ],
-      [
-       31,
-       70,
-       1.0
-      ],
-      [
-       71,
-       180,
-       0.75
-      ],
-      [
-       181,
-       442,
-       0.5
-      ]
-     ]
-    },
-    {
-     "id": 198990456,
-     "name": "NBA Satellite to $50 FBWC Qualifier [Must Fill] (Early)",
-     "entry_fee": 18,
-     "size": 3,
-     "entries": 1,
-     "prizes": 50.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       50.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990451,
-     "name": "NBA NBA Satellite to NBA $25 Holiday BBall Special (12-25) [Must Fill] (Early)",
-     "entry_fee": 9,
-     "size": 3,
-     "entries": 2,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990453,
-     "name": "NBA Satellite to 1-21 $25 PGA Season Tee Off [Must Fill] (Early)",
-     "entry_fee": 9,
-     "size": 3,
-     "entries": 0,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 199033586,
-     "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill] (Early)",
-     "entry_fee": 9,
-     "size": 3,
-     "entries": 0,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       5,
-       5.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990452,
-     "name": "NBA Satellite to $250 FBWC Qualifier [Must Fill] (Early)",
-     "entry_fee": 92,
-     "size": 3,
-     "entries": 1,
-     "prizes": 250.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       250.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990455,
-     "name": "NBA Satellite to $100 FBWC Qualifier [Must Fill] (Early)",
-     "entry_fee": 37,
-     "size": 3,
-     "entries": 1,
-     "prizes": 100.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       100.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990168,
-     "name": "NBA $5 Triple Up [Top 6 Win $15] (Early)",
-     "entry_fee": 5,
-     "size": 20,
-     "entries": 11,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990173,
-     "name": "NBA $5 Triple Up [Top 6 Win $15] (Early)",
-     "entry_fee": 5,
-     "size": 20,
-     "entries": 12,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199026208,
-     "name": "NBA $1 Triple Up [Top 6 Win $3] (Early)",
-     "entry_fee": 1,
-     "size": 20,
-     "entries": 4,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990169,
-     "name": "NBA $25 Double Up (Early)",
-     "entry_fee": 25,
-     "size": 11,
-     "entries": 9,
-     "prizes": 250.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990171,
-     "name": "NBA $10 Double Up (Early)",
-     "entry_fee": 10,
-     "size": 11,
-     "entries": 9,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990170,
-     "name": "NBA $10 Double Up (Early)",
-     "entry_fee": 10,
-     "size": 11,
-     "entries": 10,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990167,
-     "name": "NBA $5 Double Up (Early)",
-     "entry_fee": 5,
-     "size": 23,
-     "entries": 16,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990164,
-     "name": "NBA $5 Double Up (Early)",
-     "entry_fee": 5,
-     "size": 23,
-     "entries": 11,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990172,
-     "name": "NBA $1 Double Up (Early)",
-     "entry_fee": 1,
-     "size": 23,
-     "entries": 22,
-     "prizes": 20.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990166,
-     "name": "NBA $1 Double Up (Early)",
-     "entry_fee": 1,
-     "size": 23,
-     "entries": 14,
-     "prizes": 20.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990165,
-     "name": "NBA $1 Double Up (Early)",
-     "entry_fee": 1,
-     "size": 23,
-     "entries": 11,
-     "prizes": 20.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033305,
-     "name": "NBA FREE 100-Player (Early)",
-     "entry_fee": 0,
-     "size": 100,
-     "entries": 2,
-     "prizes": 0,
-     "max_per_user": 1,
-     "payouts": null
-    },
-    {
-     "id": 199013598,
-     "name": "NBA FREE 50-Player (Early)",
-     "entry_fee": 0,
-     "size": 50,
-     "entries": 30,
-     "prizes": 0,
-     "max_per_user": 1,
-     "payouts": null
-    },
-    {
-     "id": 198990428,
-     "name": "Casual NBA $3 50-50 (Early)",
-     "entry_fee": 3,
-     "size": 10,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199014488,
-     "name": "Casual NBA $3 50-50 (Early)",
-     "entry_fee": 3,
-     "size": 10,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990386,
-     "name": "NBA $20 5-Player (Early)",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990387,
-     "name": "NBA $20 5-Player (Early)",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032426,
-     "name": "NBA $20 5-Player (Early)",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032427,
-     "name": "NBA $20 5-Player (Early)",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032636,
-     "name": "NBA $20 5-Player (Early)",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032637,
-     "name": "NBA $20 5-Player (Early)",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 1,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990388,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990389,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990390,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032428,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032429,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032430,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 1,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990392,
-     "name": "NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990393,
-     "name": "NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032431,
-     "name": "NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032432,
-     "name": "NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032641,
-     "name": "NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032642,
-     "name": "NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 1,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990394,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990395,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990396,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032433,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032434,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032435,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032643,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032644,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032645,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 1,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990399,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990400,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990401,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032436,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032437,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032438,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032646,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032647,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032648,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033202,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033203,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033205,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 1,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199028180,
-     "name": "NBA $5 5-Player (Winner Takes All) (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 2,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990402,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990403,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990404,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032439,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032440,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032441,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032649,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032650,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032651,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990442,
-     "name": "NBA $3 Double Up (Early)",
-     "entry_fee": 3,
-     "size": 11,
-     "entries": 1,
-     "prizes": 30.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199028210,
-     "name": "NBA $2 5-Player (Winner Takes All) (Early) x2",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 1,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990413,
-     "name": "NBA $2 3-Player (Early)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 1,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990414,
-     "name": "NBA $2 3-Player (Early)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 1,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990415,
-     "name": "NBA $2 3-Player (Early)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 1,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990417,
-     "name": "NBA $1 5-Player (Early)",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 3,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199014491,
-     "name": "NBA $1 3-Player (Early)",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 1,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 199025412,
-     "name": "NBA $1 3-Player (Early)",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 1,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 199012214,
-     "name": "NBA $3 10-Player (Winner Takes All) (Early) x2",
-     "entry_fee": 3,
-     "size": 10,
-     "entries": 7,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199028183,
-     "name": "NBA $3 3-Player (Winner Takes All) (Early) x3",
-     "entry_fee": 3,
-     "size": 3,
-     "entries": 1,
-     "prizes": 8.1,
-     "max_per_user": 1
-    },
-    {
-     "id": 199028192,
-     "name": "NBA $3 5-Player (Winner Takes All) (Early) x2",
-     "entry_fee": 3,
-     "size": 5,
-     "entries": 1,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990449,
-     "name": "NBA Satellite to EPL $25 Boxing Day Special Ticket (12-26) [Must Fill] (Early)",
-     "entry_fee": 9,
-     "size": 3,
-     "entries": 0,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990460,
-     "name": "NBA Satellite to NHL 2-19 $5 Poke Check [Must Fill] (Early)",
-     "entry_fee": 1.85,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       5.0
-      ]
-     ],
-     "tickets": true
-    },
-    {
-     "id": 198990373,
-     "name": "Beginner NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990437,
-     "name": "Casual NBA $109 5-Player (Early)",
-     "entry_fee": 109,
-     "size": 5,
-     "entries": 0,
-     "prizes": 500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990431,
-     "name": "Casual NBA $50 3-Player (Early)",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 0,
-     "prizes": 135.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990432,
-     "name": "Casual NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990433,
-     "name": "Casual NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990434,
-     "name": "Casual NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990435,
-     "name": "Casual NBA $2 5-Player (Early)",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990436,
-     "name": "Casual NBA $2 3-Player (Early)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990426,
-     "name": "Casual NBA $10 50-50 (Early)",
-     "entry_fee": 10,
-     "size": 10,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990427,
-     "name": "Casual NBA $5 50-50 (Early)",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990430,
-     "name": "Casual NBA $1 50-50 (Early)",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199020053,
-     "name": "Casual NBA $3 50-50 (Early)",
-     "entry_fee": 3,
-     "size": 10,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990424,
-     "name": "Casual NBA $50 50-50 (Early)",
-     "entry_fee": 50,
-     "size": 4,
-     "entries": 0,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990425,
-     "name": "Casual NBA $20 50-50 (Early)",
-     "entry_fee": 20,
-     "size": 4,
-     "entries": 0,
-     "prizes": 72.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990429,
-     "name": "Casual NBA $3 50-50 (Early)",
-     "entry_fee": 3,
-     "size": 4,
-     "entries": 0,
-     "prizes": 10.8,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990330,
-     "name": "Beginner NBA $50 3-Player (Early)",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 0,
-     "prizes": 135.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990329,
-     "name": "Beginner NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990331,
-     "name": "Beginner NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990332,
-     "name": "Beginner NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990375,
-     "name": "Beginner NBA $2 3-Player (Early)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990333,
-     "name": "Beginner NBA $1 3-Player (Early)",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990371,
-     "name": "Beginner NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990372,
-     "name": "Beginner NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990374,
-     "name": "Beginner NBA $2 5-Player (Early)",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990376,
-     "name": "Beginner NBA $1 5-Player (Early)",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 0,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990365,
-     "name": "Beginner NBA $50 50-50 (Early)",
-     "entry_fee": 50,
-     "size": 4,
-     "entries": 0,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990366,
-     "name": "Beginner NBA $20 50-50 (Early)",
-     "entry_fee": 20,
-     "size": 4,
-     "entries": 0,
-     "prizes": 72.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990367,
-     "name": "Beginner NBA $10 50-50 (Early)",
-     "entry_fee": 10,
-     "size": 10,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990368,
-     "name": "Beginner NBA $5 50-50 (Early)",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990369,
-     "name": "Beginner NBA $3 50-50 (Early)",
-     "entry_fee": 3,
-     "size": 10,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990370,
-     "name": "Beginner NBA $1 50-50 (Early)",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990377,
-     "name": "NBA $10,600 3-Player (Early)",
-     "entry_fee": 10600,
-     "size": 3,
-     "entries": 0,
-     "prizes": 30000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990378,
-     "name": "NBA $5,300 3-Player (Early)",
-     "entry_fee": 5300,
-     "size": 3,
-     "entries": 0,
-     "prizes": 15000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990334,
-     "name": "NBA $5,300 50-50 (Early)",
-     "entry_fee": 5300,
-     "size": 4,
-     "entries": 0,
-     "prizes": 20000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990335,
-     "name": "NBA $1,060 50-50 (Early)",
-     "entry_fee": 1060,
-     "size": 4,
-     "entries": 0,
-     "prizes": 4000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990379,
-     "name": "NBA $1,060 3-Player (Early)",
-     "entry_fee": 1060,
-     "size": 3,
-     "entries": 0,
-     "prizes": 3000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990336,
-     "name": "NBA $530 50-50 (Early)",
-     "entry_fee": 530,
-     "size": 4,
-     "entries": 0,
-     "prizes": 2000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990380,
-     "name": "NBA $530 3-Player (Early)",
-     "entry_fee": 530,
-     "size": 3,
-     "entries": 0,
-     "prizes": 1500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990337,
-     "name": "NBA $162 50-50 (Early)",
-     "entry_fee": 162,
-     "size": 4,
-     "entries": 0,
-     "prizes": 600.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990381,
-     "name": "NBA $162 3-Player (Early)",
-     "entry_fee": 162,
-     "size": 3,
-     "entries": 0,
-     "prizes": 450.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990420,
-     "name": "NBA $109 50-50 (Early)",
-     "entry_fee": 109,
-     "size": 6,
-     "entries": 0,
-     "prizes": 600.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990338,
-     "name": "NBA $109 50-50 (Early)",
-     "entry_fee": 109,
-     "size": 4,
-     "entries": 0,
-     "prizes": 400.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990382,
-     "name": "NBA $109 3-Player (Early)",
-     "entry_fee": 109,
-     "size": 3,
-     "entries": 0,
-     "prizes": 300.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990383,
-     "name": "NBA $109 3-Player (Early)",
-     "entry_fee": 109,
-     "size": 3,
-     "entries": 0,
-     "prizes": 300.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990339,
-     "name": "NBA $50 50-50 (Early)",
-     "entry_fee": 50,
-     "size": 4,
-     "entries": 0,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990445,
-     "name": "NBA $50 Double Up (Early)",
-     "entry_fee": 50,
-     "size": 22,
-     "entries": 0,
-     "prizes": 1000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990440,
-     "name": "NBA $50 Double Up (Early)",
-     "entry_fee": 50,
-     "size": 11,
-     "entries": 0,
-     "prizes": 500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990384,
-     "name": "NBA $50 5-Player (Early)",
-     "entry_fee": 50,
-     "size": 5,
-     "entries": 0,
-     "prizes": 225.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990385,
-     "name": "NBA $50 3-Player (Early)",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 0,
-     "prizes": 135.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990444,
-     "name": "NBA $25 Double Up (Early)",
-     "entry_fee": 25,
-     "size": 22,
-     "entries": 0,
-     "prizes": 500.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990439,
-     "name": "NBA $25 Double Up (Early)",
-     "entry_fee": 25,
-     "size": 11,
-     "entries": 0,
-     "prizes": 250.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990340,
-     "name": "NBA $20 50-50 (Early)",
-     "entry_fee": 20,
-     "size": 20,
-     "entries": 0,
-     "prizes": 360.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990341,
-     "name": "NBA $20 50-50 (Early)",
-     "entry_fee": 20,
-     "size": 10,
-     "entries": 0,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990342,
-     "name": "NBA $20 50-50 (Early)",
-     "entry_fee": 20,
-     "size": 4,
-     "entries": 0,
-     "prizes": 72.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990343,
-     "name": "NBA $20 50-50 (Early)",
-     "entry_fee": 20,
-     "size": 4,
-     "entries": 0,
-     "prizes": 72.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033195,
-     "name": "NBA $20 5-Player (Early)",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033196,
-     "name": "NBA $20 5-Player (Early)",
-     "entry_fee": 20,
-     "size": 5,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032638,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032639,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199032640,
-     "name": "NBA $20 3-Player (Early)",
-     "entry_fee": 20,
-     "size": 3,
-     "entries": 0,
-     "prizes": 54.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990344,
-     "name": "NBA $10 50-50 (Early)",
-     "entry_fee": 10,
-     "size": 20,
-     "entries": 0,
-     "prizes": 180.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990345,
-     "name": "NBA $10 50-50 (Early)",
-     "entry_fee": 10,
-     "size": 10,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990346,
-     "name": "NBA $10 50-50 (Early)",
-     "entry_fee": 10,
-     "size": 10,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990438,
-     "name": "NBA $10 Double Up (Early)",
-     "entry_fee": 10,
-     "size": 11,
-     "entries": 0,
-     "prizes": 100.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990347,
-     "name": "NBA $10 50-50 (Early)",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990348,
-     "name": "NBA $10 50-50 (Early)",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990349,
-     "name": "NBA $10 50-50 (Early)",
-     "entry_fee": 10,
-     "size": 4,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990391,
-     "name": "NBA $10 10-Player (Early)",
-     "entry_fee": 10,
-     "size": 10,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033197,
-     "name": "NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033198,
-     "name": "NBA $10 5-Player (Early)",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033199,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033200,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033201,
-     "name": "NBA $10 3-Player (Early)",
-     "entry_fee": 10,
-     "size": 3,
-     "entries": 0,
-     "prizes": 27.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990350,
-     "name": "NBA $5 50-50 (Early)",
-     "entry_fee": 5,
-     "size": 20,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990351,
-     "name": "NBA $5 50-50 (Early)",
-     "entry_fee": 5,
-     "size": 20,
-     "entries": 0,
-     "prizes": 90.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990352,
-     "name": "NBA $5 50-50 (Early)",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990353,
-     "name": "NBA $5 50-50 (Early)",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990354,
-     "name": "NBA $5 50-50 (Early)",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990441,
-     "name": "NBA $5 Double Up (Early)",
-     "entry_fee": 5,
-     "size": 11,
-     "entries": 0,
-     "prizes": 50.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990397,
-     "name": "NBA $5 10-Player (Early)",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990398,
-     "name": "NBA $5 10-Player (Early)",
-     "entry_fee": 5,
-     "size": 10,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033495,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033496,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033497,
-     "name": "NBA $5 5-Player (Early)",
-     "entry_fee": 5,
-     "size": 5,
-     "entries": 0,
-     "prizes": 22.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033206,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033207,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199033208,
-     "name": "NBA $5 3-Player (Early)",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 199015934,
-     "name": "NBA $3 Double Up (Early)",
-     "entry_fee": 3,
-     "size": 11,
-     "entries": 0,
-     "prizes": 30.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990355,
-     "name": "NBA $2 50-50 (Early)",
-     "entry_fee": 2,
-     "size": 20,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990356,
-     "name": "NBA $2 50-50 (Early)",
-     "entry_fee": 2,
-     "size": 20,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990357,
-     "name": "NBA $2 50-50 (Early)",
-     "entry_fee": 2,
-     "size": 10,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990358,
-     "name": "NBA $2 50-50 (Early)",
-     "entry_fee": 2,
-     "size": 10,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990359,
-     "name": "NBA $2 50-50 (Early)",
-     "entry_fee": 2,
-     "size": 10,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990405,
-     "name": "NBA $2 20-Player (Early)",
-     "entry_fee": 2,
-     "size": 20,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       14.4
-      ],
-      [
-       2,
-       2,
-       10.8
-      ],
-      [
-       3,
-       3,
-       7.2
-      ],
-      [
-       4,
-       4,
-       3.6
-      ]
-     ]
-    },
-    {
-     "id": 198990406,
-     "name": "NBA $2 20-Player (Early)",
-     "entry_fee": 2,
-     "size": 20,
-     "entries": 0,
-     "prizes": 36.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       14.4
-      ],
-      [
-       2,
-       2,
-       10.8
-      ],
-      [
-       3,
-       3,
-       7.2
-      ],
-      [
-       4,
-       4,
-       3.6
-      ]
-     ]
-    },
-    {
-     "id": 198990407,
-     "name": "NBA $2 10-Player (Early)",
-     "entry_fee": 2,
-     "size": 10,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990408,
-     "name": "NBA $2 10-Player (Early)",
-     "entry_fee": 2,
-     "size": 10,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990409,
-     "name": "NBA $2 10-Player (Early)",
-     "entry_fee": 2,
-     "size": 10,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990410,
-     "name": "NBA $2 5-Player (Early)",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990411,
-     "name": "NBA $2 5-Player (Early)",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990412,
-     "name": "NBA $2 5-Player (Early)",
-     "entry_fee": 2,
-     "size": 5,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199027900,
-     "name": "NBA $2 3-Player (Early)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 199027901,
-     "name": "NBA $2 3-Player (Early)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 199027910,
-     "name": "NBA $2 3-Player (Early)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990360,
-     "name": "NBA $1 50-50 (Early)",
-     "entry_fee": 1,
-     "size": 20,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990361,
-     "name": "NBA $1 50-50 (Early)",
-     "entry_fee": 1,
-     "size": 20,
-     "entries": 0,
-     "prizes": 18.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990362,
-     "name": "NBA $1 50-50 (Early)",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990363,
-     "name": "NBA $1 50-50 (Early)",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990364,
-     "name": "NBA $1 50-50 (Early)",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990443,
-     "name": "NBA $1 Double Up (Early)",
-     "entry_fee": 1,
-     "size": 11,
-     "entries": 0,
-     "prizes": 10.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990416,
-     "name": "NBA $1 10-Player (Early)",
-     "entry_fee": 1,
-     "size": 10,
-     "entries": 0,
-     "prizes": 9.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199007239,
-     "name": "NBA $1 5-Player (Early)",
-     "entry_fee": 1,
-     "size": 5,
-     "entries": 0,
-     "prizes": 4.5,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990419,
-     "name": "NBA $1 3-Player (Early)",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 199025493,
-     "name": "NBA $1 3-Player (Early)",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 0,
-     "prizes": 2.7,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990421,
-     "name": "NBA $10,600 4-Player (Winner Takes All) (Early)",
-     "entry_fee": 10600,
-     "size": 4,
-     "entries": 0,
-     "prizes": 40000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990422,
-     "name": "NBA $10,600 4-Player (Winner Takes All) (Early)",
-     "entry_fee": 10600,
-     "size": 4,
-     "entries": 0,
-     "prizes": 40000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198990423,
-     "name": "NBA $10,600 4-Player (Winner Takes All) (Early)",
-     "entry_fee": 10600,
-     "size": 4,
-     "entries": 0,
-     "prizes": 40000.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 198995577,
-     "name": "NBA $3K Zone [$1K to 1st] (Early)",
-     "entry_fee": 5,
-     "size": 713,
-     "entries": 713,
-     "prizes": 3000.0,
-     "max_per_user": 21,
-     "payouts": [
-      [
-       1,
-       1,
-       1000.0
-      ],
-      [
-       2,
-       2,
-       300.0
-      ],
-      [
-       3,
-       3,
-       150.0
-      ],
-      [
-       4,
-       4,
-       100.0
-      ],
-      [
-       5,
-       5,
-       70.0
-      ],
-      [
-       6,
-       6,
-       50.0
-      ],
-      [
-       7,
-       8,
-       30.0
-      ],
-      [
-       9,
-       10,
-       25.0
-      ],
-      [
-       11,
-       15,
-       20.0
-      ],
-      [
-       16,
-       25,
-       15.0
-      ],
-      [
-       26,
-       50,
-       10.0
-      ],
-      [
-       51,
-       140,
-       8.0
-      ]
-     ],
-     "full": true
-    },
-    {
-     "id": 198995581,
-     "name": "NBA $1K Showtime [Single Entry] (Early)",
-     "entry_fee": 100,
-     "size": 11,
-     "entries": 11,
-     "prizes": 1000.0,
-     "max_per_user": 1,
-     "full": true
-    },
-    {
-     "id": 198990175,
-     "name": "NBA $25 Winner Take All [$110 to 1st] (Early)",
-     "entry_fee": 25,
-     "size": 5,
-     "entries": 5,
-     "prizes": 110.0,
-     "max_per_user": 1,
-     "full": true
-    },
-    {
-     "id": 198990458,
-     "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill] (Early)",
-     "entry_fee": 9,
-     "size": 3,
-     "entries": 3,
-     "prizes": 25.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       5,
-       5.0
-      ]
-     ],
-     "tickets": true,
-     "full": true
-    },
-    {
-     "id": 198990174,
-     "name": "NBA $1 Triple Up [Top 6 Win $3] (Early)",
-     "entry_fee": 1,
-     "size": 20,
-     "entries": 20,
-     "prizes": 18.0,
-     "max_per_user": 1,
-     "full": true
-    },
-    {
-     "id": 198990418,
-     "name": "NBA $1 3-Player (Early)",
-     "entry_fee": 1,
-     "size": 3,
-     "entries": 3,
-     "prizes": 2.7,
-     "max_per_user": 1,
-     "full": true
-    }
-   ],
-   "contests_at": "2026-12-20T16:24:42+00:00"
-  },
   {
    "draft_group_id": 158617,
    "start": "2026-12-20T23:00:00+00:00",
@@ -24660,7 +20506,7 @@
      "name": "NBA $150K Alley Oop [$50K to 1st]",
      "entry_fee": 555,
      "size": 300,
-     "entries": 70,
+     "entries": 131,
      "prizes": 150000.0,
      "max_per_user": 9,
      "payouts": [
@@ -24716,7 +20562,7 @@
      "name": "NBA $150K Fadeaway [$50K to 1st]",
      "entry_fee": 18,
      "size": 9803,
-     "entries": 2057,
+     "entries": 3937,
      "prizes": 150000.0,
      "max_per_user": 150,
      "payouts": [
@@ -24792,7 +20638,7 @@
      "name": "NBA $70K Zone [$20K to 1st]",
      "entry_fee": 5,
      "size": 16646,
-     "entries": 5563,
+     "entries": 8096,
      "prizes": 70000.0,
      "max_per_user": 150,
      "payouts": [
@@ -24884,11 +20730,128 @@
      ]
     },
     {
+     "id": 199047553,
+     "name": "NBA $20K Showtime [Single Entry]",
+     "entry_fee": 100,
+     "size": 222,
+     "entries": 93,
+     "prizes": 20000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       3000.0
+      ],
+      [
+       2,
+       2,
+       2000.0
+      ],
+      [
+       3,
+       3,
+       1500.0
+      ],
+      [
+       4,
+       4,
+       1000.0
+      ],
+      [
+       5,
+       5,
+       750.0
+      ],
+      [
+       6,
+       7,
+       600.0
+      ],
+      [
+       8,
+       10,
+       500.0
+      ],
+      [
+       11,
+       13,
+       400.0
+      ],
+      [
+       14,
+       18,
+       300.0
+      ],
+      [
+       19,
+       29,
+       250.0
+      ],
+      [
+       30,
+       47,
+       200.0
+      ]
+     ]
+    },
+    {
+     "id": 199047554,
+     "name": "NBA $5K Showtime [Single Entry]",
+     "entry_fee": 100,
+     "size": 55,
+     "entries": 24,
+     "prizes": 5000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       1100.0
+      ],
+      [
+       2,
+       2,
+       850.0
+      ],
+      [
+       3,
+       3,
+       700.0
+      ],
+      [
+       4,
+       4,
+       550.0
+      ],
+      [
+       5,
+       5,
+       400.0
+      ],
+      [
+       6,
+       6,
+       300.0
+      ],
+      [
+       7,
+       8,
+       250.0
+      ],
+      [
+       9,
+       11,
+       200.0
+      ]
+     ]
+    },
+    {
      "id": 199050222,
      "name": "NBA $30K Splash [3 Entry Max]",
      "entry_fee": 200,
      "size": 166,
-     "entries": 49,
+     "entries": 73,
      "prizes": 30000.0,
      "max_per_user": 3,
      "payouts": [
@@ -24949,7 +20912,7 @@
      "name": "NBA $20K Four Point Play [20 Entry Max]",
      "entry_fee": 4,
      "size": 5945,
-     "entries": 1730,
+     "entries": 2544,
      "prizes": 20000.0,
      "max_per_user": 20,
      "payouts": [
@@ -25056,128 +21019,11 @@
      ]
     },
     {
-     "id": 199047553,
-     "name": "NBA $20K Showtime [Single Entry]",
-     "entry_fee": 100,
-     "size": 222,
-     "entries": 58,
-     "prizes": 20000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       3000.0
-      ],
-      [
-       2,
-       2,
-       2000.0
-      ],
-      [
-       3,
-       3,
-       1500.0
-      ],
-      [
-       4,
-       4,
-       1000.0
-      ],
-      [
-       5,
-       5,
-       750.0
-      ],
-      [
-       6,
-       7,
-       600.0
-      ],
-      [
-       8,
-       10,
-       500.0
-      ],
-      [
-       11,
-       13,
-       400.0
-      ],
-      [
-       14,
-       18,
-       300.0
-      ],
-      [
-       19,
-       29,
-       250.0
-      ],
-      [
-       30,
-       47,
-       200.0
-      ]
-     ]
-    },
-    {
-     "id": 199047554,
-     "name": "NBA $5K Showtime [Single Entry]",
-     "entry_fee": 100,
-     "size": 55,
-     "entries": 14,
-     "prizes": 5000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       1100.0
-      ],
-      [
-       2,
-       2,
-       850.0
-      ],
-      [
-       3,
-       3,
-       700.0
-      ],
-      [
-       4,
-       4,
-       550.0
-      ],
-      [
-       5,
-       5,
-       400.0
-      ],
-      [
-       6,
-       6,
-       300.0
-      ],
-      [
-       7,
-       8,
-       250.0
-      ],
-      [
-       9,
-       11,
-       200.0
-      ]
-     ]
-    },
-    {
      "id": 199047550,
      "name": "NBA $25K mini-MAX [150 Entry Max]",
      "entry_fee": 0.5,
      "size": 59453,
-     "entries": 16371,
+     "entries": 22058,
      "prizes": 25000.0,
      "max_per_user": 150,
      "payouts": [
@@ -25331,7 +21177,7 @@
      "name": "NBA Single Entry $25 Double Up",
      "entry_fee": 25,
      "size": 91,
-     "entries": 47,
+     "entries": 64,
      "prizes": 2000.0,
      "max_per_user": 1
     },
@@ -25340,7 +21186,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 229,
-     "entries": 92,
+     "entries": 145,
      "prizes": 1000.0,
      "max_per_user": 6,
      "payouts": [
@@ -25356,7 +21202,7 @@
      "name": "NBA Single Entry $10 Double Up",
      "entry_fee": 10,
      "size": 229,
-     "entries": 90,
+     "entries": 122,
      "prizes": 2000.0,
      "max_per_user": 1,
      "payouts": [
@@ -25372,7 +21218,16 @@
      "name": "NBA Single Entry $50 Double Up",
      "entry_fee": 50,
      "size": 45,
-     "entries": 23,
+     "entries": 34,
+     "prizes": 2000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060877,
+     "name": "NBA Single Entry $100 Double Up",
+     "entry_fee": 100,
+     "size": 22,
+     "entries": 2,
      "prizes": 2000.0,
      "max_per_user": 1
     },
@@ -25381,7 +21236,7 @@
      "name": "NBA Single Entry $100 Double Up",
      "entry_fee": 100,
      "size": 22,
-     "entries": 13,
+     "entries": 21,
      "prizes": 2000.0,
      "max_per_user": 1
     },
@@ -25390,7 +21245,7 @@
      "name": "NBA $20K Hall of Famer [$10K to 1st]",
      "entry_fee": 2120,
      "size": 10,
-     "entries": 4,
+     "entries": 5,
      "prizes": 20000.0,
      "max_per_user": 1
     },
@@ -25399,7 +21254,7 @@
      "name": "NBA Satellite to $2830 FBWC MEGAQualifier",
      "entry_fee": 47,
      "size": 70,
-     "entries": 10,
+     "entries": 18,
      "prizes": 2830.0,
      "max_per_user": 2,
      "payouts": [
@@ -25416,7 +21271,7 @@
      "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (Dec)",
      "entry_fee": 250,
      "size": 11,
-     "entries": 6,
+     "entries": 10,
      "prizes": 2500.0,
      "max_per_user": 1,
      "payouts": [
@@ -25433,7 +21288,7 @@
      "name": "NBA $100K NBA Pocket Cup mini-MAX Qualifier #63 [150 Entry Max]",
      "entry_fee": 0.25,
      "size": 5017,
-     "entries": 1752,
+     "entries": 2767,
      "prizes": 1055.0,
      "max_per_user": 150,
      "payouts": [
@@ -25508,7 +21363,7 @@
      "name": "NBA $30K Thunderdome [Must Fill]",
      "entry_fee": 5300,
      "size": 6,
-     "entries": 1,
+     "entries": 2,
      "prizes": 30000.0,
      "max_per_user": 1
     },
@@ -25517,7 +21372,7 @@
      "name": "NBA $20K Thunderdome [Must Fill]",
      "entry_fee": 5300,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 20000.0,
      "max_per_user": 1
     },
@@ -25535,7 +21390,7 @@
      "name": "NBA $10K Mid Range Jumper [Single Entry]",
      "entry_fee": 40,
      "size": 291,
-     "entries": 76,
+     "entries": 122,
      "prizes": 10000.0,
      "max_per_user": 1,
      "payouts": [
@@ -25602,163 +21457,11 @@
      ]
     },
     {
-     "id": 199047559,
-     "name": "NBA $6K High Five [Single Entry]",
-     "entry_fee": 5,
-     "size": 1426,
-     "entries": 345,
-     "prizes": 6000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       600.0
-      ],
-      [
-       2,
-       2,
-       300.0
-      ],
-      [
-       3,
-       3,
-       200.0
-      ],
-      [
-       4,
-       4,
-       150.0
-      ],
-      [
-       5,
-       5,
-       100.0
-      ],
-      [
-       6,
-       7,
-       75.0
-      ],
-      [
-       8,
-       10,
-       60.0
-      ],
-      [
-       11,
-       13,
-       55.0
-      ],
-      [
-       14,
-       16,
-       50.0
-      ],
-      [
-       17,
-       19,
-       45.0
-      ],
-      [
-       20,
-       25,
-       40.0
-      ],
-      [
-       26,
-       30,
-       35.0
-      ],
-      [
-       31,
-       35,
-       30.0
-      ],
-      [
-       36,
-       45,
-       25.0
-      ],
-      [
-       46,
-       70,
-       20.0
-      ],
-      [
-       71,
-       121,
-       15.0
-      ],
-      [
-       122,
-       300,
-       10.0
-      ]
-     ]
-    },
-    {
-     "id": 199050224,
-     "name": "NBA $8K Rotation Player [$2K to 1st]",
-     "entry_fee": 66,
-     "size": 137,
-     "entries": 59,
-     "prizes": 8000.0,
-     "max_per_user": 4,
-     "payouts": [
-      [
-       1,
-       1,
-       2000.0
-      ],
-      [
-       2,
-       2,
-       1000.0
-      ],
-      [
-       3,
-       3,
-       750.0
-      ],
-      [
-       4,
-       4,
-       500.0
-      ],
-      [
-       5,
-       5,
-       400.0
-      ],
-      [
-       6,
-       7,
-       300.0
-      ],
-      [
-       8,
-       10,
-       200.0
-      ],
-      [
-       11,
-       17,
-       150.0
-      ],
-      [
-       18,
-       28,
-       100.0
-      ]
-     ]
-    },
-    {
      "id": 199047558,
      "name": "NBA $8K Pick and Roll [Single Entry]",
      "entry_fee": 12,
      "size": 784,
-     "entries": 200,
+     "entries": 291,
      "prizes": 8000.0,
      "max_per_user": 1,
      "payouts": [
@@ -25849,7 +21552,7 @@
      "name": "NBA $10K And-One",
      "entry_fee": 1,
      "size": 11890,
-     "entries": 3620,
+     "entries": 5159,
      "prizes": 10000.0,
      "max_per_user": 20,
      "payouts": [
@@ -25971,11 +21674,67 @@
      ]
     },
     {
+     "id": 199050224,
+     "name": "NBA $8K Rotation Player [$2K to 1st]",
+     "entry_fee": 66,
+     "size": 137,
+     "entries": 88,
+     "prizes": 8000.0,
+     "max_per_user": 4,
+     "payouts": [
+      [
+       1,
+       1,
+       2000.0
+      ],
+      [
+       2,
+       2,
+       1000.0
+      ],
+      [
+       3,
+       3,
+       750.0
+      ],
+      [
+       4,
+       4,
+       500.0
+      ],
+      [
+       5,
+       5,
+       400.0
+      ],
+      [
+       6,
+       7,
+       300.0
+      ],
+      [
+       8,
+       10,
+       200.0
+      ],
+      [
+       11,
+       17,
+       150.0
+      ],
+      [
+       18,
+       28,
+       100.0
+      ]
+     ]
+    },
+    {
      "id": 199047548,
      "name": "NBA $8.5K mini-MAX [150 Entry Max]",
      "entry_fee": 2,
      "size": 5053,
-     "entries": 1577,
+     "entries": 1965,
      "prizes": 8500.0,
      "max_per_user": 150,
      "payouts": [
@@ -26072,11 +21831,107 @@
      ]
     },
     {
+     "id": 199047559,
+     "name": "NBA $6K High Five [Single Entry]",
+     "entry_fee": 5,
+     "size": 1426,
+     "entries": 483,
+     "prizes": 6000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       600.0
+      ],
+      [
+       2,
+       2,
+       300.0
+      ],
+      [
+       3,
+       3,
+       200.0
+      ],
+      [
+       4,
+       4,
+       150.0
+      ],
+      [
+       5,
+       5,
+       100.0
+      ],
+      [
+       6,
+       7,
+       75.0
+      ],
+      [
+       8,
+       10,
+       60.0
+      ],
+      [
+       11,
+       13,
+       55.0
+      ],
+      [
+       14,
+       16,
+       50.0
+      ],
+      [
+       17,
+       19,
+       45.0
+      ],
+      [
+       20,
+       25,
+       40.0
+      ],
+      [
+       26,
+       30,
+       35.0
+      ],
+      [
+       31,
+       35,
+       30.0
+      ],
+      [
+       36,
+       45,
+       25.0
+      ],
+      [
+       46,
+       70,
+       20.0
+      ],
+      [
+       71,
+       121,
+       15.0
+      ],
+      [
+       122,
+       300,
+       10.0
+      ]
+     ]
+    },
+    {
      "id": 199047556,
      "name": "NBA $5K Euro Step [4 Entry Max]",
      "entry_fee": 40,
      "size": 145,
-     "entries": 37,
+     "entries": 66,
      "prizes": 5000.0,
      "max_per_user": 4,
      "payouts": [
@@ -26133,20 +21988,11 @@
      ]
     },
     {
-     "id": 199047551,
-     "name": "NBA $4K Swish [Single Entry]",
-     "entry_fee": 400,
-     "size": 11,
-     "entries": 10,
-     "prizes": 4000.0,
-     "max_per_user": 1
-    },
-    {
      "id": 199047552,
      "name": "NBA $4.8K Money Ball [Single Entry]",
      "entry_fee": 333,
      "size": 16,
-     "entries": 11,
+     "entries": 14,
      "prizes": 4800.0,
      "max_per_user": 1
     },
@@ -26155,7 +22001,7 @@
      "name": "NBA $3K Hot Shot [3 Entry Max]",
      "entry_fee": 3,
      "size": 1189,
-     "entries": 309,
+     "entries": 433,
      "prizes": 3000.0,
      "max_per_user": 3,
      "payouts": [
@@ -26241,7 +22087,7 @@
      "name": "NBA $2K Buzzer Beater [3 Entry Max]",
      "entry_fee": 20,
      "size": 117,
-     "entries": 38,
+     "entries": 60,
      "prizes": 2000.0,
      "max_per_user": 3,
      "payouts": [
@@ -26307,7 +22153,7 @@
      "name": "NBA $2.5K Quarter Jukebox [Just $0.25!]",
      "entry_fee": 0.25,
      "size": 11890,
-     "entries": 3558,
+     "entries": 4777,
      "prizes": 2500.0,
      "max_per_user": 20,
      "payouts": [
@@ -26404,11 +22250,57 @@
      ]
     },
     {
+     "id": 199047557,
+     "name": "NBA $1K Fast Break [Single Entry]",
+     "entry_fee": 27,
+     "size": 43,
+     "entries": 27,
+     "prizes": 1000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       200.0
+      ],
+      [
+       2,
+       2,
+       165.0
+      ],
+      [
+       3,
+       3,
+       130.0
+      ],
+      [
+       4,
+       4,
+       105.0
+      ],
+      [
+       5,
+       6,
+       80.0
+      ],
+      [
+       7,
+       8,
+       65.0
+      ],
+      [
+       9,
+       10,
+       55.0
+      ]
+     ]
+    },
+    {
      "id": 199047560,
      "name": "NBA $1K Elbow Shot [Single Entry] ",
      "entry_fee": 2,
      "size": 594,
-     "entries": 187,
+     "entries": 253,
      "prizes": 1000.0,
      "max_per_user": 1,
      "payouts": [
@@ -26470,82 +22362,11 @@
      ]
     },
     {
-     "id": 199047557,
-     "name": "NBA $1K Fast Break [Single Entry]",
-     "entry_fee": 27,
-     "size": 43,
-     "entries": 14,
-     "prizes": 1000.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       200.0
-      ],
-      [
-       2,
-       2,
-       165.0
-      ],
-      [
-       3,
-       3,
-       130.0
-      ],
-      [
-       4,
-       4,
-       105.0
-      ],
-      [
-       5,
-       6,
-       80.0
-      ],
-      [
-       7,
-       8,
-       65.0
-      ],
-      [
-       9,
-       10,
-       55.0
-      ]
-     ]
-    },
-    {
-     "id": 199047568,
-     "name": "NBA $2 Double Up",
-     "entry_fee": 2,
-     "size": 574,
-     "entries": 297,
-     "prizes": 1000.0,
-     "max_per_user": 17,
-     "payouts": [
-      [
-       1,
-       250,
-       4.0
-      ]
-     ]
-    },
-    {
-     "id": 199047564,
-     "name": "NBA $50 Double Up",
-     "entry_fee": 50,
-     "size": 22,
-     "entries": 12,
-     "prizes": 1000.0,
-     "max_per_user": 1
-    },
-    {
      "id": 199047545,
      "name": "NBA $1K Ankle Breaker [Single Entry]",
      "entry_fee": 50,
      "size": 22,
-     "entries": 9,
+     "entries": 13,
      "prizes": 1000.0,
      "max_per_user": 1,
      "payouts": [
@@ -26577,11 +22398,36 @@
      ]
     },
     {
+     "id": 199047568,
+     "name": "NBA $2 Double Up",
+     "entry_fee": 2,
+     "size": 574,
+     "entries": 442,
+     "prizes": 1000.0,
+     "max_per_user": 17,
+     "payouts": [
+      [
+       1,
+       250,
+       4.0
+      ]
+     ]
+    },
+    {
+     "id": 199047564,
+     "name": "NBA $50 Double Up",
+     "entry_fee": 50,
+     "size": 22,
+     "entries": 18,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
      "id": 199047561,
      "name": "NBA $1K Daily Dollar [Single Entry]",
      "entry_fee": 1,
      "size": 1189,
-     "entries": 377,
+     "entries": 512,
      "prizes": 1000.0,
      "max_per_user": 1,
      "payouts": [
@@ -26677,7 +22523,7 @@
      "name": "NBA $4K All-Star (Must Fill)",
      "entry_fee": 1060,
      "size": 4,
-     "entries": 1,
+     "entries": 2,
      "prizes": 4000.0,
      "max_per_user": 1
     },
@@ -26695,16 +22541,178 @@
      "name": "NBA $100 Winner Take All [$460 to 1st] (Must Fill)",
      "entry_fee": 100,
      "size": 5,
-     "entries": 0,
+     "entries": 2,
      "prizes": 460.0,
      "max_per_user": 1
+    },
+    {
+     "id": 199027298,
+     "name": "NBA $250 Dime Time [Just $0.10!]",
+     "entry_fee": 0.1,
+     "size": 2972,
+     "entries": 2344,
+     "prizes": 250.0,
+     "max_per_user": 20,
+     "payouts": [
+      [
+       1,
+       1,
+       25.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ],
+      [
+       3,
+       3,
+       8.0
+      ],
+      [
+       4,
+       4,
+       5.0
+      ],
+      [
+       5,
+       5,
+       4.0
+      ],
+      [
+       6,
+       6,
+       3.0
+      ],
+      [
+       7,
+       8,
+       2.0
+      ],
+      [
+       9,
+       10,
+       1.5
+      ],
+      [
+       11,
+       13,
+       1.0
+      ],
+      [
+       14,
+       23,
+       0.75
+      ],
+      [
+       24,
+       48,
+       0.5
+      ],
+      [
+       49,
+       113,
+       0.4
+      ],
+      [
+       114,
+       283,
+       0.3
+      ],
+      [
+       284,
+       698,
+       0.2
+      ]
+     ]
+    },
+    {
+     "id": 199027297,
+     "name": "NBA $250 Dime Time [Just $0.10!]",
+     "entry_fee": 0.1,
+     "size": 2972,
+     "entries": 2378,
+     "prizes": 250.0,
+     "max_per_user": 20,
+     "payouts": [
+      [
+       1,
+       1,
+       25.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ],
+      [
+       3,
+       3,
+       8.0
+      ],
+      [
+       4,
+       4,
+       5.0
+      ],
+      [
+       5,
+       5,
+       4.0
+      ],
+      [
+       6,
+       6,
+       3.0
+      ],
+      [
+       7,
+       8,
+       2.0
+      ],
+      [
+       9,
+       10,
+       1.5
+      ],
+      [
+       11,
+       13,
+       1.0
+      ],
+      [
+       14,
+       23,
+       0.75
+      ],
+      [
+       24,
+       48,
+       0.5
+      ],
+      [
+       49,
+       113,
+       0.4
+      ],
+      [
+       114,
+       283,
+       0.3
+      ],
+      [
+       284,
+       698,
+       0.2
+      ]
+     ]
     },
     {
      "id": 199027706,
      "name": "NBA Satellite to NBA $888 MEGA 8's Special (Jan)",
      "entry_fee": 90,
      "size": 11,
-     "entries": 4,
+     "entries": 6,
      "prizes": 888.0,
      "max_per_user": 1,
      "payouts": [
@@ -26721,7 +22729,7 @@
      "name": "NBA Satellite to NBA $888 MEGA 8's Special (Jan)",
      "entry_fee": 140,
      "size": 7,
-     "entries": 2,
+     "entries": 3,
      "prizes": 888.0,
      "max_per_user": 1,
      "payouts": [
@@ -26823,7 +22831,7 @@
      "name": "NBA Satellite to NHL 2-23 $555 Barn Bash [Must Fill]",
      "entry_fee": 201,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -26840,7 +22848,7 @@
      "name": "FINAL STRETCH: NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [10x]",
      "entry_fee": 3,
      "size": 99,
-     "entries": 0,
+     "entries": 16,
      "prizes": 250.0,
      "max_per_user": 2,
      "payouts": [
@@ -26857,7 +22865,7 @@
      "name": "FINAL STRETCH: NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [4x]",
      "entry_fee": 5,
      "size": 23,
-     "entries": 1,
+     "entries": 10,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -26868,168 +22876,6 @@
       ]
      ],
      "tickets": true
-    },
-    {
-     "id": 199027297,
-     "name": "NBA $250 Dime Time [Just $0.10!]",
-     "entry_fee": 0.1,
-     "size": 2972,
-     "entries": 1799,
-     "prizes": 250.0,
-     "max_per_user": 20,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ],
-      [
-       3,
-       3,
-       8.0
-      ],
-      [
-       4,
-       4,
-       5.0
-      ],
-      [
-       5,
-       5,
-       4.0
-      ],
-      [
-       6,
-       6,
-       3.0
-      ],
-      [
-       7,
-       8,
-       2.0
-      ],
-      [
-       9,
-       10,
-       1.5
-      ],
-      [
-       11,
-       13,
-       1.0
-      ],
-      [
-       14,
-       23,
-       0.75
-      ],
-      [
-       24,
-       48,
-       0.5
-      ],
-      [
-       49,
-       113,
-       0.4
-      ],
-      [
-       114,
-       283,
-       0.3
-      ],
-      [
-       284,
-       698,
-       0.2
-      ]
-     ]
-    },
-    {
-     "id": 199027298,
-     "name": "NBA $250 Dime Time [Just $0.10!]",
-     "entry_fee": 0.1,
-     "size": 2972,
-     "entries": 1837,
-     "prizes": 250.0,
-     "max_per_user": 20,
-     "payouts": [
-      [
-       1,
-       1,
-       25.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ],
-      [
-       3,
-       3,
-       8.0
-      ],
-      [
-       4,
-       4,
-       5.0
-      ],
-      [
-       5,
-       5,
-       4.0
-      ],
-      [
-       6,
-       6,
-       3.0
-      ],
-      [
-       7,
-       8,
-       2.0
-      ],
-      [
-       9,
-       10,
-       1.5
-      ],
-      [
-       11,
-       13,
-       1.0
-      ],
-      [
-       14,
-       23,
-       0.75
-      ],
-      [
-       24,
-       48,
-       0.5
-      ],
-      [
-       49,
-       113,
-       0.4
-      ],
-      [
-       114,
-       283,
-       0.3
-      ],
-      [
-       284,
-       698,
-       0.2
-      ]
-     ]
     },
     {
      "id": 199027697,
@@ -27087,7 +22933,7 @@
      "name": "NBA Satellite to 1-21 $25 PGA Season Tee Off [Must Fill]",
      "entry_fee": 9,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -27155,7 +23001,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 151,
+     "entries": 176,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -27168,11 +23014,11 @@
      "tickets": true
     },
     {
-     "id": 199027709,
+     "id": 199062062,
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
      "entry_fee": 1,
      "size": 29,
-     "entries": 21,
+     "entries": 1,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -27189,7 +23035,7 @@
      "name": "NBA SUPERSatellite to NHL 2-19 $5 Poke Check [2x]",
      "entry_fee": 1,
      "size": 11,
-     "entries": 3,
+     "entries": 4,
      "prizes": 10.0,
      "max_per_user": 1,
      "payouts": [
@@ -27206,7 +23052,7 @@
      "name": "NBA Satellite to NHL 2-19 $5 Poke Check",
      "entry_fee": 0.1,
      "size": 59,
-     "entries": 18,
+     "entries": 21,
      "prizes": 5.0,
      "max_per_user": 1,
      "payouts": [
@@ -27240,7 +23086,7 @@
      "name": "FINAL STRETCH: NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [2x]",
      "entry_fee": 0.1,
      "size": 594,
-     "entries": 56,
+     "entries": 110,
      "prizes": 50.0,
      "max_per_user": 17,
      "payouts": [
@@ -27257,7 +23103,7 @@
      "name": "FINAL STRETCH: NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [2x]",
      "entry_fee": 2,
      "size": 29,
-     "entries": 1,
+     "entries": 6,
      "prizes": 50.0,
      "max_per_user": 1,
      "payouts": [
@@ -27274,7 +23120,7 @@
      "name": "FINAL STRETCH: NBA SUPERSatellite to NBA $25 Holiday BBall Special (12-25) [2x]",
      "entry_fee": 3,
      "size": 19,
-     "entries": 0,
+     "entries": 5,
      "prizes": 50.0,
      "max_per_user": 1,
      "payouts": [
@@ -27291,7 +23137,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 22,
+     "entries": 55,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -27308,7 +23154,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 118,
+     "entries": 145,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -27325,7 +23171,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.5,
      "size": 59,
-     "entries": 2,
+     "entries": 11,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -27342,7 +23188,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.5,
      "size": 59,
-     "entries": 19,
+     "entries": 27,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -27359,7 +23205,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 1,
      "size": 29,
-     "entries": 1,
+     "entries": 8,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -27376,7 +23222,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 2,
      "size": 14,
-     "entries": 1,
+     "entries": 7,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -27393,7 +23239,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 2,
      "size": 14,
-     "entries": 1,
+     "entries": 5,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -27410,7 +23256,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25)",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 9,
+     "entries": 24,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -27427,7 +23273,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 84,
+     "entries": 97,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -27444,7 +23290,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 38,
+     "entries": 43,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -27461,7 +23307,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire",
      "entry_fee": 1,
      "size": 29,
-     "entries": 13,
+     "entries": 19,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -27478,7 +23324,7 @@
      "name": "NBA Satellite to 1-21 $25 PGA Season Tee Off",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 28,
+     "entries": 36,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -27495,7 +23341,7 @@
      "name": "NBA $1 Hundo [Single Entry]",
      "entry_fee": 1,
      "size": 100,
-     "entries": 21,
+     "entries": 34,
      "prizes": 90.0,
      "max_per_user": 1,
      "payouts": [
@@ -27551,7 +23397,7 @@
      "name": "NBA $2 Contest",
      "entry_fee": 2,
      "size": 118,
-     "entries": 33,
+     "entries": 52,
      "prizes": 200.0,
      "max_per_user": 3,
      "payouts": [
@@ -27627,7 +23473,7 @@
      "name": "NBA $1 Contest",
      "entry_fee": 1,
      "size": 59,
-     "entries": 9,
+     "entries": 15,
      "prizes": 50.0,
      "max_per_user": 1,
      "payouts": [
@@ -27678,7 +23524,7 @@
      "name": "NBA $0.25 Contest",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 89,
+     "entries": 123,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -27747,7 +23593,7 @@
      "name": "NBA $50 Winner Take All [$500 to 1st]",
      "entry_fee": 50,
      "size": 11,
-     "entries": 6,
+     "entries": 10,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -27756,7 +23602,7 @@
      "name": "NBA $20 Winner Take All [$175 to 1st]",
      "entry_fee": 20,
      "size": 10,
-     "entries": 4,
+     "entries": 7,
      "prizes": 175.0,
      "max_per_user": 1
     },
@@ -27765,7 +23611,7 @@
      "name": "NBA $5 Winner Take All [$100 to 1st]",
      "entry_fee": 5,
      "size": 23,
-     "entries": 11,
+     "entries": 16,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -27781,7 +23627,7 @@
      "name": "NBA $5 Winner Take All [$100 to 1st]",
      "entry_fee": 5,
      "size": 23,
-     "entries": 11,
+     "entries": 17,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -27797,7 +23643,7 @@
      "name": "NBA $3 Winner Take All [$100 to 1st]",
      "entry_fee": 3,
      "size": 39,
-     "entries": 14,
+     "entries": 17,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -27813,7 +23659,7 @@
      "name": "NBA $2 Winner Take All [$120 to 1st]",
      "entry_fee": 2,
      "size": 71,
-     "entries": 25,
+     "entries": 29,
      "prizes": 120.0,
      "max_per_user": 2,
      "payouts": [
@@ -27829,7 +23675,7 @@
      "name": "NBA $2 Winner Take All [$120 to 1st]",
      "entry_fee": 2,
      "size": 71,
-     "entries": 25,
+     "entries": 29,
      "prizes": 120.0,
      "max_per_user": 2,
      "payouts": [
@@ -27845,7 +23691,7 @@
      "name": "NBA $1 Winner Take All [$100 to 1st]",
      "entry_fee": 1,
      "size": 118,
-     "entries": 53,
+     "entries": 71,
      "prizes": 100.0,
      "max_per_user": 3,
      "payouts": [
@@ -27861,7 +23707,7 @@
      "name": "NBA $1 Winner Take All [$100 to 1st]",
      "entry_fee": 1,
      "size": 118,
-     "entries": 50,
+     "entries": 65,
      "prizes": 100.0,
      "max_per_user": 3,
      "payouts": [
@@ -27877,7 +23723,7 @@
      "name": "NBA $1 Winner Take All [$100 to 1st]",
      "entry_fee": 1,
      "size": 118,
-     "entries": 48,
+     "entries": 65,
      "prizes": 100.0,
      "max_per_user": 3,
      "payouts": [
@@ -27893,7 +23739,7 @@
      "name": "NBA $1 Winner Take All [$100 to 1st]",
      "entry_fee": 1,
      "size": 118,
-     "entries": 49,
+     "entries": 65,
      "prizes": 100.0,
      "max_per_user": 3,
      "payouts": [
@@ -27909,7 +23755,7 @@
      "name": "NBA $0.25 Winner Take All [$50 to 1st]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 170,
+     "entries": 204,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -27925,7 +23771,7 @@
      "name": "NBA $0.25 Winner Take All [$50 to 1st]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 165,
+     "entries": 197,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -27941,7 +23787,7 @@
      "name": "NBA $0.25 Winner Take All [$50 to 1st]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 155,
+     "entries": 187,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -27957,7 +23803,7 @@
      "name": "NBA $0.25 Winner Take All [$50 to 1st]",
      "entry_fee": 0.25,
      "size": 237,
-     "entries": 148,
+     "entries": 180,
      "prizes": 50.0,
      "max_per_user": 7,
      "payouts": [
@@ -27973,7 +23819,7 @@
      "name": "NBA 10x Booster [Top 3 Win $100]",
      "entry_fee": 10,
      "size": 35,
-     "entries": 12,
+     "entries": 19,
      "prizes": 300.0,
      "max_per_user": 1,
      "payouts": [
@@ -27989,7 +23835,7 @@
      "name": "NBA 10x Booster [Top 3 Win $100]",
      "entry_fee": 10,
      "size": 35,
-     "entries": 10,
+     "entries": 14,
      "prizes": 300.0,
      "max_per_user": 1,
      "payouts": [
@@ -28005,7 +23851,7 @@
      "name": "NBA 10x Booster [Top 3 Win $50]",
      "entry_fee": 5,
      "size": 35,
-     "entries": 15,
+     "entries": 21,
      "prizes": 150.0,
      "max_per_user": 1,
      "payouts": [
@@ -28021,7 +23867,7 @@
      "name": "NBA 10x Booster [Top 3 Win $50]",
      "entry_fee": 5,
      "size": 35,
-     "entries": 7,
+     "entries": 12,
      "prizes": 150.0,
      "max_per_user": 1,
      "payouts": [
@@ -28037,7 +23883,7 @@
      "name": "NBA 10x Booster [Top 3 Win $50]",
      "entry_fee": 5,
      "size": 35,
-     "entries": 9,
+     "entries": 14,
      "prizes": 150.0,
      "max_per_user": 1,
      "payouts": [
@@ -28053,7 +23899,7 @@
      "name": "NBA 10x Booster [Top 3 Win $20]",
      "entry_fee": 2,
      "size": 35,
-     "entries": 10,
+     "entries": 14,
      "prizes": 60.0,
      "max_per_user": 1,
      "payouts": [
@@ -28069,7 +23915,7 @@
      "name": "NBA 10x Booster [Top 3 Win $20]",
      "entry_fee": 2,
      "size": 35,
-     "entries": 8,
+     "entries": 11,
      "prizes": 60.0,
      "max_per_user": 1,
      "payouts": [
@@ -28085,7 +23931,7 @@
      "name": "NBA $10 Quintuple Up [Top 5 Win $50]",
      "entry_fee": 10,
      "size": 28,
-     "entries": 8,
+     "entries": 12,
      "prizes": 250.0,
      "max_per_user": 1,
      "payouts": [
@@ -28101,7 +23947,7 @@
      "name": "NBA $5 Quintuple Up [Top 5 Win $25]",
      "entry_fee": 5,
      "size": 28,
-     "entries": 6,
+     "entries": 9,
      "prizes": 125.0,
      "max_per_user": 1,
      "payouts": [
@@ -28117,7 +23963,7 @@
      "name": "NBA $5 Quintuple Up [Top 5 Win $25]",
      "entry_fee": 5,
      "size": 28,
-     "entries": 9,
+     "entries": 12,
      "prizes": 125.0,
      "max_per_user": 1,
      "payouts": [
@@ -28133,7 +23979,7 @@
      "name": "NBA $5 Quintuple Up [Top 5 Win $25]",
      "entry_fee": 5,
      "size": 28,
-     "entries": 8,
+     "entries": 11,
      "prizes": 125.0,
      "max_per_user": 1,
      "payouts": [
@@ -28149,7 +23995,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 12,
+     "entries": 20,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28165,7 +24011,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 8,
+     "entries": 14,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28181,7 +24027,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 8,
+     "entries": 13,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28197,7 +24043,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 8,
+     "entries": 10,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28213,7 +24059,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 9,
+     "entries": 11,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28229,7 +24075,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5]",
      "entry_fee": 1,
      "size": 28,
-     "entries": 10,
+     "entries": 12,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -28263,7 +24109,7 @@
      "name": "NBA $25 Triple Up [Top 6 Win $75]",
      "entry_fee": 25,
      "size": 20,
-     "entries": 9,
+     "entries": 12,
      "prizes": 450.0,
      "max_per_user": 1
     },
@@ -28272,7 +24118,7 @@
      "name": "NBA $25 Triple Up [Top 6 Win $75]",
      "entry_fee": 25,
      "size": 20,
-     "entries": 10,
+     "entries": 13,
      "prizes": 450.0,
      "max_per_user": 1
     },
@@ -28281,7 +24127,7 @@
      "name": "NBA $10 Triple Up [Top 6 Win $30]",
      "entry_fee": 10,
      "size": 20,
-     "entries": 9,
+     "entries": 12,
      "prizes": 180.0,
      "max_per_user": 1
     },
@@ -28290,7 +24136,7 @@
      "name": "NBA $10 Triple Up [Top 6 Win $30]",
      "entry_fee": 10,
      "size": 20,
-     "entries": 8,
+     "entries": 12,
      "prizes": 180.0,
      "max_per_user": 1
     },
@@ -28299,7 +24145,7 @@
      "name": "NBA $5 Triple Up [Top 9 Win $15]",
      "entry_fee": 5,
      "size": 31,
-     "entries": 14,
+     "entries": 21,
      "prizes": 135.0,
      "max_per_user": 1
     },
@@ -28308,7 +24154,7 @@
      "name": "NBA $5 Triple Up [Top 9 Win $15]",
      "entry_fee": 5,
      "size": 31,
-     "entries": 10,
+     "entries": 16,
      "prizes": 135.0,
      "max_per_user": 1
     },
@@ -28317,7 +24163,7 @@
      "name": "NBA $5 Triple Up [Top 9 Win $15]",
      "entry_fee": 5,
      "size": 31,
-     "entries": 10,
+     "entries": 15,
      "prizes": 135.0,
      "max_per_user": 1
     },
@@ -28326,7 +24172,7 @@
      "name": "NBA $5 Triple Up [Top 9 Win $15]",
      "entry_fee": 5,
      "size": 31,
-     "entries": 9,
+     "entries": 13,
      "prizes": 135.0,
      "max_per_user": 1
     },
@@ -28335,7 +24181,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15]",
      "entry_fee": 5,
      "size": 20,
-     "entries": 8,
+     "entries": 10,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -28344,7 +24190,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15]",
      "entry_fee": 5,
      "size": 20,
-     "entries": 8,
+     "entries": 10,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -28353,7 +24199,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15]",
      "entry_fee": 5,
      "size": 20,
-     "entries": 8,
+     "entries": 10,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -28362,7 +24208,7 @@
      "name": "NBA $1 Triple Up [Top 18 Win $3]",
      "entry_fee": 1,
      "size": 62,
-     "entries": 16,
+     "entries": 22,
      "prizes": 54.0,
      "max_per_user": 1
     },
@@ -28371,7 +24217,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 12,
+     "entries": 16,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -28380,7 +24226,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 8,
+     "entries": 12,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -28389,7 +24235,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 10,
+     "entries": 14,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -28398,7 +24244,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 8,
+     "entries": 11,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -28407,7 +24253,7 @@
      "name": "NBA $1 Triple Up [Top 9 Win $3]",
      "entry_fee": 1,
      "size": 31,
-     "entries": 13,
+     "entries": 16,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -28425,7 +24271,7 @@
      "name": "NBA $250 Double Up",
      "entry_fee": 250,
      "size": 11,
-     "entries": 4,
+     "entries": 8,
      "prizes": 2500.0,
      "max_per_user": 1
     },
@@ -28434,7 +24280,7 @@
      "name": "NBA $100 Double Up",
      "entry_fee": 100,
      "size": 11,
-     "entries": 4,
+     "entries": 8,
      "prizes": 1000.0,
      "max_per_user": 1
     },
@@ -28443,7 +24289,7 @@
      "name": "NBA $50 Double Up",
      "entry_fee": 50,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -28452,7 +24298,7 @@
      "name": "NBA $50 Double Up",
      "entry_fee": 50,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -28461,7 +24307,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 22,
-     "entries": 10,
+     "entries": 16,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -28470,7 +24316,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 22,
-     "entries": 9,
+     "entries": 15,
      "prizes": 500.0,
      "max_per_user": 1
     },
@@ -28479,8 +24325,62 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 22,
-     "entries": 9,
+     "entries": 15,
      "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061998,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 0,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061997,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 0,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060948,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 1,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060947,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 1,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060840,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 2,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060838,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 2,
+     "prizes": 250.0,
      "max_per_user": 1
     },
     {
@@ -28488,7 +24388,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -28497,7 +24397,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -28506,7 +24406,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -28515,7 +24415,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -28524,7 +24424,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -28533,7 +24433,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -28542,7 +24442,7 @@
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
-     "entries": 4,
+     "entries": 9,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -28551,7 +24451,7 @@
      "name": "NBA $10 Double Up",
      "entry_fee": 10,
      "size": 23,
-     "entries": 8,
+     "entries": 15,
      "prizes": 200.0,
      "max_per_user": 1
     },
@@ -28560,7 +24460,7 @@
      "name": "NBA $10 Double Up",
      "entry_fee": 10,
      "size": 23,
-     "entries": 8,
+     "entries": 15,
      "prizes": 200.0,
      "max_per_user": 1
     },
@@ -28569,7 +24469,7 @@
      "name": "NBA $10 Double Up",
      "entry_fee": 10,
      "size": 23,
-     "entries": 7,
+     "entries": 14,
      "prizes": 200.0,
      "max_per_user": 1
     },
@@ -28578,7 +24478,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 62,
-     "entries": 28,
+     "entries": 42,
      "prizes": 270.0,
      "max_per_user": 1
     },
@@ -28587,7 +24487,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 62,
-     "entries": 22,
+     "entries": 36,
      "prizes": 270.0,
      "max_per_user": 1
     },
@@ -28596,8 +24496,26 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 62,
-     "entries": 19,
+     "entries": 33,
      "prizes": 270.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060946,
+     "name": "NBA $5 Double Up",
+     "entry_fee": 5,
+     "size": 23,
+     "entries": 2,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060941,
+     "name": "NBA $5 Double Up",
+     "entry_fee": 5,
+     "size": 23,
+     "entries": 2,
+     "prizes": 100.0,
      "max_per_user": 1
     },
     {
@@ -28605,7 +24523,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 11,
+     "entries": 19,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -28614,7 +24532,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 8,
+     "entries": 16,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -28623,7 +24541,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 9,
+     "entries": 17,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -28632,7 +24550,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 8,
+     "entries": 16,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -28641,7 +24559,7 @@
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 9,
+     "entries": 17,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -28650,7 +24568,7 @@
      "name": "NBA $3 Double Up",
      "entry_fee": 3,
      "size": 62,
-     "entries": 17,
+     "entries": 27,
      "prizes": 162.0,
      "max_per_user": 1
     },
@@ -28659,7 +24577,7 @@
      "name": "NBA $3 Double Up",
      "entry_fee": 3,
      "size": 23,
-     "entries": 7,
+     "entries": 11,
      "prizes": 60.0,
      "max_per_user": 1
     },
@@ -28668,7 +24586,7 @@
      "name": "NBA $3 Double Up",
      "entry_fee": 3,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 60.0,
      "max_per_user": 1
     },
@@ -28677,7 +24595,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 124,
-     "entries": 51,
+     "entries": 75,
      "prizes": 108.0,
      "max_per_user": 1,
      "payouts": [
@@ -28693,7 +24611,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 62,
-     "entries": 27,
+     "entries": 40,
      "prizes": 54.0,
      "max_per_user": 1
     },
@@ -28702,7 +24620,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 62,
-     "entries": 18,
+     "entries": 29,
      "prizes": 54.0,
      "max_per_user": 1
     },
@@ -28711,8 +24629,62 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 62,
-     "entries": 18,
+     "entries": 26,
      "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061068,
+     "name": "NBA $1 Double Up",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 1,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060950,
+     "name": "NBA $1 Double Up",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 1,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060945,
+     "name": "NBA $1 Double Up",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 1,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060943,
+     "name": "NBA $1 Double Up",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 1,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060942,
+     "name": "NBA $1 Double Up",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 1,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060256,
+     "name": "NBA $1 Double Up",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 3,
+     "prizes": 20.0,
      "max_per_user": 1
     },
     {
@@ -28720,7 +24692,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 14,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28729,7 +24701,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 14,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28738,7 +24710,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 14,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28747,7 +24719,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28756,7 +24728,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28765,7 +24737,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28774,7 +24746,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28783,7 +24755,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28792,7 +24764,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28801,7 +24773,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 8,
+     "entries": 12,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28810,7 +24782,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28819,7 +24791,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28828,7 +24800,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28837,7 +24809,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28846,7 +24818,7 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 13,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -28855,16 +24827,56 @@
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 14,
      "prizes": 20.0,
      "max_per_user": 1
+    },
+    {
+     "id": 199060254,
+     "name": "NBA FREE 200-Player",
+     "entry_fee": 0,
+     "size": 200,
+     "entries": 16,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null
+    },
+    {
+     "id": 199061092,
+     "name": "NBA FREE 100-Player",
+     "entry_fee": 0,
+     "size": 100,
+     "entries": 5,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null
+    },
+    {
+     "id": 199061870,
+     "name": "NBA FREE 50-Player",
+     "entry_fee": 0,
+     "size": 50,
+     "entries": 2,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null
     },
     {
      "id": 199055639,
      "name": "NBA FREE 30-Player",
      "entry_fee": 0,
      "size": 30,
-     "entries": 8,
+     "entries": 14,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null
+    },
+    {
+     "id": 199062150,
+     "name": "NBA FREE 25-Player",
+     "entry_fee": 0,
+     "size": 25,
+     "entries": 1,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -28874,7 +24886,7 @@
      "name": "NBA FREE 25-Player",
      "entry_fee": 0,
      "size": 25,
-     "entries": 3,
+     "entries": 4,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -28884,7 +24896,7 @@
      "name": "NBA FREE 20-Player",
      "entry_fee": 0,
      "size": 20,
-     "entries": 10,
+     "entries": 12,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -28894,7 +24906,7 @@
      "name": "NBA FREE 17-Player",
      "entry_fee": 0,
      "size": 17,
-     "entries": 3,
+     "entries": 5,
      "prizes": 0,
      "max_per_user": 1
     },
@@ -28903,7 +24915,7 @@
      "name": "NBA FREE 16-Player",
      "entry_fee": 0,
      "size": 16,
-     "entries": 3,
+     "entries": 4,
      "prizes": 0,
      "max_per_user": 1
     },
@@ -28912,7 +24924,7 @@
      "name": "NBA FREE 11-Player",
      "entry_fee": 0,
      "size": 11,
-     "entries": 8,
+     "entries": 10,
      "prizes": 0,
      "max_per_user": 1
     },
@@ -28921,43 +24933,7 @@
      "name": "NBA FREE 10-Player",
      "entry_fee": 0,
      "size": 10,
-     "entries": 2,
-     "prizes": 0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199054591,
-     "name": "NBA FREE 10-Player",
-     "entry_fee": 0,
-     "size": 10,
-     "entries": 9,
-     "prizes": 0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199058381,
-     "name": "NBA FREE 8-Player",
-     "entry_fee": 0,
-     "size": 8,
      "entries": 4,
-     "prizes": 0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199055634,
-     "name": "NBA FREE 7-Player",
-     "entry_fee": 0,
-     "size": 7,
-     "entries": 5,
-     "prizes": 0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199059278,
-     "name": "NBA FREE 4-Player",
-     "entry_fee": 0,
-     "size": 4,
-     "entries": 2,
      "prizes": 0,
      "max_per_user": 1
     },
@@ -29015,6 +24991,15 @@
      "max_per_user": 1
     },
     {
+     "id": 199027552,
+     "name": "NBA $2,120 5-Player",
+     "entry_fee": 2120,
+     "size": 5,
+     "entries": 1,
+     "prizes": 10000.0,
+     "max_per_user": 1
+    },
+    {
      "id": 199027550,
      "name": "NBA $2,120 3-Player",
      "entry_fee": 2120,
@@ -29069,6 +25054,15 @@
      "max_per_user": 1
     },
     {
+     "id": 199027493,
+     "name": "NBA $162 5-Player",
+     "entry_fee": 162,
+     "size": 5,
+     "entries": 2,
+     "prizes": 750.0,
+     "max_per_user": 1
+    },
+    {
      "id": 199027494,
      "name": "NBA $162 3-Player",
      "entry_fee": 162,
@@ -29084,6 +25078,15 @@
      "size": 3,
      "entries": 1,
      "prizes": 450.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027427,
+     "name": "NBA $109 5-Player",
+     "entry_fee": 109,
+     "size": 5,
+     "entries": 2,
+     "prizes": 500.0,
      "max_per_user": 1
     },
     {
@@ -29114,6 +25117,60 @@
      "max_per_user": 1
     },
     {
+     "id": 199027577,
+     "name": "NBA $50 Double Up",
+     "entry_fee": 50,
+     "size": 22,
+     "entries": 3,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060420,
+     "name": "NBA $50 Double Up",
+     "entry_fee": 50,
+     "size": 22,
+     "entries": 2,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027572,
+     "name": "NBA $50 Double Up",
+     "entry_fee": 50,
+     "size": 11,
+     "entries": 3,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060416,
+     "name": "NBA $50 Double Up",
+     "entry_fee": 50,
+     "size": 11,
+     "entries": 2,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027449,
+     "name": "NBA $50 5-Player",
+     "entry_fee": 50,
+     "size": 5,
+     "entries": 2,
+     "prizes": 225.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027450,
+     "name": "NBA $50 5-Player",
+     "entry_fee": 50,
+     "size": 5,
+     "entries": 2,
+     "prizes": 225.0,
+     "max_per_user": 1
+    },
+    {
      "id": 199027447,
      "name": "NBA $50 3-Player",
      "entry_fee": 50,
@@ -29132,12 +25189,66 @@
      "max_per_user": 1
     },
     {
-     "id": 199060057,
-     "name": "NBA $50 3-Player (Winner Takes All)",
-     "entry_fee": 50,
-     "size": 3,
-     "entries": 1,
-     "prizes": 135.0,
+     "id": 199027576,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 22,
+     "entries": 3,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060419,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 22,
+     "entries": 2,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027571,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 3,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060415,
+     "name": "NBA $25 Double Up",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 2,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027424,
+     "name": "NBA $20 5-Player",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 2,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027425,
+     "name": "NBA $20 5-Player",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 2,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027426,
+     "name": "NBA $20 5-Player",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 2,
+     "prizes": 90.0,
      "max_per_user": 1
     },
     {
@@ -29145,7 +25256,7 @@
      "name": "NBA $20 5-Player (Winner Takes All)",
      "entry_fee": 20,
      "size": 5,
-     "entries": 3,
+     "entries": 4,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -29181,8 +25292,53 @@
      "name": "NBA $20 3-Player",
      "entry_fee": 20,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027570,
+     "name": "NBA $10 Double Up",
+     "entry_fee": 10,
+     "size": 11,
+     "entries": 3,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060414,
+     "name": "NBA $10 Double Up",
+     "entry_fee": 10,
+     "size": 11,
+     "entries": 2,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027421,
+     "name": "NBA $10 5-Player",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 2,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027422,
+     "name": "NBA $10 5-Player",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 2,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027423,
+     "name": "NBA $10 5-Player",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 2,
+     "prizes": 45.0,
      "max_per_user": 1
     },
     {
@@ -29213,6 +25369,60 @@
      "max_per_user": 1
     },
     {
+     "id": 199027573,
+     "name": "NBA $5 Double Up",
+     "entry_fee": 5,
+     "size": 11,
+     "entries": 3,
+     "prizes": 50.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060417,
+     "name": "NBA $5 Double Up",
+     "entry_fee": 5,
+     "size": 11,
+     "entries": 2,
+     "prizes": 50.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027418,
+     "name": "NBA $5 5-Player",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 2,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027419,
+     "name": "NBA $5 5-Player",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 2,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027420,
+     "name": "NBA $5 5-Player",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 2,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061090,
+     "name": "NBA $5 5-Player (Winner Takes All)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 2,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
      "id": 199027400,
      "name": "NBA $5 3-Player",
      "entry_fee": 5,
@@ -29235,8 +25445,17 @@
      "name": "NBA $5 3-Player",
      "entry_fee": 5,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027574,
+     "name": "NBA $3 Double Up",
+     "entry_fee": 3,
+     "size": 11,
+     "entries": 1,
+     "prizes": 30.0,
      "max_per_user": 1
     },
     {
@@ -29249,11 +25468,29 @@
      "max_per_user": 1
     },
     {
+     "id": 199060170,
+     "name": "NBA $2 7-Player (Winner Takes All)",
+     "entry_fee": 2,
+     "size": 7,
+     "entries": 2,
+     "prizes": 12.6,
+     "max_per_user": 1
+    },
+    {
      "id": 199059105,
      "name": "NBA $2 5-Player (Top 2 Win)",
      "entry_fee": 2,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061100,
+     "name": "NBA $2 5-Player (Winner Takes All) x3",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 2,
      "prizes": 9.0,
      "max_per_user": 1
     },
@@ -29262,8 +25499,44 @@
      "name": "NBA $2 3-Player",
      "entry_fee": 2,
      "size": 3,
+     "entries": 2,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027397,
+     "name": "NBA $2 3-Player",
+     "entry_fee": 2,
+     "size": 3,
      "entries": 1,
      "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199050977,
+     "name": "NBA $2 3-Player",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199059099,
+     "name": "NBA $2 3-Player",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027575,
+     "name": "NBA $1 Double Up",
+     "entry_fee": 1,
+     "size": 11,
+     "entries": 1,
+     "prizes": 10.0,
      "max_per_user": 1
     },
     {
@@ -29280,7 +25553,7 @@
      "name": "NBA $1 25-Player (Winner Takes All)",
      "entry_fee": 1,
      "size": 25,
-     "entries": 3,
+     "entries": 6,
      "prizes": 22.5,
      "max_per_user": 1,
      "payouts": [
@@ -29292,11 +25565,92 @@
      ]
     },
     {
+     "id": 199062081,
+     "name": "NBA $1 15-Player (Winner Takes All)",
+     "entry_fee": 1,
+     "size": 15,
+     "entries": 2,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027428,
+     "name": "NBA $1 10-Player",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 2,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027429,
+     "name": "NBA $1 10-Player",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 2,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027430,
+     "name": "NBA $1 10-Player",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 2,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199062095,
+     "name": "NBA $1 10-Player (Winner Takes All)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 2,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060164,
+     "name": "NBA $1 7-Player (Top 3 Win)",
+     "entry_fee": 1,
+     "size": 7,
+     "entries": 3,
+     "prizes": 6.3,
+     "max_per_user": 1
+    },
+    {
      "id": 199027412,
      "name": "NBA $1 5-Player",
      "entry_fee": 1,
      "size": 5,
-     "entries": 1,
+     "entries": 3,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027413,
+     "name": "NBA $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 2,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027414,
+     "name": "NBA $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 2,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199059161,
+     "name": "NBA $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 2,
      "prizes": 4.5,
      "max_per_user": 1
     },
@@ -29305,12 +25659,21 @@
      "name": "NBA $1 4-Player (Top 2 Win)",
      "entry_fee": 1,
      "size": 4,
-     "entries": 1,
+     "entries": 2,
      "prizes": 3.6,
      "max_per_user": 1
     },
     {
      "id": 199027392,
+     "name": "NBA $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 2,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199027393,
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -29323,12 +25686,39 @@
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 2.7,
      "max_per_user": 1
     },
     {
      "id": 199059098,
+     "name": "NBA $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 2,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199059158,
+     "name": "NBA $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199059160,
+     "name": "NBA $1 3-Player",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060198,
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -29341,7 +25731,7 @@
      "name": "NBA $3 10-Player (Winner Takes All) x2",
      "entry_fee": 3,
      "size": 10,
-     "entries": 4,
+     "entries": 6,
      "prizes": 27.0,
      "max_per_user": 1
     },
@@ -29350,16 +25740,16 @@
      "name": "NBA $3 15-Player (Winner Takes All)",
      "entry_fee": 3,
      "size": 15,
-     "entries": 2,
+     "entries": 4,
      "prizes": 40.5,
      "max_per_user": 1
     },
     {
-     "id": 199059114,
-     "name": "NBA $3 3-Player (Winner Takes All)",
+     "id": 199061091,
+     "name": "NBA $3 3-Player (Winner Takes All) x3",
      "entry_fee": 3,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 8.1,
      "max_per_user": 1
     },
@@ -29377,6 +25767,15 @@
      "name": "NBA $3 5-Player (Top 2 Win)",
      "entry_fee": 3,
      "size": 5,
+     "entries": 3,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061095,
+     "name": "NBA $3 5-Player (Winner Takes All) x3",
+     "entry_fee": 3,
+     "size": 5,
      "entries": 2,
      "prizes": 13.5,
      "max_per_user": 1
@@ -29386,7 +25785,7 @@
      "name": "NBA $3 7-Player (Top 3 Win)",
      "entry_fee": 3,
      "size": 7,
-     "entries": 2,
+     "entries": 3,
      "prizes": 18.9,
      "max_per_user": 1
     },
@@ -30062,7 +26461,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027552,
+     "id": 199027553,
      "name": "NBA $2,120 5-Player",
      "entry_fee": 2120,
      "size": 5,
@@ -30071,7 +26470,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027553,
+     "id": 199060908,
      "name": "NBA $2,120 5-Player",
      "entry_fee": 2120,
      "size": 5,
@@ -30143,7 +26542,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027493,
+     "id": 199060807,
      "name": "NBA $162 5-Player",
      "entry_fee": 162,
      "size": 5,
@@ -30197,7 +26596,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027427,
+     "id": 199060804,
      "name": "NBA $109 5-Player",
      "entry_fee": 109,
      "size": 5,
@@ -30269,7 +26668,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027577,
+     "id": 199060467,
      "name": "NBA $50 Double Up",
      "entry_fee": 50,
      "size": 22,
@@ -30278,7 +26677,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027572,
+     "id": 199060464,
      "name": "NBA $50 Double Up",
      "entry_fee": 50,
      "size": 11,
@@ -30296,7 +26695,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027449,
+     "id": 199060805,
      "name": "NBA $50 5-Player",
      "entry_fee": 50,
      "size": 5,
@@ -30305,7 +26704,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027450,
+     "id": 199060806,
      "name": "NBA $50 5-Player",
      "entry_fee": 50,
      "size": 5,
@@ -30332,7 +26731,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027576,
+     "id": 199060466,
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 22,
@@ -30341,7 +26740,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027571,
+     "id": 199060463,
      "name": "NBA $25 Double Up",
      "entry_fee": 25,
      "size": 11,
@@ -30426,7 +26825,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027424,
+     "id": 199060801,
      "name": "NBA $20 5-Player",
      "entry_fee": 20,
      "size": 5,
@@ -30435,7 +26834,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027425,
+     "id": 199060802,
      "name": "NBA $20 5-Player",
      "entry_fee": 20,
      "size": 5,
@@ -30444,7 +26843,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027426,
+     "id": 199060803,
      "name": "NBA $20 5-Player",
      "entry_fee": 20,
      "size": 5,
@@ -30516,7 +26915,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027570,
+     "id": 199060462,
      "name": "NBA $10 Double Up",
      "entry_fee": 10,
      "size": 11,
@@ -30574,7 +26973,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027421,
+     "id": 199060798,
      "name": "NBA $10 5-Player",
      "entry_fee": 10,
      "size": 5,
@@ -30583,7 +26982,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027422,
+     "id": 199060799,
      "name": "NBA $10 5-Player",
      "entry_fee": 10,
      "size": 5,
@@ -30592,7 +26991,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027423,
+     "id": 199060800,
      "name": "NBA $10 5-Player",
      "entry_fee": 10,
      "size": 5,
@@ -30682,7 +27081,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027573,
+     "id": 199060465,
      "name": "NBA $5 Double Up",
      "entry_fee": 5,
      "size": 11,
@@ -30749,7 +27148,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027418,
+     "id": 199060795,
      "name": "NBA $5 5-Player",
      "entry_fee": 5,
      "size": 5,
@@ -30758,7 +27157,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027419,
+     "id": 199060796,
      "name": "NBA $5 5-Player",
      "entry_fee": 5,
      "size": 5,
@@ -30767,7 +27166,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027420,
+     "id": 199060797,
      "name": "NBA $5 5-Player",
      "entry_fee": 5,
      "size": 5,
@@ -30803,7 +27202,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027574,
+     "id": 199060418,
      "name": "NBA $3 Double Up",
      "entry_fee": 3,
      "size": 11,
@@ -31054,7 +27453,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027397,
+     "id": 199061087,
      "name": "NBA $2 3-Player",
      "entry_fee": 2,
      "size": 3,
@@ -31063,7 +27462,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199050977,
+     "id": 199061088,
      "name": "NBA $2 3-Player",
      "entry_fee": 2,
      "size": 3,
@@ -31072,7 +27471,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199059099,
+     "id": 199061089,
      "name": "NBA $2 3-Player",
      "entry_fee": 2,
      "size": 3,
@@ -31162,7 +27561,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027575,
+     "id": 199060207,
      "name": "NBA $1 Double Up",
      "entry_fee": 1,
      "size": 11,
@@ -31326,7 +27725,7 @@
      ]
     },
     {
-     "id": 199027428,
+     "id": 199060204,
      "name": "NBA $1 10-Player",
      "entry_fee": 1,
      "size": 10,
@@ -31335,7 +27734,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027429,
+     "id": 199060205,
      "name": "NBA $1 10-Player",
      "entry_fee": 1,
      "size": 10,
@@ -31344,7 +27743,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027430,
+     "id": 199060206,
      "name": "NBA $1 10-Player",
      "entry_fee": 1,
      "size": 10,
@@ -31353,7 +27752,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027413,
+     "id": 199060201,
      "name": "NBA $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -31362,7 +27761,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027414,
+     "id": 199060202,
      "name": "NBA $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -31371,7 +27770,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199059161,
+     "id": 199060203,
      "name": "NBA $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -31380,7 +27779,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199027393,
+     "id": 199060199,
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -31389,7 +27788,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199059158,
+     "id": 199060200,
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -31398,7 +27797,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199059160,
+     "id": 199061346,
      "name": "NBA $1 3-Player",
      "entry_fee": 1,
      "size": 3,
@@ -31432,6 +27831,94 @@
      "entries": 0,
      "prizes": 40000.0,
      "max_per_user": 1
+    },
+    {
+     "id": 199047551,
+     "name": "NBA $4K Swish [Single Entry]",
+     "entry_fee": 400,
+     "size": 11,
+     "entries": 11,
+     "prizes": 4000.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 199027709,
+     "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire",
+     "entry_fee": 1,
+     "size": 29,
+     "entries": 29,
+     "prizes": 25.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       25.0
+      ]
+     ],
+     "tickets": true,
+     "full": true
+    },
+    {
+     "id": 199054591,
+     "name": "NBA FREE 10-Player",
+     "entry_fee": 0,
+     "size": 10,
+     "entries": 10,
+     "prizes": 0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 199058381,
+     "name": "NBA FREE 8-Player",
+     "entry_fee": 0,
+     "size": 8,
+     "entries": 8,
+     "prizes": 0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 199055634,
+     "name": "NBA FREE 7-Player",
+     "entry_fee": 0,
+     "size": 7,
+     "entries": 7,
+     "prizes": 0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 199059278,
+     "name": "NBA FREE 4-Player",
+     "entry_fee": 0,
+     "size": 4,
+     "entries": 4,
+     "prizes": 0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 199060057,
+     "name": "NBA $50 3-Player (Winner Takes All)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 3,
+     "prizes": 135.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 199059114,
+     "name": "NBA $3 3-Player (Winner Takes All)",
+     "entry_fee": 3,
+     "size": 3,
+     "entries": 3,
+     "prizes": 8.1,
+     "max_per_user": 1,
+     "full": true
     },
     {
      "id": 199027582,
@@ -31558,7 +28045,7 @@
      "full": true
     }
    ],
-   "contests_at": "2026-12-21T14:24:47+00:00"
+   "contests_at": "2026-12-21T16:23:50+00:00"
   },
   {
    "draft_group_id": 158634,
@@ -32553,7 +29040,7 @@
      "name": "NBA $6K Pull Up Jumper [$2K to 1st] (Turbo)",
      "entry_fee": 10,
      "size": 705,
-     "entries": 220,
+     "entries": 309,
      "prizes": 6000.0,
      "max_per_user": 21,
      "payouts": [
@@ -32634,7 +29121,7 @@
      "name": "NBA $1K And-One [20 Entry Max] (Turbo)",
      "entry_fee": 1,
      "size": 1189,
-     "entries": 323,
+     "entries": 528,
      "prizes": 1000.0,
      "max_per_user": 20,
      "payouts": [
@@ -32730,7 +29217,7 @@
      "name": "NBA $540 Showtime [Single Entry, Top 2 Win] (Turbo)",
      "entry_fee": 100,
      "size": 6,
-     "entries": 3,
+     "entries": 4,
      "prizes": 540.0,
      "max_per_user": 1
     },
@@ -32919,7 +29406,7 @@
      "name": "NBA $200 Pick and Roll [Single Entry] (Turbo)",
      "entry_fee": 12,
      "size": 19,
-     "entries": 5,
+     "entries": 10,
      "prizes": 200.0,
      "max_per_user": 1
     },
@@ -32928,7 +29415,7 @@
      "name": "NBA $200 High Five [Single Entry] (Turbo)",
      "entry_fee": 5,
      "size": 47,
-     "entries": 8,
+     "entries": 16,
      "prizes": 200.0,
      "max_per_user": 1,
      "payouts": [
@@ -32969,7 +29456,7 @@
      "name": "NBA $25 Winner Take All [$110 to 1st] (Turbo)",
      "entry_fee": 25,
      "size": 5,
-     "entries": 2,
+     "entries": 3,
      "prizes": 110.0,
      "max_per_user": 1
     },
@@ -32987,7 +29474,7 @@
      "name": "NBA $285 Triple Threat [Single Entry] (Turbo)",
      "entry_fee": 33,
      "size": 10,
-     "entries": 2,
+     "entries": 3,
      "prizes": 285.0,
      "max_per_user": 1
     },
@@ -32996,7 +29483,7 @@
      "name": "NBA $50 Winner Take All [$220 to 1st] (Turbo)",
      "entry_fee": 50,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 220.0,
      "max_per_user": 1
     },
@@ -33005,7 +29492,7 @@
      "name": "NBA $400 Quarter Jukebox [Just $0.25!] (Turbo)",
      "entry_fee": 0.25,
      "size": 1902,
-     "entries": 612,
+     "entries": 865,
      "prizes": 400.0,
      "max_per_user": 20,
      "payouts": [
@@ -33163,7 +29650,7 @@
      "name": "NBA $10 Double Up (Turbo)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 3,
+     "entries": 4,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -33172,7 +29659,7 @@
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 5,
+     "entries": 9,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -33181,8 +29668,62 @@
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 4,
+     "entries": 7,
      "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028574,
+     "name": "NBA $2 3-Player (Turbo)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028604,
+     "name": "NBA $1 Double Up (Turbo)",
+     "entry_fee": 1,
+     "size": 11,
+     "entries": 1,
+     "prizes": 10.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028577,
+     "name": "NBA $1 10-Player (Turbo)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028578,
+     "name": "NBA $1 5-Player (Turbo)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 1,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028579,
+     "name": "NBA $1 3-Player (Turbo)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028580,
+     "name": "NBA $1 3-Player (Turbo)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
      "max_per_user": 1
     },
     {
@@ -34173,15 +30714,6 @@
      "max_per_user": 1
     },
     {
-     "id": 199028574,
-     "name": "NBA $2 3-Player (Turbo)",
-     "entry_fee": 2,
-     "size": 3,
-     "entries": 0,
-     "prizes": 5.4,
-     "max_per_user": 1
-    },
-    {
      "id": 199028575,
      "name": "NBA $2 3-Player (Turbo)",
      "entry_fee": 2,
@@ -34192,6 +30724,15 @@
     },
     {
      "id": 199028576,
+     "name": "NBA $2 3-Player (Turbo)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199062064,
      "name": "NBA $2 3-Player (Turbo)",
      "entry_fee": 2,
      "size": 3,
@@ -34245,7 +30786,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028604,
+     "id": 199060169,
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 11,
@@ -34254,7 +30795,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028577,
+     "id": 199060165,
      "name": "NBA $1 10-Player (Turbo)",
      "entry_fee": 1,
      "size": 10,
@@ -34263,7 +30804,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028578,
+     "id": 199060166,
      "name": "NBA $1 5-Player (Turbo)",
      "entry_fee": 1,
      "size": 5,
@@ -34272,7 +30813,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028579,
+     "id": 199060167,
      "name": "NBA $1 3-Player (Turbo)",
      "entry_fee": 1,
      "size": 3,
@@ -34281,7 +30822,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028580,
+     "id": 199060168,
      "name": "NBA $1 3-Player (Turbo)",
      "entry_fee": 1,
      "size": 3,
@@ -34317,7 +30858,7 @@
      "max_per_user": 1
     }
    ],
-   "contests_at": "2026-12-21T14:24:47+00:00"
+   "contests_at": "2026-12-21T16:23:50+00:00"
   },
   {
    "draft_group_id": 158635,
@@ -35802,7 +32343,7 @@
      "name": "NBA $6K Pull Up Jumper [$2K to 1st] (Turbo)",
      "entry_fee": 10,
      "size": 705,
-     "entries": 210,
+     "entries": 266,
      "prizes": 6000.0,
      "max_per_user": 21,
      "payouts": [
@@ -35883,7 +32424,7 @@
      "name": "NBA $1K And-One [20 Entry Max] (Turbo)",
      "entry_fee": 1,
      "size": 1189,
-     "entries": 390,
+     "entries": 583,
      "prizes": 1000.0,
      "max_per_user": 20,
      "payouts": [
@@ -35979,7 +32520,7 @@
      "name": "NBA $540 Showtime [Single Entry, Top 2 Win] (Turbo)",
      "entry_fee": 100,
      "size": 6,
-     "entries": 2,
+     "entries": 3,
      "prizes": 540.0,
      "max_per_user": 1
     },
@@ -36164,11 +32705,20 @@
      "tickets": true
     },
     {
+     "id": 199047590,
+     "name": "NBA $200 Pick and Roll [Single Entry] (Turbo)",
+     "entry_fee": 12,
+     "size": 19,
+     "entries": 8,
+     "prizes": 200.0,
+     "max_per_user": 1
+    },
+    {
      "id": 199047591,
      "name": "NBA $200 High Five [Single Entry] (Turbo)",
      "entry_fee": 5,
      "size": 47,
-     "entries": 12,
+     "entries": 20,
      "prizes": 200.0,
      "max_per_user": 1,
      "payouts": [
@@ -36205,20 +32755,11 @@
      ]
     },
     {
-     "id": 199047590,
-     "name": "NBA $200 Pick and Roll [Single Entry] (Turbo)",
-     "entry_fee": 12,
-     "size": 19,
-     "entries": 3,
-     "prizes": 200.0,
-     "max_per_user": 1
-    },
-    {
      "id": 199027932,
      "name": "NBA $25 Winner Take All [$110 to 1st] (Turbo)",
      "entry_fee": 25,
      "size": 5,
-     "entries": 2,
+     "entries": 3,
      "prizes": 110.0,
      "max_per_user": 1
     },
@@ -36236,7 +32777,7 @@
      "name": "NBA $50 Winner Take All [$220 to 1st] (Turbo)",
      "entry_fee": 50,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 220.0,
      "max_per_user": 1
     },
@@ -36245,7 +32786,7 @@
      "name": "NBA $300 Quarter Jukebox [Just $0.25!]  (Turbo)",
      "entry_fee": 0.25,
      "size": 1426,
-     "entries": 608,
+     "entries": 855,
      "prizes": 300.0,
      "max_per_user": 20,
      "payouts": [
@@ -36389,7 +32930,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Turbo)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 12,
+     "entries": 45,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -36406,7 +32947,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Turbo)",
      "entry_fee": 0.5,
      "size": 59,
-     "entries": 4,
+     "entries": 8,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -36423,7 +32964,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Turbo)",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 7,
+     "entries": 14,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -36449,7 +32990,7 @@
      "name": "NBA $10 Double Up (Turbo)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 3,
+     "entries": 5,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -36458,7 +32999,7 @@
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 10,
+     "entries": 13,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -36467,7 +33008,7 @@
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 11,
+     "entries": 13,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -36592,12 +33133,30 @@
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 11,
+     "entries": 2,
+     "prizes": 10.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060082,
+     "name": "NBA $1 Double Up (Turbo)",
+     "entry_fee": 1,
+     "size": 11,
      "entries": 1,
      "prizes": 10.0,
      "max_per_user": 1
     },
     {
      "id": 199028710,
+     "name": "NBA $1 10-Player (Turbo)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 2,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060079,
      "name": "NBA $1 10-Player (Turbo)",
      "entry_fee": 1,
      "size": 10,
@@ -36610,12 +33169,30 @@
      "name": "NBA $1 5-Player (Turbo)",
      "entry_fee": 1,
      "size": 5,
+     "entries": 2,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060080,
+     "name": "NBA $1 5-Player (Turbo)",
+     "entry_fee": 1,
+     "size": 5,
      "entries": 1,
      "prizes": 4.5,
      "max_per_user": 1
     },
     {
-     "id": 199028712,
+     "id": 199028713,
+     "name": "NBA $1 3-Player (Turbo)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199060081,
      "name": "NBA $1 3-Player (Turbo)",
      "entry_fee": 1,
      "size": 3,
@@ -37666,7 +34243,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199060082,
+     "id": 199060178,
      "name": "NBA $1 Double Up (Turbo)",
      "entry_fee": 1,
      "size": 11,
@@ -37675,7 +34252,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199060079,
+     "id": 199060174,
      "name": "NBA $1 10-Player (Turbo)",
      "entry_fee": 1,
      "size": 10,
@@ -37684,7 +34261,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199060080,
+     "id": 199060175,
      "name": "NBA $1 5-Player (Turbo)",
      "entry_fee": 1,
      "size": 5,
@@ -37693,7 +34270,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028713,
+     "id": 199060176,
      "name": "NBA $1 3-Player (Turbo)",
      "entry_fee": 1,
      "size": 3,
@@ -37702,7 +34279,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199060081,
+     "id": 199060177,
      "name": "NBA $1 3-Player (Turbo)",
      "entry_fee": 1,
      "size": 3,
@@ -37738,6 +34315,16 @@
      "max_per_user": 1
     },
     {
+     "id": 199028712,
+     "name": "NBA $1 3-Player (Turbo)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 3,
+     "prizes": 2.7,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
      "id": 199028741,
      "name": "NBA $267 Winner Take All [$1K to 1st] (Must Fill) (Turbo)",
      "entry_fee": 267,
@@ -37748,7 +34335,7 @@
      "full": true
     }
    ],
-   "contests_at": "2026-12-21T14:24:47+00:00"
+   "contests_at": "2026-12-21T16:23:50+00:00"
   },
   {
    "draft_group_id": 158636,
@@ -38757,7 +35344,7 @@
      "name": "NBA $50K Fadeaway [$10K to 1st] (Night)",
      "entry_fee": 18,
      "size": 3267,
-     "entries": 147,
+     "entries": 511,
      "prizes": 50000.0,
      "max_per_user": 98,
      "payouts": [
@@ -38858,7 +35445,7 @@
      "name": "NBA $15K Zone [$5K to 1st] (Night)",
      "entry_fee": 5,
      "size": 3567,
-     "entries": 540,
+     "entries": 1075,
      "prizes": 15000.0,
      "max_per_user": 107,
      "payouts": [
@@ -38954,7 +35541,7 @@
      "name": "NBA $4K And-One (Night)",
      "entry_fee": 1,
      "size": 4756,
-     "entries": 648,
+     "entries": 995,
      "prizes": 4000.0,
      "max_per_user": 20,
      "payouts": [
@@ -39060,7 +35647,7 @@
      "name": "NBA $6K Windmill [$2K to 1st] (Night)",
      "entry_fee": 180,
      "size": 37,
-     "entries": 5,
+     "entries": 9,
      "prizes": 6000.0,
      "max_per_user": 1,
      "payouts": [
@@ -39106,7 +35693,7 @@
      "name": "NBA $3K mini-MAX [150 Entry Max] (Night)",
      "entry_fee": 0.5,
      "size": 7134,
-     "entries": 1711,
+     "entries": 2510,
      "prizes": 3000.0,
      "max_per_user": 150,
      "payouts": [
@@ -39202,7 +35789,7 @@
      "name": "NBA $1.35K 3-Ball [Single Entry] (Night)",
      "entry_fee": 300,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 1350.0,
      "max_per_user": 1
     },
@@ -39211,16 +35798,72 @@
      "name": "NBA $1.35K Showtime [Single Entry] (Night)",
      "entry_fee": 100,
      "size": 15,
-     "entries": 3,
+     "entries": 4,
      "prizes": 1350.0,
      "max_per_user": 1
+    },
+    {
+     "id": 199047599,
+     "name": "NBA $750 Four Point Play (Night)",
+     "entry_fee": 4,
+     "size": 222,
+     "entries": 39,
+     "prizes": 750.0,
+     "max_per_user": 6,
+     "payouts": [
+      [
+       1,
+       1,
+       75.0
+      ],
+      [
+       2,
+       2,
+       50.0
+      ],
+      [
+       3,
+       3,
+       40.0
+      ],
+      [
+       4,
+       5,
+       30.0
+      ],
+      [
+       6,
+       8,
+       25.0
+      ],
+      [
+       9,
+       12,
+       20.0
+      ],
+      [
+       13,
+       16,
+       15.0
+      ],
+      [
+       17,
+       27,
+       10.0
+      ],
+      [
+       28,
+       52,
+       8.0
+      ]
+     ]
     },
     {
      "id": 199047605,
      "name": "NBA $1K High Five [Single Entry] (Night)",
      "entry_fee": 5,
      "size": 237,
-     "entries": 41,
+     "entries": 67,
      "prizes": 1000.0,
      "max_per_user": 1,
      "payouts": [
@@ -39277,67 +35920,11 @@
      ]
     },
     {
-     "id": 199047599,
-     "name": "NBA $750 Four Point Play (Night)",
-     "entry_fee": 4,
-     "size": 222,
-     "entries": 20,
-     "prizes": 750.0,
-     "max_per_user": 6,
-     "payouts": [
-      [
-       1,
-       1,
-       75.0
-      ],
-      [
-       2,
-       2,
-       50.0
-      ],
-      [
-       3,
-       3,
-       40.0
-      ],
-      [
-       4,
-       5,
-       30.0
-      ],
-      [
-       6,
-       8,
-       25.0
-      ],
-      [
-       9,
-       12,
-       20.0
-      ],
-      [
-       13,
-       16,
-       15.0
-      ],
-      [
-       17,
-       27,
-       10.0
-      ],
-      [
-       28,
-       52,
-       8.0
-      ]
-     ]
-    },
-    {
      "id": 199047596,
      "name": "NBA $510 Triple Threat (Night)",
      "entry_fee": 33,
      "size": 18,
-     "entries": 3,
+     "entries": 6,
      "prizes": 510.0,
      "max_per_user": 1
     },
@@ -39346,7 +35933,7 @@
      "name": "NBA Satellite to NFL $4,444 Fantasy Football MEGA Millionaire [Must Fill] (Night)",
      "entry_fee": 1570,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4444.0,
      "max_per_user": 1,
      "payouts": [
@@ -39380,7 +35967,7 @@
      "name": "NBA Satellite to NFL 1-3 Ultimate Main Event [Must Fill] (Night)",
      "entry_fee": 1413,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4000.0,
      "max_per_user": 1,
      "payouts": [
@@ -39397,7 +35984,7 @@
      "name": "NBA $750 Quarter Jukebox [Just $0.25!]  (Night)",
      "entry_fee": 0.25,
      "size": 3567,
-     "entries": 834,
+     "entries": 1171,
      "prizes": 750.0,
      "max_per_user": 20,
      "payouts": [
@@ -39483,7 +36070,7 @@
      "name": "NBA $5.7K Courtside Special (Must Fill) (Night)",
      "entry_fee": 1500,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 5700.0,
      "max_per_user": 1
     },
@@ -39492,7 +36079,7 @@
      "name": "NBA $4K All-Star (Must Fill) (Night)",
      "entry_fee": 1060,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 4000.0,
      "max_per_user": 1
     },
@@ -39501,7 +36088,7 @@
      "name": "NBA $408 Winner Take All [$1.5K to 1st, Must Fill] (Night)",
      "entry_fee": 408,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 1500.0,
      "max_per_user": 1
     },
@@ -39510,7 +36097,7 @@
      "name": "NBA $267 Winner Take All [$1K to 1st] (Must Fill) (Night)",
      "entry_fee": 267,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 1000.0,
      "max_per_user": 1
     },
@@ -39519,7 +36106,7 @@
      "name": "NBA $300 Pick and Roll [Single Entry] (Night)",
      "entry_fee": 12,
      "size": 29,
-     "entries": 5,
+     "entries": 12,
      "prizes": 300.0,
      "max_per_user": 1,
      "payouts": [
@@ -39555,7 +36142,7 @@
      "name": "NBA $25 Winner Take All [$110 to 1st] (Night)",
      "entry_fee": 25,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 110.0,
      "max_per_user": 1
     },
@@ -39564,7 +36151,7 @@
      "name": "NBA $25 Winner Take All [$110 to 1st] (Night)",
      "entry_fee": 25,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 110.0,
      "max_per_user": 1
     },
@@ -39573,7 +36160,7 @@
      "name": "NBA $25 Winner Take All [$110 to 1st] (Night)",
      "entry_fee": 25,
      "size": 5,
-     "entries": 1,
+     "entries": 2,
      "prizes": 110.0,
      "max_per_user": 1
     },
@@ -39616,7 +36203,7 @@
      "name": "NBA Satellite to NHL 2-23 $555 Barn Bash [Must Fill] (Night)",
      "entry_fee": 201,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -39633,7 +36220,7 @@
      "name": "NBA Satellite to NFL $555 Fantasy Football Millionaire [Must Fill] (Night)",
      "entry_fee": 201,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 555.0,
      "max_per_user": 1,
      "payouts": [
@@ -39667,7 +36254,7 @@
      "name": "NBA $400 Ankle Breaker [Single Entry] (Night)",
      "entry_fee": 50,
      "size": 9,
-     "entries": 1,
+     "entries": 2,
      "prizes": 400.0,
      "max_per_user": 1
     },
@@ -39676,7 +36263,7 @@
      "name": "NBA $85 Winner Take All [$300 to 1st] (Night)",
      "entry_fee": 85,
      "size": 4,
-     "entries": 1,
+     "entries": 2,
      "prizes": 300.0,
      "max_per_user": 1
     },
@@ -39685,7 +36272,7 @@
      "name": "NBA $85 Winner Take All [$300 to 1st] (Night)",
      "entry_fee": 85,
      "size": 4,
-     "entries": 1,
+     "entries": 2,
      "prizes": 300.0,
      "max_per_user": 1
     },
@@ -39694,7 +36281,7 @@
      "name": "NBA $150 Dime TIme [Just $0.10!] (Night)",
      "entry_fee": 0.1,
      "size": 1783,
-     "entries": 526,
+     "entries": 770,
      "prizes": 150.0,
      "max_per_user": 20,
      "payouts": [
@@ -39889,7 +36476,7 @@
      "name": "NBA Satellite to $25 NFL Fantasy Football Millionaire (Night)",
      "entry_fee": 1,
      "size": 29,
-     "entries": 5,
+     "entries": 9,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -39906,7 +36493,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Night)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 9,
+     "entries": 27,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -39923,7 +36510,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Night)",
      "entry_fee": 0.1,
      "size": 297,
-     "entries": 47,
+     "entries": 63,
      "prizes": 25.0,
      "max_per_user": 8,
      "payouts": [
@@ -39940,7 +36527,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Night)",
      "entry_fee": 0.5,
      "size": 59,
-     "entries": 0,
+     "entries": 5,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -39957,7 +36544,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Night)",
      "entry_fee": 1,
      "size": 29,
-     "entries": 6,
+     "entries": 10,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -39974,7 +36561,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Night)",
      "entry_fee": 2,
      "size": 14,
-     "entries": 1,
+     "entries": 2,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -39991,7 +36578,7 @@
      "name": "FINAL STRETCH: NBA Satellite to NBA $25 Holiday BBall Special (12-25) (Night)",
      "entry_fee": 0.25,
      "size": 118,
-     "entries": 3,
+     "entries": 7,
      "prizes": 25.0,
      "max_per_user": 3,
      "payouts": [
@@ -40008,7 +36595,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire (Night)",
      "entry_fee": 1,
      "size": 29,
-     "entries": 3,
+     "entries": 4,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -40025,7 +36612,7 @@
      "name": "NBA $5 Quintuple Up [Top 5 Win $25] (Night)",
      "entry_fee": 5,
      "size": 28,
-     "entries": 4,
+     "entries": 6,
      "prizes": 125.0,
      "max_per_user": 1,
      "payouts": [
@@ -40041,7 +36628,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5] (Night)",
      "entry_fee": 1,
      "size": 28,
-     "entries": 7,
+     "entries": 9,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -40057,7 +36644,7 @@
      "name": "NBA $1 Quintuple Up [Top 5 Win $5] (Night)",
      "entry_fee": 1,
      "size": 28,
-     "entries": 3,
+     "entries": 4,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -40082,7 +36669,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15] (Night)",
      "entry_fee": 5,
      "size": 20,
-     "entries": 10,
+     "entries": 11,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -40091,7 +36678,7 @@
      "name": "NBA $1 Triple Up [Top 6 Win $3] (Night)",
      "entry_fee": 1,
      "size": 20,
-     "entries": 3,
+     "entries": 4,
      "prizes": 18.0,
      "max_per_user": 1
     },
@@ -40100,7 +36687,7 @@
      "name": "NBA $1 Triple Up [Top 6 Win $3] (Night)",
      "entry_fee": 1,
      "size": 20,
-     "entries": 6,
+     "entries": 7,
      "prizes": 18.0,
      "max_per_user": 1
     },
@@ -40145,7 +36732,7 @@
      "name": "NBA $10 Double Up (Night)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 7,
+     "entries": 8,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -40163,7 +36750,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 7,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -40172,7 +36759,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 7,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -40181,7 +36768,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 7,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -40190,7 +36777,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 7,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -40217,7 +36804,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 9,
+     "entries": 10,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -40226,7 +36813,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 6,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -40235,7 +36822,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 5,
+     "entries": 7,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -40244,7 +36831,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 6,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -40253,7 +36840,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 6,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -40262,7 +36849,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 6,
+     "entries": 8,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -40271,7 +36858,7 @@
      "name": "NBA FREE 100-Player (Night)",
      "entry_fee": 0,
      "size": 100,
-     "entries": 9,
+     "entries": 11,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -40294,12 +36881,345 @@
      "tickets": true
     },
     {
+     "id": 199028937,
+     "name": "NBA $10,600 3-Player (Night)",
+     "entry_fee": 10600,
+     "size": 3,
+     "entries": 1,
+     "prizes": 30000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028938,
+     "name": "NBA $5,300 3-Player (Night)",
+     "entry_fee": 5300,
+     "size": 3,
+     "entries": 1,
+     "prizes": 15000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028939,
+     "name": "NBA $1,060 3-Player (Night)",
+     "entry_fee": 1060,
+     "size": 3,
+     "entries": 1,
+     "prizes": 3000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028940,
+     "name": "NBA $530 3-Player (Night)",
+     "entry_fee": 530,
+     "size": 3,
+     "entries": 1,
+     "prizes": 1500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028941,
+     "name": "NBA $162 3-Player (Night)",
+     "entry_fee": 162,
+     "size": 3,
+     "entries": 1,
+     "prizes": 450.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028942,
+     "name": "NBA $109 3-Player (Night)",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 1,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028943,
+     "name": "NBA $109 3-Player (Night)",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 1,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028944,
+     "name": "NBA $50 5-Player (Night)",
+     "entry_fee": 50,
+     "size": 5,
+     "entries": 1,
+     "prizes": 225.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028945,
+     "name": "NBA $50 3-Player (Night)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 1,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028946,
+     "name": "NBA $20 5-Player (Night)",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 1,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028947,
+     "name": "NBA $20 5-Player (Night)",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 1,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028948,
+     "name": "NBA $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028949,
+     "name": "NBA $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028950,
+     "name": "NBA $20 3-Player (Night)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 1,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028952,
+     "name": "NBA $10 5-Player (Night)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 1,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028953,
+     "name": "NBA $10 5-Player (Night)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 1,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028954,
+     "name": "NBA $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028955,
+     "name": "NBA $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028956,
+     "name": "NBA $10 3-Player (Night)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 1,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028959,
+     "name": "NBA $5 5-Player (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 1,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028960,
+     "name": "NBA $5 5-Player (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 1,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028961,
+     "name": "NBA $5 5-Player (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 1,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061161,
+     "name": "NBA $5 5-Player (Winner Takes All) (Night)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 1,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028962,
+     "name": "NBA $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028963,
+     "name": "NBA $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028964,
+     "name": "NBA $5 3-Player (Night)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061295,
+     "name": "NBA $2 5-Player (Winner Takes All) (Night) x3",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028973,
+     "name": "NBA $2 3-Player (Night)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028974,
+     "name": "NBA $2 3-Player (Night)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028975,
+     "name": "NBA $2 3-Player (Night)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 1,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199029003,
+     "name": "NBA $1 Double Up (Night)",
+     "entry_fee": 1,
+     "size": 11,
+     "entries": 1,
+     "prizes": 10.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028976,
+     "name": "NBA $1 10-Player (Night)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 1,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028977,
+     "name": "NBA $1 5-Player (Night)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 1,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028978,
+     "name": "NBA $1 3-Player (Night)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199028979,
+     "name": "NBA $1 3-Player (Night)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
      "id": 199058650,
      "name": "NBA $3 15-Player (Winner Takes All) (Night)",
      "entry_fee": 3,
      "size": 15,
      "entries": 1,
      "prizes": 40.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061163,
+     "name": "NBA $3 3-Player (Winner Takes All) (Night) x3",
+     "entry_fee": 3,
+     "size": 3,
+     "entries": 1,
+     "prizes": 8.1,
+     "max_per_user": 1
+    },
+    {
+     "id": 199061170,
+     "name": "NBA $3 5-Player (Winner Takes All) (Night) x3",
+     "entry_fee": 3,
+     "size": 5,
+     "entries": 1,
+     "prizes": 13.5,
      "max_per_user": 1
     },
     {
@@ -40616,7 +37536,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028937,
+     "id": 199060358,
      "name": "NBA $10,600 3-Player (Night)",
      "entry_fee": 10600,
      "size": 3,
@@ -40625,7 +37545,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028938,
+     "id": 199060359,
      "name": "NBA $5,300 3-Player (Night)",
      "entry_fee": 5300,
      "size": 3,
@@ -40652,7 +37572,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028939,
+     "id": 199060360,
      "name": "NBA $1,060 3-Player (Night)",
      "entry_fee": 1060,
      "size": 3,
@@ -40670,7 +37590,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028940,
+     "id": 199060361,
      "name": "NBA $530 3-Player (Night)",
      "entry_fee": 530,
      "size": 3,
@@ -40688,7 +37608,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028941,
+     "id": 199060362,
      "name": "NBA $162 3-Player (Night)",
      "entry_fee": 162,
      "size": 3,
@@ -40715,7 +37635,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028942,
+     "id": 199060363,
      "name": "NBA $109 3-Player (Night)",
      "entry_fee": 109,
      "size": 3,
@@ -40724,7 +37644,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028943,
+     "id": 199060364,
      "name": "NBA $109 3-Player (Night)",
      "entry_fee": 109,
      "size": 3,
@@ -40760,7 +37680,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028944,
+     "id": 199061107,
      "name": "NBA $50 5-Player (Night)",
      "entry_fee": 50,
      "size": 5,
@@ -40769,7 +37689,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028945,
+     "id": 199060365,
      "name": "NBA $50 3-Player (Night)",
      "entry_fee": 50,
      "size": 3,
@@ -40832,7 +37752,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028946,
+     "id": 199061108,
      "name": "NBA $20 5-Player (Night)",
      "entry_fee": 20,
      "size": 5,
@@ -40841,7 +37761,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028947,
+     "id": 199061109,
      "name": "NBA $20 5-Player (Night)",
      "entry_fee": 20,
      "size": 5,
@@ -40850,7 +37770,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028948,
+     "id": 199060366,
      "name": "NBA $20 3-Player (Night)",
      "entry_fee": 20,
      "size": 3,
@@ -40859,7 +37779,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028949,
+     "id": 199060367,
      "name": "NBA $20 3-Player (Night)",
      "entry_fee": 20,
      "size": 3,
@@ -40868,7 +37788,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028950,
+     "id": 199060368,
      "name": "NBA $20 3-Player (Night)",
      "entry_fee": 20,
      "size": 3,
@@ -40949,7 +37869,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028952,
+     "id": 199061110,
      "name": "NBA $10 5-Player (Night)",
      "entry_fee": 10,
      "size": 5,
@@ -40958,7 +37878,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028953,
+     "id": 199061111,
      "name": "NBA $10 5-Player (Night)",
      "entry_fee": 10,
      "size": 5,
@@ -40967,7 +37887,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028954,
+     "id": 199060369,
      "name": "NBA $10 3-Player (Night)",
      "entry_fee": 10,
      "size": 3,
@@ -40976,7 +37896,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028955,
+     "id": 199060370,
      "name": "NBA $10 3-Player (Night)",
      "entry_fee": 10,
      "size": 3,
@@ -40985,7 +37905,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028956,
+     "id": 199060371,
      "name": "NBA $10 3-Player (Night)",
      "entry_fee": 10,
      "size": 3,
@@ -41066,7 +37986,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028959,
+     "id": 199061112,
      "name": "NBA $5 5-Player (Night)",
      "entry_fee": 5,
      "size": 5,
@@ -41075,7 +37995,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028960,
+     "id": 199061113,
      "name": "NBA $5 5-Player (Night)",
      "entry_fee": 5,
      "size": 5,
@@ -41084,7 +38004,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028961,
+     "id": 199061114,
      "name": "NBA $5 5-Player (Night)",
      "entry_fee": 5,
      "size": 5,
@@ -41093,7 +38013,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028962,
+     "id": 199060372,
      "name": "NBA $5 3-Player (Night)",
      "entry_fee": 5,
      "size": 3,
@@ -41102,7 +38022,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028963,
+     "id": 199060373,
      "name": "NBA $5 3-Player (Night)",
      "entry_fee": 5,
      "size": 3,
@@ -41111,7 +38031,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028964,
+     "id": 199060374,
      "name": "NBA $5 3-Player (Night)",
      "entry_fee": 5,
      "size": 3,
@@ -41290,7 +38210,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028973,
+     "id": 199061158,
      "name": "NBA $2 3-Player (Night)",
      "entry_fee": 2,
      "size": 3,
@@ -41299,7 +38219,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028974,
+     "id": 199061159,
      "name": "NBA $2 3-Player (Night)",
      "entry_fee": 2,
      "size": 3,
@@ -41308,7 +38228,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028975,
+     "id": 199061160,
      "name": "NBA $2 3-Player (Night)",
      "entry_fee": 2,
      "size": 3,
@@ -41362,7 +38282,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199029003,
+     "id": 199060186,
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 11,
@@ -41371,7 +38291,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028976,
+     "id": 199060182,
      "name": "NBA $1 10-Player (Night)",
      "entry_fee": 1,
      "size": 10,
@@ -41380,7 +38300,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028977,
+     "id": 199060183,
      "name": "NBA $1 5-Player (Night)",
      "entry_fee": 1,
      "size": 5,
@@ -41389,7 +38309,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028978,
+     "id": 199060184,
      "name": "NBA $1 3-Player (Night)",
      "entry_fee": 1,
      "size": 3,
@@ -41398,7 +38318,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199028979,
+     "id": 199060185,
      "name": "NBA $1 3-Player (Night)",
      "entry_fee": 1,
      "size": 3,
@@ -41444,7 +38364,7 @@
      "full": true
     }
    ],
-   "contests_at": "2026-12-21T14:24:47+00:00"
+   "contests_at": "2026-12-21T16:23:50+00:00"
   }
  ]
 }
