@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:25:59Z",
+ "generated_at": "2026-12-22T22:28:30Z",
  "since": "2026-12-10",
  "miss_min": 15.0,
  "about": "Ownership-miss review queue (battle-royale-research scripts/dk_own_queue.py). Every player whose real ownership in the night's biggest-field contest was 15+ points from our projection at lock. Per-player Gajewski / RotoWire FP and minutes are published for this queue only (the owner's override, 2026-12-09). Our projection: from 2026-12-10 the page's live ownership at lock (VA + the 12-10 stack, capped at 80, rebuilt from the mirror at lock); before, the night record's (the field file's); each slate's our_own says which.",
@@ -9,8 +9,8 @@
   "RW": "RotoWire"
  },
  "pending": [
-  "2026-12-21_158516",
-  "2026-12-22_158518"
+  "2026-12-22_158518",
+  "2026-12-23_158520"
  ],
  "slates": [
   {
@@ -1536,6 +1536,102 @@
      },
      "act_min": 19.0,
      "gj_value": 3.71,
+     "cause": ""
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-21_158516",
+   "date": "2026-12-21",
+   "contest": "$1K And-One",
+   "entries": 1189,
+   "puj": "$4K Pull Up Jumper [$1K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ],
+   "our_own": "the night record's ownership (the field file's)",
+   "players": [
+    {
+     "dk_id": "45423985",
+     "player": "David Douglas Jr.",
+     "team": "NIU",
+     "game": "NIU@ARIZ",
+     "salary": 5000.0,
+     "status": "",
+     "our_own": 61.51,
+     "real_own": 37.34,
+     "miss": -24.17,
+     "puj_real_own": 40.58,
+     "offset": null,
+     "team_net_miss": -41.6,
+     "fp": {
+      "US": 19.8,
+      "GJ": 25.91,
+      "RW": null
+     },
+     "min": {
+      "US": 26.5,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 25.0,
+     "gj_value": 5.18,
+     "cause": "teammate out; blowout; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45423919",
+     "player": "Trevin Jirak",
+     "team": "IOWA",
+     "game": "BAMA@IOWA",
+     "salary": 6500.0,
+     "status": "",
+     "our_own": 31.63,
+     "real_own": 47.52,
+     "miss": 15.89,
+     "puj_real_own": 52.4,
+     "offset": null,
+     "team_net_miss": 27.1,
+     "fp": {
+      "US": 26.0,
+      "GJ": 35.18,
+      "RW": null
+     },
+     "min": {
+      "US": 28.4,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 30.0,
+     "gj_value": 5.41,
+     "cause": "minutes role change; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45423930",
+     "player": "Uriah Tenette",
+     "team": "UNM",
+     "game": "UNM@ORST",
+     "salary": 6300.0,
+     "status": "",
+     "our_own": 8.11,
+     "real_own": 23.97,
+     "miss": 15.86,
+     "puj_real_own": 20.45,
+     "offset": null,
+     "team_net_miss": 4.7,
+     "fp": {
+      "US": 23.9,
+      "GJ": 27.46,
+      "RW": null
+     },
+     "min": {
+      "US": 33.2,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 28.0,
+     "gj_value": 4.36,
      "cause": ""
     }
    ]
