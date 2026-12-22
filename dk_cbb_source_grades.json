@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:26:21Z",
+ "generated_at": "2026-12-22T14:26:22Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -16992,8 +16992,8 @@
    "2026-12-22_158518": {
     "model": "V0",
     "players": 150,
-    "as_of": "2026-12-22T11:26:36Z",
-    "stale_note": "a later heavy run (14:00Z) comes before lock (23:30Z); this is refreshed then"
+    "as_of": "2026-12-22T14:26:36Z",
+    "stale_note": "a later heavy run (16:00Z) comes before lock (23:30Z); this is refreshed then"
    }
   },
   "skipped": {}
@@ -17390,12 +17390,12 @@
    ]
   },
   "4a": {
-   "value": "4.94 pooled (our-entries weighted)",
-   "verdict": "Reading: 2 of 7 nights",
-   "n": 55,
+   "value": "5.25 pooled (our-entries weighted)",
+   "verdict": "Reading: 3 of 7 nights",
+   "n": 52,
    "nights": 7,
    "window": "rolling 7",
-   "baseline": "set from the first 7 nights from 2026-12-17 (2 so far); reference paybase-1216 7.533 (200 harness draws, different estimator)",
+   "baseline": "set from the first 7 nights from 2026-12-17 (3 so far); reference paybase-1216 7.533 (200 harness draws, different estimator)",
    "columns": [
     "Type",
     "Contests",
@@ -17410,36 +17410,36 @@
      "mains",
      25,
      420,
-     4.62,
-     0.68,
+     4.91,
+     0.53,
      7,
      6.895
     ],
     [
      "flagship",
-     7,
-     63,
-     6.94,
-     0.06,
-     7,
+     6,
+     56,
+     7.72,
+     0.08,
+     6,
      10.223
     ],
     [
      "sharp",
-     15,
-     26,
-     8.57,
-     -1.06,
-     7,
+     14,
+     23,
+     8.58,
+     -2.31,
+     6,
      10.272
     ],
     [
      "small",
-     8,
-     12,
-     7.74,
-     3.24,
-     6,
+     7,
+     11,
+     8.12,
+     3.22,
+     5,
      10.559
     ]
    ],
@@ -17457,34 +17457,34 @@
      "rows": [
       [
        "dead",
-       0.36,
-       1.05,
-       -0.69,
+       0.37,
+       0.89,
+       -0.53,
        1,
        3
       ],
       [
        "unspent",
-       256.12,
-       162.82,
-       93.3,
-       6,
+       260.34,
+       166.82,
+       93.52,
+       5,
        0
       ],
       [
        "dup_rate",
-       17.88,
-       21.34,
-       -3.47,
+       18.21,
+       21.91,
+       -3.7,
        0,
        2
       ],
       [
        "top5",
-       277.48,
-       279.49,
-       -2.0,
-       1,
+       285.03,
+       284.55,
+       0.47,
+       2,
        0
       ]
      ]
@@ -17496,10 +17496,6 @@
       "MAE"
      ],
      "rows": [
-      [
-       "2026-12-12_157997",
-       2.28
-      ],
       [
        "2026-12-13_157999",
        2.94
@@ -17523,6 +17519,10 @@
       [
        "2026-12-18_158507",
        2.53
+      ],
+      [
+       "2026-12-20_158514",
+       4.46
       ]
      ]
     }
