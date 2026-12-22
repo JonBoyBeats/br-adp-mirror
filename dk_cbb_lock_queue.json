@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:25:48Z",
+ "generated_at": "2026-12-22T11:26:30Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,13 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 16,
-  "out_played": 30,
+  "start_short": 18,
+  "out_played": 33,
   "low_played": 43,
-  "rw_not_listed": 37
+  "rw_not_listed": 39
  },
  "pending": [
-  "2026-12-21_158516",
   "2026-12-22_158518"
  ],
  "slates": [
@@ -1874,6 +1873,118 @@
       }
      ],
      "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski",
+    "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-21_158516",
+   "date": "2026-12-21",
+   "players": [
+    {
+     "dk_id": "45423875",
+     "player": "Ivan Kharchenkov",
+     "team": "ARIZ",
+     "proj": {
+      "US": "Out",
+      "GJ": 0.0,
+      "RW": 32.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45424151",
+     "player": "Ty Rodgers",
+     "team": "BSU",
+     "proj": {
+      "US": 11.4,
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 10.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
+    },
+    {
+     "dk_id": "45423877",
+     "player": "Patrick Ngongba II",
+     "team": "DUKE",
+     "proj": {
+      "US": 23.9,
+      "GJ": 30.0,
+      "RW": 25.0
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45423928",
+     "player": "Jamichael Stillwell",
+     "team": "TTU",
+     "proj": {
+      "US": 30.8,
+      "GJ": 32.0,
+      "RW": 0.0
+     },
+     "actual": 18.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "RW"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45423899",
+     "player": "Hudson Mayes",
+     "team": "UNM",
+     "proj": {
+      "US": "Out",
+      "GJ": 0.0,
+      "RW": "not listed"
+     },
+     "actual": 25.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": true
     }
    ],
    "sources": [
