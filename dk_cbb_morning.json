@@ -4,7 +4,7 @@
   "skills": "2026-11-30_skills.csv",
   "team_ratings": "2026-11-30_team_ratings.csv"
  },
- "generated_at": "2026-12-22T23:23:46Z",
+ "generated_at": "2026-12-23T11:25:50Z",
  "ruler": "ruler-2026-11-23",
  "season": "2026-27",
  "slates": [
@@ -3723,7 +3723,7 @@
    "day": "2026-12-22",
    "draft_group_id": 158518,
    "games": 5,
-   "locked": false,
+   "locked": true,
    "players": {
     "45432978": {
      "bpr": 6.65,
@@ -22114,7 +22114,7 @@
   {
    "contests": [
     {
-     "entries": 4,
+     "entries": 66,
      "entry_fee": 15,
      "id": 199107567,
      "max_per_user": 11,
@@ -22185,38 +22185,7 @@
      "size": 392
     },
     {
-     "entries": 1,
-     "entry_fee": 222,
-     "id": 199107564,
-     "max_per_user": 2,
-     "name": "CBB $3K Slam Jam [2 Entry Max]",
-     "payouts": [
-      [
-       1,
-       1,
-       1300.0
-      ],
-      [
-       2,
-       2,
-       800.0
-      ],
-      [
-       3,
-       3,
-       500.0
-      ],
-      [
-       4,
-       4,
-       400.0
-      ]
-     ],
-     "prizes": 3000.0,
-     "size": 15
-    },
-    {
-     "entries": 3,
+     "entries": 31,
      "entry_fee": 5,
      "id": 199107572,
      "max_per_user": 1,
@@ -22267,43 +22236,7 @@
      "size": 118
     },
     {
-     "entries": 1,
-     "entry_fee": 33,
-     "id": 199107566,
-     "max_per_user": 2,
-     "name": "CBB $750 Full Court Press [2 Entry Max]",
-     "payouts": [
-      [
-       1,
-       1,
-       225.0
-      ],
-      [
-       2,
-       2,
-       150.0
-      ],
-      [
-       3,
-       3,
-       125.0
-      ],
-      [
-       4,
-       4,
-       100.0
-      ],
-      [
-       5,
-       6,
-       75.0
-      ]
-     ],
-     "prizes": 750.0,
-     "size": 26
-    },
-    {
-     "entries": 8,
+     "entries": 267,
      "entry_fee": 1,
      "id": 199107569,
      "max_per_user": 20,
@@ -22384,7 +22317,74 @@
      "size": 1486
     },
     {
-     "entries": 1,
+     "entries": 5,
+     "entry_fee": 222,
+     "id": 199107564,
+     "max_per_user": 2,
+     "name": "CBB $3K Slam Jam [2 Entry Max]",
+     "payouts": [
+      [
+       1,
+       1,
+       1300.0
+      ],
+      [
+       2,
+       2,
+       800.0
+      ],
+      [
+       3,
+       3,
+       500.0
+      ],
+      [
+       4,
+       4,
+       400.0
+      ]
+     ],
+     "prizes": 3000.0,
+     "size": 15
+    },
+    {
+     "entries": 9,
+     "entry_fee": 33,
+     "id": 199107566,
+     "max_per_user": 2,
+     "name": "CBB $750 Full Court Press [2 Entry Max]",
+     "payouts": [
+      [
+       1,
+       1,
+       225.0
+      ],
+      [
+       2,
+       2,
+       150.0
+      ],
+      [
+       3,
+       3,
+       125.0
+      ],
+      [
+       4,
+       4,
+       100.0
+      ],
+      [
+       5,
+       6,
+       75.0
+      ]
+     ],
+     "prizes": 750.0,
+     "size": 26
+    },
+    {
+     "entries": 4,
      "entry_fee": 100,
      "id": 199107571,
      "max_per_user": 1,
@@ -22422,7 +22422,7 @@
      "tickets": true
     },
     {
-     "entries": 3,
+     "entries": 17,
      "entry_fee": 5,
      "id": 199107574,
      "max_per_user": 3,
@@ -22431,7 +22431,7 @@
      "size": 46
     },
     {
-     "entries": 0,
+     "entries": 1,
      "entry_fee": 1060,
      "id": 199107943,
      "max_per_user": 1,
@@ -22447,7 +22447,7 @@
      "size": 3
     },
     {
-     "entries": 0,
+     "entries": 1,
      "entry_fee": 267,
      "id": 199107915,
      "max_per_user": 1,
@@ -22480,7 +22480,7 @@
      "tickets": true
     },
     {
-     "entries": 2,
+     "entries": 9,
      "entry_fee": 10,
      "id": 199107573,
      "max_per_user": 2,
@@ -22540,7 +22540,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 1,
      "entry_fee": 100,
      "id": 199107942,
      "max_per_user": 1,
@@ -22556,7 +22556,7 @@
      "size": 5
     },
     {
-     "entries": 1,
+     "entries": 13,
      "entry_fee": 5,
      "id": 199107568,
      "max_per_user": 3,
@@ -22602,9 +22602,9 @@
      "size": 71
     },
     {
-     "entries": 1,
+     "entries": 0,
      "entry_fee": 25,
-     "id": 199107648,
+     "id": 199120782,
      "max_per_user": 1,
      "name": "CBB $25 Winner Take All [$110 to 1st]",
      "payouts": [
@@ -22618,7 +22618,7 @@
      "size": 5
     },
     {
-     "entries": 1,
+     "entries": 3,
      "entry_fee": 50,
      "id": 199107565,
      "max_per_user": 1,
@@ -22639,7 +22639,7 @@
      "size": 8
     },
     {
-     "entries": 1,
+     "entries": 2,
      "entry_fee": 85,
      "id": 199107647,
      "max_per_user": 1,
@@ -22655,7 +22655,7 @@
      "size": 4
     },
     {
-     "entries": 4,
+     "entries": 201,
      "entry_fee": 0.25,
      "id": 199107570,
      "max_per_user": 20,
@@ -22721,7 +22721,7 @@
      "size": 951
     },
     {
-     "entries": 26,
+     "entries": 386,
      "entry_fee": 0.1,
      "id": 199107649,
      "max_per_user": 20,
@@ -22860,7 +22860,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 2,
      "entry_fee": 2,
      "id": 199107660,
      "max_per_user": 2,
@@ -22877,7 +22877,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 1,
      "entry_fee": 2,
      "id": 199107659,
      "max_per_user": 1,
@@ -22894,7 +22894,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 2,
      "entry_fee": 1,
      "id": 199107658,
      "max_per_user": 2,
@@ -22911,7 +22911,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 7,
      "entry_fee": 0.5,
      "id": 199107657,
      "max_per_user": 3,
@@ -22928,7 +22928,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 4,
      "entry_fee": 20,
      "id": 199107656,
      "max_per_user": 2,
@@ -22945,7 +22945,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 3,
      "entry_fee": 0.25,
      "id": 199107655,
      "max_per_user": 1,
@@ -22962,7 +22962,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 3,
      "entry_fee": 5,
      "id": 199107654,
      "max_per_user": 1,
@@ -22979,7 +22979,7 @@
      "tickets": true
     },
     {
-     "entries": 1,
+     "entries": 6,
      "entry_fee": 1,
      "id": 199107653,
      "max_per_user": 2,
@@ -22996,7 +22996,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 2,
      "entry_fee": 11,
      "id": 199107652,
      "max_per_user": 2,
@@ -23013,7 +23013,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 4,
      "entry_fee": 46,
      "id": 199107651,
      "max_per_user": 2,
@@ -23030,7 +23030,7 @@
      "tickets": true
     },
     {
-     "entries": 0,
+     "entries": 10,
      "entry_fee": 1,
      "id": 199107646,
      "max_per_user": 1,
@@ -23039,7 +23039,7 @@
      "size": 31
     },
     {
-     "entries": 1,
+     "entries": 2,
      "entry_fee": 25,
      "id": 199107640,
      "max_per_user": 1,
@@ -23048,7 +23048,7 @@
      "size": 11
     },
     {
-     "entries": 1,
+     "entries": 4,
      "entry_fee": 10,
      "id": 199107641,
      "max_per_user": 1,
@@ -23057,7 +23057,7 @@
      "size": 11
     },
     {
-     "entries": 1,
+     "entries": 6,
      "entry_fee": 5,
      "id": 199107642,
      "max_per_user": 1,
@@ -23066,7 +23066,7 @@
      "size": 23
     },
     {
-     "entries": 0,
+     "entries": 5,
      "entry_fee": 3,
      "id": 199107643,
      "max_per_user": 1,
@@ -23075,7 +23075,7 @@
      "size": 23
     },
     {
-     "entries": 0,
+     "entries": 12,
      "entry_fee": 1,
      "id": 199107645,
      "max_per_user": 1,
@@ -23084,13 +23084,23 @@
      "size": 23
     },
     {
-     "entries": 0,
+     "entries": 11,
      "entry_fee": 1,
      "id": 199107644,
      "max_per_user": 1,
      "name": "CBB $1 Double Up",
      "prizes": 20.0,
      "size": 23
+    },
+    {
+     "entries": 13,
+     "entry_fee": 0,
+     "id": 199114485,
+     "max_per_user": 1,
+     "name": "CBB FREE 50-Player",
+     "payouts": null,
+     "prizes": 0,
+     "size": 50
     },
     {
      "entries": 1,
@@ -23159,6 +23169,52 @@
     {
      "entries": 1,
      "entry_fee": 50,
+     "id": 199107862,
+     "max_per_user": 1,
+     "name": "CBB $50 50-50",
+     "prizes": 180.0,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 50,
+     "id": 199107941,
+     "max_per_user": 1,
+     "name": "CBB $50 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       150.0
+      ],
+      [
+       2,
+       2,
+       75.0
+      ]
+     ],
+     "prizes": 225.0,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 50,
+     "id": 199107848,
+     "max_per_user": 1,
+     "name": "CBB $50 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       135.0
+      ]
+     ],
+     "prizes": 135.0,
+     "size": 3
+    },
+    {
+     "entries": 2,
+     "entry_fee": 50,
      "id": 199107849,
      "max_per_user": 1,
      "name": "CBB $50 3-Player",
@@ -23174,6 +23230,155 @@
     },
     {
      "entries": 1,
+     "entry_fee": 50,
+     "id": 199107850,
+     "max_per_user": 1,
+     "name": "CBB $50 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       135.0
+      ]
+     ],
+     "prizes": 135.0,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 50,
+     "id": 199108655,
+     "max_per_user": 1,
+     "name": "CBB $50 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       135.0
+      ]
+     ],
+     "prizes": 135.0,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 50,
+     "id": 199107914,
+     "max_per_user": 1,
+     "name": "CBB $50 Double Up",
+     "prizes": 1000.0,
+     "size": 22
+    },
+    {
+     "entries": 1,
+     "entry_fee": 50,
+     "id": 199107913,
+     "max_per_user": 1,
+     "name": "CBB $50 Double Up",
+     "prizes": 500.0,
+     "size": 11
+    },
+    {
+     "entries": 1,
+     "entry_fee": 25,
+     "id": 199107912,
+     "max_per_user": 1,
+     "name": "CBB $25 Double Up",
+     "prizes": 500.0,
+     "size": 22
+    },
+    {
+     "entries": 1,
+     "entry_fee": 25,
+     "id": 199107911,
+     "max_per_user": 1,
+     "name": "CBB $25 Double Up",
+     "prizes": 250.0,
+     "size": 11
+    },
+    {
+     "entries": 1,
+     "entry_fee": 20,
+     "id": 199107856,
+     "max_per_user": 1,
+     "name": "CBB $20 50-50",
+     "prizes": 180.0,
+     "size": 10
+    },
+    {
+     "entries": 1,
+     "entry_fee": 20,
+     "id": 199107884,
+     "max_per_user": 1,
+     "name": "CBB $20 50-50",
+     "prizes": 72.0,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 20,
+     "id": 199107876,
+     "max_per_user": 1,
+     "name": "CBB $20 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       60.0
+      ],
+      [
+       2,
+       2,
+       30.0
+      ]
+     ],
+     "prizes": 90.0,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 20,
+     "id": 199107877,
+     "max_per_user": 1,
+     "name": "CBB $20 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       60.0
+      ],
+      [
+       2,
+       2,
+       30.0
+      ]
+     ],
+     "prizes": 90.0,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 20,
+     "id": 199107878,
+     "max_per_user": 1,
+     "name": "CBB $20 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       60.0
+      ],
+      [
+       2,
+       2,
+       30.0
+      ]
+     ],
+     "prizes": 90.0,
+     "size": 5
+    },
+    {
+     "entries": 2,
      "entry_fee": 20,
      "id": 199107843,
      "max_per_user": 1,
@@ -23190,6 +23395,144 @@
     },
     {
      "entries": 1,
+     "entry_fee": 20,
+     "id": 199107844,
+     "max_per_user": 1,
+     "name": "CBB $20 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       54.0
+      ]
+     ],
+     "prizes": 54.0,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 20,
+     "id": 199107845,
+     "max_per_user": 1,
+     "name": "CBB $20 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       54.0
+      ]
+     ],
+     "prizes": 54.0,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 20,
+     "id": 199108653,
+     "max_per_user": 1,
+     "name": "CBB $20 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       54.0
+      ]
+     ],
+     "prizes": 54.0,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 10,
+     "id": 199107855,
+     "max_per_user": 1,
+     "name": "CBB $10 50-50",
+     "prizes": 90.0,
+     "size": 10
+    },
+    {
+     "entries": 1,
+     "entry_fee": 10,
+     "id": 199107933,
+     "max_per_user": 1,
+     "name": "CBB $10 50-50",
+     "prizes": 36.0,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 10,
+     "id": 199107934,
+     "max_per_user": 1,
+     "name": "CBB $10 50-50",
+     "prizes": 36.0,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 10,
+     "id": 199107873,
+     "max_per_user": 1,
+     "name": "CBB $10 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ]
+     ],
+     "prizes": 45.0,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 10,
+     "id": 199107874,
+     "max_per_user": 1,
+     "name": "CBB $10 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ]
+     ],
+     "prizes": 45.0,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 10,
+     "id": 199107875,
+     "max_per_user": 1,
+     "name": "CBB $10 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ]
+     ],
+     "prizes": 45.0,
+     "size": 5
+    },
+    {
+     "entries": 2,
      "entry_fee": 10,
      "id": 199107840,
      "max_per_user": 1,
@@ -23206,6 +23549,153 @@
     },
     {
      "entries": 1,
+     "entry_fee": 10,
+     "id": 199107841,
+     "max_per_user": 1,
+     "name": "CBB $10 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       27.0
+      ]
+     ],
+     "prizes": 27.0,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 10,
+     "id": 199107842,
+     "max_per_user": 1,
+     "name": "CBB $10 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       27.0
+      ]
+     ],
+     "prizes": 27.0,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 10,
+     "id": 199108645,
+     "max_per_user": 1,
+     "name": "CBB $10 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       27.0
+      ]
+     ],
+     "prizes": 27.0,
+     "size": 3
+    },
+    {
+     "entries": 2,
+     "entry_fee": 10,
+     "id": 199107910,
+     "max_per_user": 1,
+     "name": "CBB $10 Double Up",
+     "prizes": 100.0,
+     "size": 11
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199107854,
+     "max_per_user": 1,
+     "name": "CBB $5 50-50",
+     "prizes": 45.0,
+     "size": 10
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199107935,
+     "max_per_user": 1,
+     "name": "CBB $5 50-50",
+     "prizes": 18.0,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199107936,
+     "max_per_user": 1,
+     "name": "CBB $5 50-50",
+     "prizes": 18.0,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199107870,
+     "max_per_user": 1,
+     "name": "CBB $5 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       15.0
+      ],
+      [
+       2,
+       2,
+       7.5
+      ]
+     ],
+     "prizes": 22.5,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199107871,
+     "max_per_user": 1,
+     "name": "CBB $5 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       15.0
+      ],
+      [
+       2,
+       2,
+       7.5
+      ]
+     ],
+     "prizes": 22.5,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199107872,
+     "max_per_user": 1,
+     "name": "CBB $5 5-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       15.0
+      ],
+      [
+       2,
+       2,
+       7.5
+      ]
+     ],
+     "prizes": 22.5,
+     "size": 5
+    },
+    {
+     "entries": 2,
      "entry_fee": 5,
      "id": 199107837,
      "max_per_user": 1,
@@ -23218,6 +23708,243 @@
       ]
      ],
      "prizes": 13.5,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199107838,
+     "max_per_user": 1,
+     "name": "CBB $5 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       13.5
+      ]
+     ],
+     "prizes": 13.5,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199107839,
+     "max_per_user": 1,
+     "name": "CBB $5 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       13.5
+      ]
+     ],
+     "prizes": 13.5,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 5,
+     "id": 199108644,
+     "max_per_user": 1,
+     "name": "CBB $5 3-Player",
+     "payouts": [
+      [
+       1,
+       1,
+       13.5
+      ]
+     ],
+     "prizes": 13.5,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107858,
+     "max_per_user": 1,
+     "name": "CBB $2 50-50",
+     "prizes": 36.0,
+     "size": 20
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107883,
+     "max_per_user": 1,
+     "name": "CBB $2 50-50",
+     "prizes": 18.0,
+     "size": 10
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107939,
+     "max_per_user": 1,
+     "name": "CBB $2 50-50",
+     "prizes": 7.2,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107940,
+     "max_per_user": 1,
+     "name": "CBB $2 50-50",
+     "prizes": 7.2,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107867,
+     "max_per_user": 1,
+     "name": "CBB $2 5-Player",
+     "prizes": 9.0,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107868,
+     "max_per_user": 1,
+     "name": "CBB $2 5-Player",
+     "prizes": 9.0,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107869,
+     "max_per_user": 1,
+     "name": "CBB $2 5-Player",
+     "prizes": 9.0,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107834,
+     "max_per_user": 1,
+     "name": "CBB $2 3-Player",
+     "prizes": 5.4,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107835,
+     "max_per_user": 1,
+     "name": "CBB $2 3-Player",
+     "prizes": 5.4,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 2,
+     "id": 199107836,
+     "max_per_user": 1,
+     "name": "CBB $2 3-Player",
+     "prizes": 5.4,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107857,
+     "max_per_user": 1,
+     "name": "CBB $1 50-50",
+     "prizes": 18.0,
+     "size": 20
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107881,
+     "max_per_user": 1,
+     "name": "CBB $1 50-50",
+     "prizes": 9.0,
+     "size": 10
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107882,
+     "max_per_user": 1,
+     "name": "CBB $1 50-50",
+     "prizes": 9.0,
+     "size": 10
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107937,
+     "max_per_user": 1,
+     "name": "CBB $1 50-50",
+     "prizes": 3.6,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107938,
+     "max_per_user": 1,
+     "name": "CBB $1 50-50",
+     "prizes": 3.6,
+     "size": 4
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107864,
+     "max_per_user": 1,
+     "name": "CBB $1 5-Player",
+     "prizes": 4.5,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107865,
+     "max_per_user": 1,
+     "name": "CBB $1 5-Player",
+     "prizes": 4.5,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107866,
+     "max_per_user": 1,
+     "name": "CBB $1 5-Player",
+     "prizes": 4.5,
+     "size": 5
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107831,
+     "max_per_user": 1,
+     "name": "CBB $1 3-Player",
+     "prizes": 2.7,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107832,
+     "max_per_user": 1,
+     "name": "CBB $1 3-Player",
+     "prizes": 2.7,
+     "size": 3
+    },
+    {
+     "entries": 1,
+     "entry_fee": 1,
+     "id": 199107833,
+     "max_per_user": 1,
+     "name": "CBB $1 3-Player",
+     "prizes": 2.7,
      "size": 3
     },
     {
@@ -23886,7 +24613,7 @@
     {
      "entries": 0,
      "entry_fee": 50,
-     "id": 199107862,
+     "id": 199120748,
      "max_per_user": 1,
      "name": "CBB $50 50-50",
      "prizes": 180.0,
@@ -23895,7 +24622,7 @@
     {
      "entries": 0,
      "entry_fee": 50,
-     "id": 199107941,
+     "id": 199120781,
      "max_per_user": 1,
      "name": "CBB $50 5-Player",
      "payouts": [
@@ -23916,7 +24643,7 @@
     {
      "entries": 0,
      "entry_fee": 50,
-     "id": 199107848,
+     "id": 199120740,
      "max_per_user": 1,
      "name": "CBB $50 3-Player",
      "payouts": [
@@ -23932,7 +24659,7 @@
     {
      "entries": 0,
      "entry_fee": 50,
-     "id": 199107850,
+     "id": 199120741,
      "max_per_user": 1,
      "name": "CBB $50 3-Player",
      "payouts": [
@@ -23948,7 +24675,7 @@
     {
      "entries": 0,
      "entry_fee": 50,
-     "id": 199108655,
+     "id": 199120742,
      "max_per_user": 1,
      "name": "CBB $50 3-Player",
      "payouts": [
@@ -23964,7 +24691,7 @@
     {
      "entries": 0,
      "entry_fee": 50,
-     "id": 199107914,
+     "id": 199120772,
      "max_per_user": 1,
      "name": "CBB $50 Double Up",
      "prizes": 1000.0,
@@ -23973,7 +24700,7 @@
     {
      "entries": 0,
      "entry_fee": 50,
-     "id": 199107913,
+     "id": 199120771,
      "max_per_user": 1,
      "name": "CBB $50 Double Up",
      "prizes": 500.0,
@@ -23982,7 +24709,7 @@
     {
      "entries": 0,
      "entry_fee": 25,
-     "id": 199107912,
+     "id": 199120770,
      "max_per_user": 1,
      "name": "CBB $25 Double Up",
      "prizes": 500.0,
@@ -23991,7 +24718,7 @@
     {
      "entries": 0,
      "entry_fee": 25,
-     "id": 199107911,
+     "id": 199120769,
      "max_per_user": 1,
      "name": "CBB $25 Double Up",
      "prizes": 250.0,
@@ -24000,7 +24727,7 @@
     {
      "entries": 0,
      "entry_fee": 20,
-     "id": 199107856,
+     "id": 199120745,
      "max_per_user": 1,
      "name": "CBB $20 50-50",
      "prizes": 180.0,
@@ -24009,7 +24736,7 @@
     {
      "entries": 0,
      "entry_fee": 20,
-     "id": 199107884,
+     "id": 199120767,
      "max_per_user": 1,
      "name": "CBB $20 50-50",
      "prizes": 72.0,
@@ -24018,7 +24745,7 @@
     {
      "entries": 0,
      "entry_fee": 20,
-     "id": 199107876,
+     "id": 199120761,
      "max_per_user": 1,
      "name": "CBB $20 5-Player",
      "payouts": [
@@ -24039,7 +24766,7 @@
     {
      "entries": 0,
      "entry_fee": 20,
-     "id": 199107877,
+     "id": 199120762,
      "max_per_user": 1,
      "name": "CBB $20 5-Player",
      "payouts": [
@@ -24060,7 +24787,7 @@
     {
      "entries": 0,
      "entry_fee": 20,
-     "id": 199107878,
+     "id": 199120763,
      "max_per_user": 1,
      "name": "CBB $20 5-Player",
      "payouts": [
@@ -24081,7 +24808,7 @@
     {
      "entries": 0,
      "entry_fee": 20,
-     "id": 199107844,
+     "id": 199120737,
      "max_per_user": 1,
      "name": "CBB $20 3-Player",
      "payouts": [
@@ -24097,7 +24824,7 @@
     {
      "entries": 0,
      "entry_fee": 20,
-     "id": 199107845,
+     "id": 199120738,
      "max_per_user": 1,
      "name": "CBB $20 3-Player",
      "payouts": [
@@ -24113,7 +24840,7 @@
     {
      "entries": 0,
      "entry_fee": 20,
-     "id": 199108653,
+     "id": 199120739,
      "max_per_user": 1,
      "name": "CBB $20 3-Player",
      "payouts": [
@@ -24129,7 +24856,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107855,
+     "id": 199120744,
      "max_per_user": 1,
      "name": "CBB $10 50-50",
      "prizes": 90.0,
@@ -24138,7 +24865,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107933,
+     "id": 199120773,
      "max_per_user": 1,
      "name": "CBB $10 50-50",
      "prizes": 36.0,
@@ -24147,7 +24874,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107934,
+     "id": 199120774,
      "max_per_user": 1,
      "name": "CBB $10 50-50",
      "prizes": 36.0,
@@ -24156,7 +24883,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107873,
+     "id": 199120758,
      "max_per_user": 1,
      "name": "CBB $10 5-Player",
      "payouts": [
@@ -24177,7 +24904,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107874,
+     "id": 199120759,
      "max_per_user": 1,
      "name": "CBB $10 5-Player",
      "payouts": [
@@ -24198,7 +24925,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107875,
+     "id": 199120760,
      "max_per_user": 1,
      "name": "CBB $10 5-Player",
      "payouts": [
@@ -24219,7 +24946,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107841,
+     "id": 199120734,
      "max_per_user": 1,
      "name": "CBB $10 3-Player",
      "payouts": [
@@ -24235,7 +24962,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107842,
+     "id": 199120735,
      "max_per_user": 1,
      "name": "CBB $10 3-Player",
      "payouts": [
@@ -24251,7 +24978,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199108645,
+     "id": 199120736,
      "max_per_user": 1,
      "name": "CBB $10 3-Player",
      "payouts": [
@@ -24267,7 +24994,7 @@
     {
      "entries": 0,
      "entry_fee": 10,
-     "id": 199107910,
+     "id": 199120768,
      "max_per_user": 1,
      "name": "CBB $10 Double Up",
      "prizes": 100.0,
@@ -24276,7 +25003,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199107854,
+     "id": 199120743,
      "max_per_user": 1,
      "name": "CBB $5 50-50",
      "prizes": 45.0,
@@ -24285,7 +25012,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199107935,
+     "id": 199120775,
      "max_per_user": 1,
      "name": "CBB $5 50-50",
      "prizes": 18.0,
@@ -24294,7 +25021,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199107936,
+     "id": 199120776,
      "max_per_user": 1,
      "name": "CBB $5 50-50",
      "prizes": 18.0,
@@ -24303,7 +25030,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199107870,
+     "id": 199120755,
      "max_per_user": 1,
      "name": "CBB $5 5-Player",
      "payouts": [
@@ -24324,7 +25051,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199107871,
+     "id": 199120756,
      "max_per_user": 1,
      "name": "CBB $5 5-Player",
      "payouts": [
@@ -24345,7 +25072,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199107872,
+     "id": 199120757,
      "max_per_user": 1,
      "name": "CBB $5 5-Player",
      "payouts": [
@@ -24366,7 +25093,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199107838,
+     "id": 199120731,
      "max_per_user": 1,
      "name": "CBB $5 3-Player",
      "payouts": [
@@ -24382,7 +25109,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199107839,
+     "id": 199120732,
      "max_per_user": 1,
      "name": "CBB $5 3-Player",
      "payouts": [
@@ -24398,7 +25125,7 @@
     {
      "entries": 0,
      "entry_fee": 5,
-     "id": 199108644,
+     "id": 199120733,
      "max_per_user": 1,
      "name": "CBB $5 3-Player",
      "payouts": [
@@ -24414,7 +25141,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107858,
+     "id": 199120747,
      "max_per_user": 1,
      "name": "CBB $2 50-50",
      "prizes": 36.0,
@@ -24423,7 +25150,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107883,
+     "id": 199120766,
      "max_per_user": 1,
      "name": "CBB $2 50-50",
      "prizes": 18.0,
@@ -24432,7 +25159,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107939,
+     "id": 199120779,
      "max_per_user": 1,
      "name": "CBB $2 50-50",
      "prizes": 7.2,
@@ -24441,7 +25168,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107940,
+     "id": 199120780,
      "max_per_user": 1,
      "name": "CBB $2 50-50",
      "prizes": 7.2,
@@ -24450,7 +25177,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107867,
+     "id": 199120752,
      "max_per_user": 1,
      "name": "CBB $2 5-Player",
      "prizes": 9.0,
@@ -24459,7 +25186,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107868,
+     "id": 199120753,
      "max_per_user": 1,
      "name": "CBB $2 5-Player",
      "prizes": 9.0,
@@ -24468,7 +25195,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107869,
+     "id": 199120754,
      "max_per_user": 1,
      "name": "CBB $2 5-Player",
      "prizes": 9.0,
@@ -24477,7 +25204,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107834,
+     "id": 199120728,
      "max_per_user": 1,
      "name": "CBB $2 3-Player",
      "prizes": 5.4,
@@ -24486,7 +25213,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107835,
+     "id": 199120729,
      "max_per_user": 1,
      "name": "CBB $2 3-Player",
      "prizes": 5.4,
@@ -24495,7 +25222,7 @@
     {
      "entries": 0,
      "entry_fee": 2,
-     "id": 199107836,
+     "id": 199120730,
      "max_per_user": 1,
      "name": "CBB $2 3-Player",
      "prizes": 5.4,
@@ -24504,7 +25231,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107857,
+     "id": 199120746,
      "max_per_user": 1,
      "name": "CBB $1 50-50",
      "prizes": 18.0,
@@ -24513,7 +25240,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107881,
+     "id": 199120764,
      "max_per_user": 1,
      "name": "CBB $1 50-50",
      "prizes": 9.0,
@@ -24522,7 +25249,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107882,
+     "id": 199120765,
      "max_per_user": 1,
      "name": "CBB $1 50-50",
      "prizes": 9.0,
@@ -24531,7 +25258,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107937,
+     "id": 199120777,
      "max_per_user": 1,
      "name": "CBB $1 50-50",
      "prizes": 3.6,
@@ -24540,7 +25267,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107938,
+     "id": 199120778,
      "max_per_user": 1,
      "name": "CBB $1 50-50",
      "prizes": 3.6,
@@ -24549,7 +25276,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107864,
+     "id": 199120749,
      "max_per_user": 1,
      "name": "CBB $1 5-Player",
      "prizes": 4.5,
@@ -24558,7 +25285,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107865,
+     "id": 199120750,
      "max_per_user": 1,
      "name": "CBB $1 5-Player",
      "prizes": 4.5,
@@ -24567,7 +25294,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107866,
+     "id": 199120751,
      "max_per_user": 1,
      "name": "CBB $1 5-Player",
      "prizes": 4.5,
@@ -24576,7 +25303,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107831,
+     "id": 199120725,
      "max_per_user": 1,
      "name": "CBB $1 3-Player",
      "prizes": 2.7,
@@ -24585,7 +25312,7 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107832,
+     "id": 199120726,
      "max_per_user": 1,
      "name": "CBB $1 3-Player",
      "prizes": 2.7,
@@ -24594,14 +25321,31 @@
     {
      "entries": 0,
      "entry_fee": 1,
-     "id": 199107833,
+     "id": 199120727,
      "max_per_user": 1,
      "name": "CBB $1 3-Player",
      "prizes": 2.7,
      "size": 3
+    },
+    {
+     "entries": 5,
+     "entry_fee": 25,
+     "full": true,
+     "id": 199107648,
+     "max_per_user": 1,
+     "name": "CBB $25 Winner Take All [$110 to 1st]",
+     "payouts": [
+      [
+       1,
+       1,
+       110.0
+      ]
+     ],
+     "prizes": 110.0,
+     "size": 5
     }
    ],
-   "contests_at": "2026-12-22T23:23:42+00:00",
+   "contests_at": "2026-12-23T11:25:15+00:00",
    "day": "2026-12-23",
    "draft_group_id": 158520,
    "games": 5,
@@ -24678,7 +25422,7 @@
       "pre": 33.3,
       "qmin": 33.0
      },
-     "min_pre": 33.33,
+     "min_pre": 33.34,
      "min_raw": 34.2,
      "miss": 10.9,
      "miss_dk": 10.6,
@@ -24702,7 +25446,7 @@
       "baseline": 1.072,
       "game_adj": 0.99,
       "games": 12,
-      "matchup": 0.9957,
+      "matchup": 0.996,
       "ppm": 1.086,
       "vegas": 1.027
      },
@@ -24748,8 +25492,8 @@
      "espn": "5075625",
      "espn_team": "2599",
      "event": "401920577",
-     "fp": 32.2,
-     "fp_base": 30.5,
+     "fp": 32.4,
+     "fp_base": 30.7,
      "fp_blend": 30.4,
      "fp_dk": 30.4,
      "fp_dk_f1_from": 31.2,
@@ -24808,9 +25552,9 @@
       "pre": 31.5,
       "qmin": 31.3
      },
-     "min_pre": 31.49,
+     "min_pre": 31.5,
      "min_raw": 33.1,
-     "miss": 9.4,
+     "miss": 9.5,
      "miss_dk": 9.9,
      "miya_ppm": 0.983,
      "moved": true,
@@ -24827,20 +25571,20 @@
      "p_play_why": "",
      "position": "F",
      "poss": 447.0,
-     "ppm": 0.926,
+     "ppm": 0.933,
      "ppm_parts": {
       "baseline": 1.104,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9377,
-      "ppm": 0.973,
-      "vegas": 0.9604
+      "matchup": 0.936,
+      "ppm": 0.975,
+      "vegas": 0.9634
      },
      "prior": "2025-26 auburn-tigers",
      "qmin": 32.1,
      "roster": "F/UTIL",
-     "ruler_fp": 32.6,
-     "ruler_fp_gate": 33.45,
+     "ruler_fp": 32.8,
+     "ruler_fp_gate": 33.55,
      "ruler_min": 33.6,
      "sal_prev": 9100,
      "salary": 9100,
@@ -24859,7 +25603,7 @@
       55.5,
       29.5
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
@@ -24938,7 +25682,7 @@
       "pre": 34.0,
       "qmin": 33.7
      },
-     "min_pre": 33.97,
+     "min_pre": 33.98,
      "min_raw": 35.2,
      "miss": 9.0,
      "miss_dk": 10.8,
@@ -24960,8 +25704,8 @@
       "baseline": 1.098,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9908,
-      "ppm": 1.081,
+      "matchup": 0.99,
+      "ppm": 1.08,
       "vegas": 1.015
      },
      "prior": "2025-26 new-mexico-lobos",
@@ -25064,9 +25808,9 @@
       "final": 34.3,
       "form": 35.2,
       "pre": 33.6,
-      "qmin": 32.0
+      "qmin": 32.1
      },
-     "min_pre": 33.6,
+     "min_pre": 33.61,
      "min_raw": 35.3,
      "miss": 8.7,
      "miss_dk": 8.9,
@@ -25090,7 +25834,7 @@
       "baseline": 1.002,
       "game_adj": 0.947,
       "games": 13,
-      "matchup": 0.9172,
+      "matchup": 0.917,
       "ppm": 0.833,
       "vegas": 0.9574
      },
@@ -25137,11 +25881,11 @@
      "espn": "5292585",
      "espn_team": "41",
      "event": "401920578",
-     "fp": 38.5,
+     "fp": 38.4,
      "fp_base": 39.1,
      "fp_blend": 32.9,
      "fp_dk": 32.9,
-     "fp_dk_f1_from": 34.0,
+     "fp_dk_f1_from": 34.1,
      "fp_gate": 32.9,
      "fragile": false,
      "game": "GU@UCONN",
@@ -25180,7 +25924,7 @@
      "min": 37.5,
      "min_avg": 30.8,
      "min_cv": 0.2,
-     "min_f1_from": 34.9,
+     "min_f1_from": 35.0,
      "min_last5": [
       38.0,
       31.0,
@@ -25188,22 +25932,22 @@
       29.0,
       38.0
      ],
-     "min_old": 34.9,
+     "min_old": 35.0,
      "min_parts": {
-      "final": 34.9,
+      "final": 35.0,
       "form": 33.2,
-      "pre": 33.5,
+      "pre": 33.6,
       "qmin": 33.9
      },
      "min_poss": 13.9,
-     "min_pre": 33.54,
+     "min_pre": 33.55,
      "min_raw": 33.3,
      "miss": 10.3,
      "miss_dk": 9.8,
      "miya_ppm": 0.94,
      "name": "Colben Landrew",
      "obpr": 2.3,
-     "old_fp": 34.0,
+     "old_fp": 34.1,
      "old_ppm": 0.974,
      "opp": "GU",
      "ou": 148.5,
@@ -25219,8 +25963,8 @@
       "baseline": 0.981,
       "game_adj": 0.99,
       "games": 12,
-      "matchup": 0.9768,
-      "ppm": 0.974,
+      "matchup": 0.977,
+      "ppm": 0.975,
       "vegas": 1.027
      },
      "qmin": 39.1,
@@ -25346,8 +26090,8 @@
       "baseline": 1.123,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9851,
-      "ppm": 1.173,
+      "matchup": 0.9845,
+      "ppm": 1.172,
       "vegas": 1.0834
      },
      "prior": "2025-26 buffalo-bulls",
@@ -25437,9 +26181,9 @@
      "min": 26.4,
      "min_avg": 29.5,
      "min_ctx": {
-      "45463632": 25.41,
-      "45463636": 25.41,
-      "45463678": 25.41,
+      "45463632": 25.42,
+      "45463636": 25.42,
+      "45463678": 25.42,
       "45463728": 23.05
      },
      "min_cv": 0.31,
@@ -25458,7 +26202,7 @@
       "pre": 26.4,
       "qmin": 26.3
      },
-     "min_pre": 26.42,
+     "min_pre": 26.43,
      "min_raw": 30.5,
      "miss": 7.2,
      "miss_dk": 7.8,
@@ -25586,7 +26330,7 @@
       "pre": 30.6,
       "qmin": 31.1
      },
-     "min_pre": 30.58,
+     "min_pre": 30.59,
      "min_raw": 30.5,
      "miss": 8.9,
      "miss_dk": 9.2,
@@ -25610,7 +26354,7 @@
       "baseline": 0.995,
       "game_adj": 0.99,
       "games": 12,
-      "matchup": 0.9922,
+      "matchup": 0.9927,
       "ppm": 1.004,
       "vegas": 1.027
      },
@@ -25656,12 +26400,12 @@
      "espn": "5214635",
      "espn_team": "2599",
      "event": "401920577",
-     "fp": 29.9,
-     "fp_base": 29.6,
-     "fp_blend": 30.0,
-     "fp_dk": 30.0,
-     "fp_dk_f1_from": 30.8,
-     "fp_gate": 30.0,
+     "fp": 30.1,
+     "fp_base": 29.8,
+     "fp_blend": 30.1,
+     "fp_dk": 30.1,
+     "fp_dk_f1_from": 30.9,
+     "fp_gate": 30.1,
      "fragile": false,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -25715,15 +26459,15 @@
       "qmin": 34.4
      },
      "min_poss": 20.7,
-     "min_pre": 34.39,
+     "min_pre": 34.4,
      "min_raw": 36.3,
      "miss": 8.4,
-     "miss_dk": 9.4,
+     "miss_dk": 9.3,
      "miya_ppm": 0.831,
      "name": "Quinn Ellis",
      "obpr": 4.98,
-     "old_fp": 30.8,
-     "old_ppm": 0.868,
+     "old_fp": 30.9,
+     "old_ppm": 0.87,
      "opp": "SHU",
      "ou": 142.5,
      "out_from": "Zsombor Maronka, Donnie Freeman",
@@ -25733,19 +26477,19 @@
      "p_play_why": "thin sample (13 games)",
      "position": "G",
      "poss": 492.0,
-     "ppm": 0.776,
+     "ppm": 0.781,
      "ppm_parts": {
       "baseline": 0.976,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9463,
-      "ppm": 0.869,
-      "vegas": 0.9604
+      "matchup": 0.9446,
+      "ppm": 0.87,
+      "vegas": 0.9634
      },
      "qmin": 37.5,
      "roster": "G/UTIL",
-     "ruler_fp": 28.4,
-     "ruler_fp_gate": 30.25,
+     "ruler_fp": 28.6,
+     "ruler_fp_gate": 30.35,
      "ruler_min": 37.0,
      "sal_prev": 8300,
      "salary": 8200,
@@ -25764,13 +26508,13 @@
       32.0,
       27.75
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "miya",
      "team": "STJN",
      "team_rank": 14,
      "tv": "FS1",
      "ud": null,
-     "value": 3.66
+     "value": 3.67
     },
     "45463622": {
      "bpr": 2.56,
@@ -25844,7 +26588,7 @@
       "pre": 30.5,
       "qmin": 31.0
      },
-     "min_pre": 30.54,
+     "min_pre": 30.55,
      "min_raw": 31.0,
      "miss": 9.4,
      "miss_dk": 9.3,
@@ -25866,7 +26610,7 @@
       "baseline": 0.924,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9826,
+      "matchup": 0.9819,
       "ppm": 0.963,
       "vegas": 1.0834
      },
@@ -25976,7 +26720,7 @@
       "pre": 31.3,
       "qmin": 31.9
      },
-     "min_pre": 31.33,
+     "min_pre": 31.34,
      "min_raw": 32.7,
      "miss": 9.1,
      "miss_dk": 9.5,
@@ -25998,8 +26742,8 @@
       "baseline": 1.016,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.987,
-      "ppm": 1.063,
+      "matchup": 0.9864,
+      "ppm": 1.062,
       "vegas": 1.0834
      },
      "prior": "2025-26 oregon-state-beavers",
@@ -26088,7 +26832,7 @@
       ]
      ],
      "last_min": 33.8,
-     "min": 32.3,
+     "min": 32.4,
      "min_avg": 29.5,
      "min_ctx": {
       "45463734": 29.88
@@ -26107,9 +26851,9 @@
       "final": 28.9,
       "form": 29.5,
       "pre": 30.0,
-      "qmin": 30.5
+      "qmin": 30.6
      },
-     "min_pre": 30.0,
+     "min_pre": 30.01,
      "min_raw": 31.1,
      "miss": 8.9,
      "miss_dk": 9.8,
@@ -26131,7 +26875,7 @@
       "baseline": 1.096,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9733,
+      "matchup": 0.9729,
       "ppm": 1.059,
       "vegas": 1.0138
      },
@@ -26179,7 +26923,7 @@
      "espn_team": "46",
      "event": "401920578",
      "fp": 25.9,
-     "fp_base": 24.8,
+     "fp_base": 24.7,
      "fp_blend": 23.6,
      "fp_dk": 23.6,
      "fp_dk_f1_from": 24.0,
@@ -26219,7 +26963,7 @@
       ]
      ],
      "last_min": 16.7,
-     "min": 36.5,
+     "min": 36.6,
      "min_avg": 33.5,
      "min_cv": 0.1,
      "min_f1_from": 33.4,
@@ -26237,7 +26981,7 @@
       "pre": 32.9,
       "qmin": 31.1
      },
-     "min_pre": 32.85,
+     "min_pre": 32.86,
      "min_raw": 34.4,
      "miss": 7.2,
      "miss_dk": 7.3,
@@ -26261,7 +27005,7 @@
       "baseline": 0.868,
       "game_adj": 0.947,
       "games": 13,
-      "matchup": 0.9123,
+      "matchup": 0.9122,
       "ppm": 0.718,
       "vegas": 0.9574
      },
@@ -26390,8 +27134,8 @@
       "baseline": 1.088,
       "game_adj": 0.979,
       "games": 10,
-      "matchup": 0.9848,
-      "ppm": 1.065,
+      "matchup": 0.9839,
+      "ppm": 1.064,
       "vegas": 1.015
      },
      "prior": "2025-26 uc-san-diego-tritons",
@@ -26522,7 +27266,7 @@
       "baseline": 1.045,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9254,
+      "matchup": 0.9253,
       "ppm": 0.888,
       "vegas": 0.9376
      },
@@ -26615,7 +27359,7 @@
       "pre": 16.6,
       "qmin": 16.0
      },
-     "min_pre": 16.6,
+     "min_pre": 16.61,
      "miss": 8.3,
      "miss_dk": 10.1,
      "miya_ppm": 0.731,
@@ -26634,7 +27378,7 @@
       "baseline": 0.952,
       "game_adj": 0.99,
       "games": 3,
-      "matchup": 0.9849,
+      "matchup": 0.9853,
       "ppm": 0.954,
       "vegas": 1.027
      },
@@ -26759,7 +27503,7 @@
       "baseline": 0.977,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9194,
+      "matchup": 0.9193,
       "ppm": 0.824,
       "vegas": 0.9376
      },
@@ -26805,12 +27549,12 @@
      "espn": "5095152",
      "espn_team": "2599",
      "event": "401920577",
-     "fp": 29.6,
-     "fp_base": 26.3,
-     "fp_blend": 27.8,
-     "fp_dk": 27.8,
-     "fp_dk_f1_from": 28.5,
-     "fp_gate": 27.8,
+     "fp": 29.8,
+     "fp_base": 26.5,
+     "fp_blend": 27.9,
+     "fp_dk": 27.9,
+     "fp_dk_f1_from": 28.6,
+     "fp_gate": 27.9,
      "fragile": true,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -26873,8 +27617,8 @@
      "moved": true,
      "name": "Tounde Yessoufou",
      "obpr": 4.87,
-     "old_fp": 28.5,
-     "old_ppm": 1.007,
+     "old_fp": 28.6,
+     "old_ppm": 1.011,
      "opp": "SHU",
      "ou": 142.5,
      "out_from": "Zsombor Maronka, Donnie Freeman",
@@ -26884,20 +27628,20 @@
      "p_play_why": "",
      "position": "G",
      "poss": 374.0,
-     "ppm": 0.963,
+     "ppm": 0.97,
      "ppm_parts": {
       "baseline": 1.135,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9448,
-      "ppm": 1.008,
-      "vegas": 0.9604
+      "matchup": 0.9433,
+      "ppm": 1.01,
+      "vegas": 0.9634
      },
      "prior": "2025-26 baylor-bears",
      "qmin": 30.3,
      "roster": "G/UTIL",
-     "ruler_fp": 26.2,
-     "ruler_fp_gate": 28.2,
+     "ruler_fp": 26.4,
+     "ruler_fp_gate": 28.3,
      "ruler_min": 28.4,
      "sal_prev": 7200,
      "salary": 7200,
@@ -26916,13 +27660,13 @@
       10.5,
       29.25
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
      "tv": "FS1",
      "ud": null,
-     "value": 3.86
+     "value": 3.87
     },
     "45463640": {
      "bpr": 3.56,
@@ -27024,7 +27768,7 @@
       "baseline": 0.831,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9898,
+      "matchup": 0.9889,
       "ppm": 0.817,
       "vegas": 1.015
      },
@@ -27072,10 +27816,10 @@
      "event": "401920576",
      "fp": 29.2,
      "fp_base": 26.6,
-     "fp_blend": 26.0,
-     "fp_dk": 26.0,
-     "fp_dk_f1_from": 26.9,
-     "fp_gate": 26.0,
+     "fp_blend": 26.1,
+     "fp_dk": 26.1,
+     "fp_dk_f1_from": 27.0,
+     "fp_gate": 26.1,
      "fragile": false,
      "game": "MARQ@BUTLE",
      "game_start": "2026-12-23T23:00Z",
@@ -27126,7 +27870,7 @@
      "min_parts": {
       "final": 30.0,
       "form": 29.3,
-      "pre": 30.0,
+      "pre": 30.1,
       "qmin": 30.8
      },
      "min_pre": 30.05,
@@ -27137,8 +27881,8 @@
      "moved": false,
      "name": "Royce Parham",
      "obpr": 2.94,
-     "old_fp": 26.9,
-     "old_ppm": 0.897,
+     "old_fp": 27.0,
+     "old_ppm": 0.9,
      "opp": "BUTLE",
      "ou": 146.5,
      "p_dd": 0.101,
@@ -27151,8 +27895,8 @@
       "baseline": 0.946,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9562,
-      "ppm": 0.897,
+      "matchup": 0.9573,
+      "ppm": 0.898,
       "vegas": 1.0138
      },
      "prior": "2025-26 marquette-golden-eagles",
@@ -27184,7 +27928,7 @@
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 3.71
+     "value": 3.73
     },
     "45463644": {
      "bpr": 3.07,
@@ -27258,7 +28002,7 @@
       "pre": 32.4,
       "qmin": 31.1
      },
-     "min_pre": 32.41,
+     "min_pre": 32.42,
      "min_raw": 33.7,
      "miss": 7.6,
      "miss_dk": 7.9,
@@ -27282,7 +28026,7 @@
       "baseline": 0.858,
       "game_adj": 0.947,
       "games": 13,
-      "matchup": 0.9189,
+      "matchup": 0.9188,
       "ppm": 0.715,
       "vegas": 0.9574
      },
@@ -27333,7 +28077,7 @@
      "fp_base": 21.8,
      "fp_blend": 21.3,
      "fp_dk": 21.3,
-     "fp_dk_f1_from": 21.9,
+     "fp_dk_f1_from": 22.0,
      "fp_gate": 21.3,
      "fragile": false,
      "game": "ORST@STC",
@@ -27400,8 +28144,8 @@
      "moved": false,
      "name": "Elijah Mahi",
      "obpr": 3.17,
-     "old_fp": 21.9,
-     "old_ppm": 0.936,
+     "old_fp": 22.0,
+     "old_ppm": 0.94,
      "opp": "ORST",
      "ou": 167.5,
      "p_dd": 0.008,
@@ -27414,8 +28158,8 @@
       "baseline": 0.98,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9798,
-      "ppm": 0.937,
+      "matchup": 0.9809,
+      "ppm": 0.939,
       "vegas": 0.9976
      },
      "prior": "2025-26 santa-clara-broncos",
@@ -27524,7 +28268,7 @@
       "pre": 28.3,
       "qmin": 29.4
      },
-     "min_pre": 28.33,
+     "min_pre": 28.34,
      "min_raw": 28.2,
      "miss": 7.9,
      "miss_dk": 9.4,
@@ -27546,8 +28290,8 @@
       "baseline": 0.913,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9838,
-      "ppm": 0.953,
+      "matchup": 0.9832,
+      "ppm": 0.952,
       "vegas": 1.0834
      },
      "prior": "2025-26 san-francisco-dons",
@@ -27677,7 +28421,7 @@
       "baseline": 1.093,
       "game_adj": 0.947,
       "games": 13,
-      "matchup": 0.909,
+      "matchup": 0.9091,
       "ppm": 0.901,
       "vegas": 0.9574
      },
@@ -27805,8 +28549,8 @@
       "baseline": 0.962,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9575,
-      "ppm": 0.914,
+      "matchup": 0.9584,
+      "ppm": 0.915,
       "vegas": 1.0138
      },
      "prior": "2025-26 marquette-golden-eagles",
@@ -27912,7 +28656,7 @@
       "pre": 27.0,
       "qmin": 29.3
      },
-     "min_pre": 26.99,
+     "min_pre": 27.0,
      "min_raw": 25.3,
      "miss": 9.2,
      "miss_dk": 8.1,
@@ -27934,8 +28678,8 @@
       "baseline": 0.991,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.958,
-      "ppm": 0.943,
+      "matchup": 0.9591,
+      "ppm": 0.944,
       "vegas": 1.0138
      },
      "prior": "2025-26 louisville-cardinals",
@@ -28023,7 +28767,7 @@
       ]
      ],
      "last_min": 30.5,
-     "min": 32.6,
+     "min": 32.7,
      "min_avg": 30.3,
      "min_ctx": {
       "45463734": 30.14
@@ -28044,7 +28788,7 @@
       "pre": 30.2,
       "qmin": 29.9
      },
-     "min_pre": 30.24,
+     "min_pre": 30.25,
      "min_raw": 31.9,
      "miss": 7.8,
      "miss_dk": 8.8,
@@ -28066,7 +28810,7 @@
       "baseline": 0.912,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9798,
+      "matchup": 0.9797,
       "ppm": 0.887,
       "vegas": 1.0138
      },
@@ -28171,9 +28915,9 @@
       "final": 24.6,
       "form": 24.3,
       "pre": 24.9,
-      "qmin": 25.5
+      "qmin": 25.6
      },
-     "min_pre": 24.94,
+     "min_pre": 24.95,
      "min_raw": 24.7,
      "miss": 9.8,
      "miss_dk": 8.4,
@@ -28197,7 +28941,7 @@
       "baseline": 1.023,
       "game_adj": 0.99,
       "games": 12,
-      "matchup": 0.974,
+      "matchup": 0.9741,
       "ppm": 1.013,
       "vegas": 1.027
      },
@@ -28332,8 +29076,8 @@
       "baseline": 0.968,
       "game_adj": 0.979,
       "games": 11,
-      "matchup": 0.9146,
-      "ppm": 0.813,
+      "matchup": 0.9144,
+      "ppm": 0.812,
       "vegas": 0.9376
      },
      "prior": "2025-26 north-dakota-state-bison",
@@ -28377,7 +29121,7 @@
      "espn": "5313100",
      "espn_team": "2541",
      "event": "401917589",
-     "fp": 17.0,
+     "fp": 16.9,
      "fp_base": 16.0,
      "fp_blend": 16.5,
      "fp_dk": 16.5,
@@ -28460,8 +29204,8 @@
       "baseline": 0.808,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9816,
-      "ppm": 0.774,
+      "matchup": 0.9826,
+      "ppm": 0.775,
       "vegas": 0.9976
      },
      "qmin": 25.0,
@@ -28509,10 +29253,10 @@
      "event": "401929173",
      "fp": 23.0,
      "fp_base": 22.9,
-     "fp_blend": 20.7,
-     "fp_dk": 20.7,
-     "fp_dk_f1_from": 22.7,
-     "fp_gate": 20.7,
+     "fp_blend": 20.6,
+     "fp_dk": 20.6,
+     "fp_dk_f1_from": 22.6,
+     "fp_gate": 20.6,
      "fragile": false,
      "game": "UNM@BSU",
      "game_start": "2026-12-23T20:30Z",
@@ -28574,8 +29318,8 @@
      "moved": false,
      "name": "Uriah Tenette",
      "obpr": 3.0,
-     "old_fp": 22.7,
-     "old_ppm": 0.783,
+     "old_fp": 22.6,
+     "old_ppm": 0.779,
      "opp": "BSU",
      "ou": 163.5,
      "p_dd": 0.008,
@@ -28588,8 +29332,8 @@
       "baseline": 0.794,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.991,
-      "ppm": 0.782,
+      "matchup": 0.9901,
+      "ppm": 0.781,
       "vegas": 1.015
      },
      "prior": "2025-26 new-mexico-lobos",
@@ -28620,7 +29364,7 @@
      "team_rank": null,
      "tv": null,
      "ud": null,
-     "value": 3.51
+     "value": 3.49
     },
     "45463666": {
      "bpr": 0.01,
@@ -28723,7 +29467,7 @@
       "baseline": 0.818,
       "game_adj": 0.979,
       "games": 7,
-      "matchup": 0.921,
+      "matchup": 0.9209,
       "ppm": 0.691,
       "vegas": 0.9376
      },
@@ -28764,12 +29508,12 @@
      "espn": "5107148",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 22.9,
-     "fp_base": 21.5,
-     "fp_blend": 19.6,
-     "fp_dk": 19.6,
-     "fp_dk_f1_from": 20.3,
-     "fp_gate": 19.6,
+     "fp": 22.7,
+     "fp_base": 21.4,
+     "fp_blend": 19.5,
+     "fp_dk": 19.5,
+     "fp_dk_f1_from": 20.2,
+     "fp_gate": 19.5,
      "fragile": false,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -28827,16 +29571,16 @@
       "pre": 28.0,
       "qmin": 27.6
      },
-     "min_pre": 27.96,
+     "min_pre": 27.97,
      "min_raw": 29.4,
-     "miss": 7.9,
+     "miss": 7.8,
      "miss_dk": 7.5,
      "miya_ppm": 0.861,
      "moved": true,
      "name": "Roddie Anderson",
      "obpr": 0.83,
-     "old_fp": 20.3,
-     "old_ppm": 0.775,
+     "old_fp": 20.2,
+     "old_ppm": 0.771,
      "opp": "STJN",
      "ou": 142.5,
      "out_from": "Simeon Wilcher",
@@ -28846,20 +29590,20 @@
      "p_play_why": "last game 4 days ago",
      "position": "G",
      "poss": 334.0,
-     "ppm": 0.813,
+     "ppm": 0.807,
      "ppm_parts": {
       "baseline": 0.844,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9543,
-      "ppm": 0.775,
-      "vegas": 0.9832
+      "matchup": 0.9537,
+      "ppm": 0.772,
+      "vegas": 0.9802
      },
      "prior": "2025-26 xavier-musketeers",
      "qmin": 29.2,
      "roster": "G/UTIL",
-     "ruler_fp": 23.6,
-     "ruler_fp_gate": 23.6,
+     "ruler_fp": 23.4,
+     "ruler_fp_gate": 23.4,
      "ruler_min": 29.7,
      "sal_prev": 6200,
      "salary": 5700,
@@ -28878,13 +29622,13 @@
       29.0,
       28.0
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 3.44
+     "value": 3.42
     },
     "45463670": {
      "bpr": 3.09,
@@ -28939,7 +29683,7 @@
       ]
      ],
      "last_min": 13.0,
-     "min": 30.1,
+     "min": 30.0,
      "min_avg": 28.5,
      "min_cv": 0.17,
      "min_f1_from": 26.9,
@@ -28979,7 +29723,7 @@
       "baseline": 0.995,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9782,
+      "matchup": 0.9779,
       "ppm": 0.966,
       "vegas": 1.0138
      },
@@ -29110,8 +29854,8 @@
       "baseline": 0.845,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.978,
-      "ppm": 0.821,
+      "matchup": 0.9778,
+      "ppm": 0.82,
       "vegas": 1.0138
      },
      "prior": "2025-26 boise-state-broncos",
@@ -29157,12 +29901,12 @@
      "espn": "5240539",
      "espn_team": "2599",
      "event": "401920577",
-     "fp": 26.7,
-     "fp_base": 27.0,
-     "fp_blend": 21.4,
-     "fp_dk": 21.4,
-     "fp_dk_f1_from": 22.0,
-     "fp_gate": 21.4,
+     "fp": 26.9,
+     "fp_base": 27.2,
+     "fp_blend": 21.5,
+     "fp_dk": 21.5,
+     "fp_dk_f1_from": 22.1,
+     "fp_gate": 21.5,
      "fragile": false,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -29216,7 +29960,7 @@
       "pre": 29.4,
       "qmin": 30.8
      },
-     "min_pre": 29.37,
+     "min_pre": 29.38,
      "min_raw": 29.8,
      "miss": 8.3,
      "miss_dk": 7.4,
@@ -29224,8 +29968,8 @@
      "moved": false,
      "name": "Ruben Prey",
      "obpr": 2.21,
-     "old_fp": 22.0,
-     "old_ppm": 0.746,
+     "old_fp": 22.1,
+     "old_ppm": 0.749,
      "opp": "SHU",
      "ou": 142.5,
      "out_from": "Zsombor Maronka, Donnie Freeman",
@@ -29235,20 +29979,20 @@
      "p_play_why": "",
      "position": "F",
      "poss": 379.0,
-     "ppm": 0.838,
+     "ppm": 0.843,
      "ppm_parts": {
       "baseline": 0.84,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.946,
-      "ppm": 0.747,
-      "vegas": 0.9604
+      "matchup": 0.9443,
+      "ppm": 0.748,
+      "vegas": 0.9634
      },
      "prior": "2025-26 st-johns-red-storm",
      "qmin": 33.2,
      "roster": "F/UTIL",
-     "ruler_fp": 23.0,
-     "ruler_fp_gate": 23.0,
+     "ruler_fp": 23.1,
+     "ruler_fp_gate": 23.1,
      "ruler_min": 28.6,
      "sal_prev": 4800,
      "salary": 5400,
@@ -29267,13 +30011,13 @@
       16.25,
       45.5
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
      "tv": "FS1",
      "ud": null,
-     "value": 3.96
+     "value": 3.98
     },
     "45463676": {
      "bpr": 5.06,
@@ -29289,10 +30033,10 @@
      "event": "401920576",
      "fp": 24.1,
      "fp_base": 23.1,
-     "fp_blend": 21.3,
-     "fp_dk": 21.3,
-     "fp_dk_f1_from": 22.1,
-     "fp_gate": 21.3,
+     "fp_blend": 21.4,
+     "fp_dk": 21.4,
+     "fp_dk_f1_from": 22.2,
+     "fp_gate": 21.4,
      "fragile": false,
      "game": "MARQ@BUTLE",
      "game_start": "2026-12-23T23:00Z",
@@ -29346,7 +30090,7 @@
       "pre": 27.9,
       "qmin": 29.7
      },
-     "min_pre": 27.87,
+     "min_pre": 27.88,
      "min_raw": 26.8,
      "miss": 7.7,
      "miss_dk": 7.6,
@@ -29354,8 +30098,8 @@
      "moved": false,
      "name": "Adrien Stevens",
      "obpr": 2.88,
-     "old_fp": 22.1,
-     "old_ppm": 0.804,
+     "old_fp": 22.2,
+     "old_ppm": 0.807,
      "opp": "BUTLE",
      "ou": 146.5,
      "p_dd": 0.008,
@@ -29368,8 +30112,8 @@
       "baseline": 0.848,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9562,
-      "ppm": 0.805,
+      "matchup": 0.9572,
+      "ppm": 0.806,
       "vegas": 1.0138
      },
      "prior": "2025-26 marquette-golden-eagles",
@@ -29401,7 +30145,7 @@
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 3.94
+     "value": 3.96
     },
     "45463678": {
      "bpr": 3.21,
@@ -29417,10 +30161,10 @@
      "event": "401920576",
      "fp": 19.6,
      "fp_base": 18.6,
-     "fp_blend": 16.7,
-     "fp_dk": 16.7,
-     "fp_dk_f1_from": 17.2,
-     "fp_gate": 16.7,
+     "fp_blend": 16.6,
+     "fp_dk": 16.6,
+     "fp_dk_f1_from": 17.1,
+     "fp_gate": 16.6,
      "fragile": false,
      "game": "MARQ@BUTLE",
      "game_start": "2026-12-23T23:00Z",
@@ -29459,7 +30203,7 @@
      "min": 26.2,
      "min_avg": 24.0,
      "min_ctx": {
-      "45463616": 25.81,
+      "45463616": 25.8,
       "45463632": 26.16,
       "45463636": 26.16,
       "45463728": 26.42
@@ -29488,8 +30232,8 @@
      "moved": false,
      "name": "Drayton Jones",
      "obpr": 1.57,
-     "old_fp": 17.2,
-     "old_ppm": 0.708,
+     "old_fp": 17.1,
+     "old_ppm": 0.704,
      "opp": "MARQ",
      "ou": 146.5,
      "p_dd": 0.008,
@@ -29502,7 +30246,7 @@
       "baseline": 0.837,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9193,
+      "matchup": 0.9189,
       "ppm": 0.706,
       "vegas": 0.9376
      },
@@ -29535,7 +30279,7 @@
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 3.15
+     "value": 3.13
     },
     "45463680": {
      "bpr": 5.35,
@@ -29549,12 +30293,12 @@
      "espn": "4869770",
      "espn_team": "2599",
      "event": "401920577",
-     "fp": 22.0,
-     "fp_base": 20.2,
-     "fp_blend": 20.5,
-     "fp_dk": 20.5,
-     "fp_dk_f1_from": 21.0,
-     "fp_gate": 20.5,
+     "fp": 22.1,
+     "fp_base": 20.3,
+     "fp_blend": 20.6,
+     "fp_dk": 20.6,
+     "fp_dk_f1_from": 21.1,
+     "fp_gate": 20.6,
      "fragile": false,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -29610,14 +30354,14 @@
      },
      "min_pre": 26.89,
      "min_raw": 27.0,
-     "miss": 6.9,
-     "miss_dk": 7.1,
+     "miss": 7.0,
+     "miss_dk": 7.2,
      "miya_ppm": 0.871,
      "moved": false,
      "name": "Ian Jackson",
      "obpr": 3.73,
-     "old_fp": 21.0,
-     "old_ppm": 0.792,
+     "old_fp": 21.1,
+     "old_ppm": 0.796,
      "opp": "SHU",
      "ou": 142.5,
      "out_from": "Zsombor Maronka, Donnie Freeman",
@@ -29627,20 +30371,20 @@
      "p_play_why": "",
      "position": "G",
      "poss": 393.0,
-     "ppm": 0.764,
+     "ppm": 0.769,
      "ppm_parts": {
       "baseline": 0.901,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9367,
-      "ppm": 0.794,
-      "vegas": 0.9604
+      "matchup": 0.935,
+      "ppm": 0.795,
+      "vegas": 0.9634
      },
      "prior": "2025-26 st-johns-red-storm",
      "qmin": 26.7,
      "roster": "G/UTIL",
-     "ruler_fp": 21.0,
-     "ruler_fp_gate": 21.0,
+     "ruler_fp": 21.1,
+     "ruler_fp_gate": 21.1,
      "ruler_min": 26.8,
      "sal_prev": 5900,
      "salary": 5300,
@@ -29659,13 +30403,13 @@
       10.0,
       20.25
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
      "tv": "FS1",
      "ud": null,
-     "value": 3.87
+     "value": 3.89
     },
     "45463682": {
      "bpr": 2.85,
@@ -29763,8 +30507,8 @@
       "baseline": 0.928,
       "game_adj": 0.979,
       "games": 8,
-      "matchup": 0.9825,
-      "ppm": 0.891,
+      "matchup": 0.9835,
+      "ppm": 0.892,
       "vegas": 0.9976
      },
      "prior": "2025-26 santa-clara-broncos",
@@ -29864,7 +30608,7 @@
       "pre": 31.5,
       "qmin": 32.0
      },
-     "min_pre": 31.5,
+     "min_pre": 31.51,
      "min_raw": 30.8,
      "miss": 7.2,
      "miss_dk": 7.0,
@@ -29888,7 +30632,7 @@
       "baseline": 0.671,
       "game_adj": 0.99,
       "games": 12,
-      "matchup": 0.9875,
+      "matchup": 0.9879,
       "ppm": 0.674,
       "vegas": 1.027
      },
@@ -29934,12 +30678,12 @@
      "espn": "4685685",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 16.0,
-     "fp_base": 15.1,
-     "fp_blend": 14.9,
-     "fp_dk": 14.9,
-     "fp_dk_f1_from": 13.8,
-     "fp_gate": 14.9,
+     "fp": 15.9,
+     "fp_base": 15.0,
+     "fp_blend": 14.8,
+     "fp_dk": 14.8,
+     "fp_dk_f1_from": 13.7,
+     "fp_gate": 14.8,
      "fragile": true,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -30002,8 +30746,8 @@
      "moved": true,
      "name": "Devin Williams",
      "obpr": 0.6,
-     "old_fp": 13.8,
-     "old_ppm": 0.802,
+     "old_fp": 13.7,
+     "old_ppm": 0.797,
      "opp": "STJN",
      "ou": 142.5,
      "out_from": "Simeon Wilcher",
@@ -30013,20 +30757,20 @@
      "p_play_why": "missed 1 of the team's games \u00b7 last game 4 days ago",
      "position": "F",
      "poss": 236.0,
-     "ppm": 0.862,
+     "ppm": 0.857,
      "ppm_parts": {
       "baseline": 0.875,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9498,
-      "ppm": 0.8,
-      "vegas": 0.9832
+      "matchup": 0.9491,
+      "ppm": 0.797,
+      "vegas": 0.9802
      },
      "prior": "2025-26 florida-atlantic-owls",
      "qmin": 20.4,
      "roster": "F/UTIL",
-     "ruler_fp": 15.0,
-     "ruler_fp_gate": 15.0,
+     "ruler_fp": 14.9,
+     "ruler_fp_gate": 14.9,
      "ruler_min": 18.9,
      "sal_prev": 5800,
      "salary": 5100,
@@ -30044,13 +30788,13 @@
       19.75,
       4.0
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 2.92
+     "value": 2.9
     },
     "45463688": {
      "bpr": 2.18,
@@ -30149,7 +30893,7 @@
       "baseline": 0.89,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9831,
+      "matchup": 0.9824,
       "ppm": 0.928,
       "vegas": 1.0834
      },
@@ -30256,7 +31000,7 @@
      "min_parts": {
       "final": 21.1,
       "form": 24.1,
-      "pre": 24.6,
+      "pre": 24.7,
       "qmin": 25.2
      },
      "min_pre": 24.65,
@@ -30281,8 +31025,8 @@
       "baseline": 0.892,
       "game_adj": 0.979,
       "games": 6,
-      "matchup": 0.9823,
-      "ppm": 0.856,
+      "matchup": 0.9834,
+      "ppm": 0.857,
       "vegas": 0.9976
      },
      "prior": "2025-26 santa-clara-broncos",
@@ -30405,7 +31149,7 @@
       "baseline": 0.888,
       "game_adj": 0.947,
       "games": 13,
-      "matchup": 0.894,
+      "matchup": 0.8939,
       "ppm": 0.72,
       "vegas": 0.9574
      },
@@ -30452,8 +31196,8 @@
      "espn": "5037870",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 17.5,
-     "fp_base": 16.6,
+     "fp": 17.4,
+     "fp_base": 16.5,
      "fp_blend": 18.0,
      "fp_dk": 18.0,
      "fp_dk_f1_from": 18.6,
@@ -30522,7 +31266,7 @@
      "min_pre": 28.1,
      "min_raw": 27.7,
      "miss": 7.3,
-     "miss_dk": 8.3,
+     "miss_dk": 8.4,
      "miya_ppm": 0.626,
      "moved": true,
      "name": "Rodney Brown",
@@ -30538,20 +31282,20 @@
      "p_play_why": "last game 4 days ago",
      "position": "G",
      "poss": 214.0,
-     "ppm": 0.617,
+     "ppm": 0.613,
      "ppm_parts": {
       "baseline": 0.776,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9488,
-      "ppm": 0.708,
-      "vegas": 0.9832
+      "matchup": 0.9482,
+      "ppm": 0.706,
+      "vegas": 0.9802
      },
      "prior": "2025-26 loyola-marymount-lions",
      "qmin": 31.5,
      "roster": "G/UTIL",
-     "ruler_fp": 18.5,
-     "ruler_fp_gate": 18.5,
+     "ruler_fp": 18.4,
+     "ruler_fp_gate": 18.4,
      "ruler_min": 28.0,
      "sal_prev": 4800,
      "salary": 4900,
@@ -30570,7 +31314,7 @@
       35.0,
       16.75
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
@@ -30635,10 +31379,10 @@
      "min": 20.1,
      "min_avg": 23.0,
      "min_ctx": {
-      "45463614": 20.74,
-      "45463622": 20.53,
-      "45463624": 20.53,
-      "45463648": 20.53
+      "45463614": 20.75,
+      "45463622": 20.54,
+      "45463624": 20.54,
+      "45463648": 20.54
      },
      "min_cv": 0.26,
      "min_f1_from": 19.0,
@@ -30656,7 +31400,7 @@
       "pre": 20.5,
       "qmin": 19.4
      },
-     "min_pre": 20.46,
+     "min_pre": 20.47,
      "min_raw": 21.3,
      "miss": 7.4,
      "miss_dk": 7.2,
@@ -30678,8 +31422,8 @@
       "baseline": 0.771,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9737,
-      "ppm": 0.796,
+      "matchup": 0.9728,
+      "ppm": 0.795,
       "vegas": 1.0834
      },
      "prior": "2025-26 byu-cougars",
@@ -30726,12 +31470,12 @@
      "espn": "5106288",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 15.7,
-     "fp_base": 15.0,
-     "fp_blend": 14.5,
-     "fp_dk": 14.5,
-     "fp_dk_f1_from": 15.0,
-     "fp_gate": 14.5,
+     "fp": 15.6,
+     "fp_base": 14.9,
+     "fp_blend": 14.4,
+     "fp_dk": 14.4,
+     "fp_dk_f1_from": 14.9,
+     "fp_gate": 14.4,
      "fragile": false,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -30799,8 +31543,8 @@
      "moved": false,
      "name": "Elijah Fisher",
      "obpr": 1.84,
-     "old_fp": 15.0,
-     "old_ppm": 0.718,
+     "old_fp": 14.9,
+     "old_ppm": 0.713,
      "opp": "STJN",
      "ou": 142.5,
      "p_dd": 0.008,
@@ -30808,20 +31552,20 @@
      "p_play_why": "last game 4 days ago",
      "position": "G",
      "poss": 399.0,
-     "ppm": 0.701,
+     "ppm": 0.696,
      "ppm_parts": {
       "baseline": 0.784,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.95,
-      "ppm": 0.717,
-      "vegas": 0.9832
+      "matchup": 0.9494,
+      "ppm": 0.715,
+      "vegas": 0.9802
      },
      "prior": "2025-26 seton-hall-pirates",
      "qmin": 22.4,
      "roster": "G/UTIL",
-     "ruler_fp": 15.9,
-     "ruler_fp_gate": 15.9,
+     "ruler_fp": 15.8,
+     "ruler_fp_gate": 15.8,
      "ruler_min": 23.0,
      "sal_prev": 5500,
      "salary": 4800,
@@ -30840,13 +31584,13 @@
       14.25,
       14.0
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 3.02
+     "value": 3.0
     },
     "45463700": {
      "bpr": 3.44,
@@ -30878,10 +31622,10 @@
      "min_parts": {
       "final": 0.0,
       "form": null,
-      "pre": 6.7,
-      "qmin": 6.7
+      "pre": 6.8,
+      "qmin": 6.8
      },
-     "min_pre": 6.7,
+     "min_pre": 6.75,
      "miss": 8.6,
      "miss_dk": 9.1,
      "miya_ppm": 0.723,
@@ -30979,11 +31723,11 @@
      "min": 14.8,
      "min_avg": 14.6,
      "min_ctx": {
-      "45463608": 16.61,
+      "45463608": 16.62,
       "45463630": 17.41,
-      "45463640": 16.61,
-      "45463664": 16.61,
-      "45463746": 16.61
+      "45463640": 16.62,
+      "45463664": 16.62,
+      "45463746": 16.62
      },
      "min_cv": 0.37,
      "min_f1_from": 14.6,
@@ -31001,7 +31745,7 @@
       "pre": 16.4,
       "qmin": 16.1
      },
-     "min_pre": 16.41,
+     "min_pre": 16.42,
      "min_raw": 16.8,
      "miss": 7.3,
      "miss_dk": 6.9,
@@ -31023,8 +31767,8 @@
       "baseline": 0.935,
       "game_adj": 0.979,
       "games": 10,
-      "matchup": 0.9856,
-      "ppm": 0.916,
+      "matchup": 0.9849,
+      "ppm": 0.915,
       "vegas": 1.015
      },
      "prior": "2025-26 california-golden-bears",
@@ -31148,8 +31892,8 @@
       "baseline": 0.932,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9631,
-      "ppm": 0.89,
+      "matchup": 0.9641,
+      "ppm": 0.891,
       "vegas": 1.0138
      },
      "prior": "2025-26 marquette-golden-eagles",
@@ -31277,8 +32021,8 @@
       "baseline": 0.872,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9573,
-      "ppm": 0.828,
+      "matchup": 0.9582,
+      "ppm": 0.829,
       "vegas": 1.0138
      },
      "prior": "2025-26 st-thomas-tommies",
@@ -31370,7 +32114,7 @@
      "min_avg": 17.1,
      "min_ctx": {
       "45463682": 16.12,
-      "45463690": 14.58
+      "45463690": 14.59
      },
      "min_cv": 0.22,
      "min_f1_from": 12.0,
@@ -31411,8 +32155,8 @@
       "baseline": 1.025,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9763,
-      "ppm": 0.977,
+      "matchup": 0.9775,
+      "ppm": 0.978,
       "vegas": 0.9976
      },
      "prior": "2024-25 iowa-hawkeyes",
@@ -31459,8 +32203,8 @@
      "espn": "5238170",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 19.0,
-     "fp_base": 18.2,
+     "fp": 18.9,
+     "fp_base": 18.0,
      "fp_blend": 15.9,
      "fp_dk": 15.9,
      "fp_dk_f1_from": 16.4,
@@ -31524,7 +32268,7 @@
      "min_pre": 23.42,
      "min_raw": 23.5,
      "miss": 6.4,
-     "miss_dk": 5.9,
+     "miss_dk": 6.0,
      "miya_ppm": 0.862,
      "moved": false,
      "name": "Trey Parker",
@@ -31540,20 +32284,20 @@
      "p_play_why": "last game 4 days ago",
      "position": "G",
      "poss": 288.0,
-     "ppm": 0.835,
+     "ppm": 0.83,
      "ppm_parts": {
       "baseline": 0.845,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9524,
-      "ppm": 0.775,
-      "vegas": 0.9832
+      "matchup": 0.9517,
+      "ppm": 0.772,
+      "vegas": 0.9802
      },
      "prior": "2025-26 seton-hall-pirates",
      "qmin": 24.2,
      "roster": "G/UTIL",
-     "ruler_fp": 18.3,
-     "ruler_fp_gate": 18.3,
+     "ruler_fp": 18.1,
+     "ruler_fp_gate": 18.1,
      "ruler_min": 22.5,
      "sal_prev": 4600,
      "salary": 4500,
@@ -31572,7 +32316,7 @@
       14.0,
       29.25
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
@@ -31637,8 +32381,8 @@
      "min": 14.9,
      "min_avg": 12.9,
      "min_ctx": {
-      "45463682": 17.39,
-      "45463690": 16.94
+      "45463682": 17.4,
+      "45463690": 16.95
      },
      "min_cv": 0.43,
      "min_f1_from": 13.8,
@@ -31653,7 +32397,7 @@
      "min_parts": {
       "final": 13.8,
       "form": 16.2,
-      "pre": 17.2,
+      "pre": 17.3,
       "qmin": 18.3
      },
      "min_pre": 17.25,
@@ -31678,8 +32422,8 @@
       "baseline": 0.904,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9793,
-      "ppm": 0.864,
+      "matchup": 0.9803,
+      "ppm": 0.865,
       "vegas": 0.9976
      },
      "prior": "2025-26 arizona-wildcats",
@@ -31727,11 +32471,11 @@
      "espn_team": "2541",
      "event": "401917589",
      "fp": 17.8,
-     "fp_base": 16.1,
-     "fp_blend": 16.8,
-     "fp_dk": 16.8,
-     "fp_dk_f1_from": 17.3,
-     "fp_gate": 16.8,
+     "fp_base": 16.0,
+     "fp_blend": 16.9,
+     "fp_dk": 16.9,
+     "fp_dk_f1_from": 17.4,
+     "fp_gate": 16.9,
      "fragile": false,
      "game": "ORST@STC",
      "game_start": "2026-12-23T22:50Z",
@@ -31789,7 +32533,7 @@
       "pre": 28.5,
       "qmin": 28.8
      },
-     "min_pre": 28.45,
+     "min_pre": 28.46,
      "min_raw": 29.4,
      "miss": 6.1,
      "miss_dk": 6.4,
@@ -31797,8 +32541,8 @@
      "moved": false,
      "name": "Jake Ensminger",
      "obpr": 3.29,
-     "old_fp": 17.3,
-     "old_ppm": 0.692,
+     "old_fp": 17.4,
+     "old_ppm": 0.696,
      "opp": "ORST",
      "ou": 167.5,
      "p_dd": 0.008,
@@ -31811,7 +32555,7 @@
       "baseline": 0.728,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9751,
+      "matchup": 0.9763,
       "ppm": 0.694,
       "vegas": 0.9976
      },
@@ -31845,7 +32589,7 @@
      "team_rank": null,
      "tv": null,
      "ud": null,
-     "value": 3.73
+     "value": 3.76
     },
     "45463716": {
      "bpr": 1.67,
@@ -31940,8 +32684,8 @@
       "baseline": 0.756,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.977,
-      "ppm": 0.733,
+      "matchup": 0.9766,
+      "ppm": 0.732,
       "vegas": 1.0138
      },
      "prior": "2025-26 boise-state-broncos",
@@ -31987,8 +32731,8 @@
      "espn": "5243058",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 14.0,
-     "fp_base": 14.2,
+     "fp": 13.9,
+     "fp_base": 14.1,
      "fp_blend": 14.3,
      "fp_dk": 14.3,
      "fp_dk_f1_from": 13.3,
@@ -32030,7 +32774,7 @@
      "min": 17.2,
      "min_avg": 17.9,
      "min_ctx": {
-      "45463726": 18.13
+      "45463726": 18.14
      },
      "min_cv": 0.27,
      "min_f1_from": 16.0,
@@ -32049,9 +32793,9 @@
       "qmin": 18.6
      },
      "min_poss": 10.3,
-     "min_pre": 18.43,
+     "min_pre": 18.44,
      "min_raw": 18.5,
-     "miss": 6.4,
+     "miss": 6.3,
      "miss_dk": 6.5,
      "miya_ppm": 0.834,
      "name": "Terry Copeland Jr.",
@@ -32067,14 +32811,14 @@
      "p_play_why": "missed 2 of the team's games \u00b7 thin sample (11 games) \u00b7 last game 4 days ago",
      "position": "F",
      "poss": 226.0,
-     "ppm": 0.814,
+     "ppm": 0.809,
      "ppm_parts": {
       "baseline": 0.918,
       "game_adj": 0.979,
       "games": 11,
-      "matchup": 0.943,
-      "ppm": 0.833,
-      "vegas": 0.9832
+      "matchup": 0.9424,
+      "ppm": 0.83,
+      "vegas": 0.9802
      },
      "qmin": 19.9,
      "roster": "F/UTIL",
@@ -32096,7 +32840,7 @@
       18.25,
       15.0
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "miya",
      "team": "SHU",
      "team_rank": null,
@@ -32116,7 +32860,7 @@
      "espn": "5311835",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 12.1,
+     "fp": 12.0,
      "fp_base": 10.6,
      "fp_blend": 12.0,
      "fp_dk": 12.0,
@@ -32162,7 +32906,7 @@
      "min_avg": 19.3,
      "min_ctx": {
       "45463668": 17.97,
-      "45463686": 17.99,
+      "45463686": 18.0,
       "45463698": 17.97,
       "45463710": 17.97,
       "45463726": 18.69
@@ -32185,7 +32929,7 @@
      },
      "min_pre": 17.88,
      "min_raw": 17.9,
-     "miss": 6.4,
+     "miss": 6.3,
      "miss_dk": 6.3,
      "miya_ppm": 0.784,
      "moved": true,
@@ -32200,20 +32944,20 @@
      "p_play_why": "missed 1 of the team's games \u00b7 last game 4 days ago",
      "position": "G",
      "poss": 264.0,
-     "ppm": 0.723,
+     "ppm": 0.718,
      "ppm_parts": {
       "baseline": 0.791,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9486,
-      "ppm": 0.722,
-      "vegas": 0.9832
+      "matchup": 0.9479,
+      "ppm": 0.72,
+      "vegas": 0.9802
      },
      "prior": "2025-26 illinois-fighting-illini",
      "qmin": 17.7,
      "roster": "G/UTIL",
-     "ruler_fp": 11.9,
-     "ruler_fp_gate": 11.9,
+     "ruler_fp": 11.8,
+     "ruler_fp_gate": 11.8,
      "ruler_min": 15.9,
      "sal_prev": 4500,
      "salary": 4400,
@@ -32231,7 +32975,7 @@
       9.0,
       10.0
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
@@ -32335,7 +33079,7 @@
       "baseline": 0.837,
       "game_adj": 0.99,
       "games": 12,
-      "matchup": 0.9691,
+      "matchup": 0.9692,
       "ppm": 0.825,
       "vegas": 1.027
      },
@@ -32427,7 +33171,7 @@
      "min_avg": 22.2,
      "min_ctx": {
       "45463682": 22.28,
-      "45463690": 21.86
+      "45463690": 21.87
      },
      "min_cv": 0.18,
      "min_f1_from": 18.4,
@@ -32445,7 +33189,7 @@
       "pre": 22.0,
       "qmin": 21.5
      },
-     "min_pre": 21.99,
+     "min_pre": 22.0,
      "min_raw": 22.9,
      "miss": 6.4,
      "miss_dk": 7.1,
@@ -32467,7 +33211,7 @@
       "baseline": 0.811,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9817,
+      "matchup": 0.9828,
       "ppm": 0.778,
       "vegas": 0.9976
      },
@@ -32513,12 +33257,12 @@
      "espn": "4683785",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 14.1,
-     "fp_base": 14.3,
-     "fp_blend": 13.4,
-     "fp_dk": 13.4,
-     "fp_gate": 13.4,
-     "fragile": true,
+     "fp": 14.0,
+     "fp_base": 14.2,
+     "fp_blend": 13.3,
+     "fp_dk": 13.3,
+     "fp_gate": 13.3,
+     "fragile": false,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
      "gate_w": 1.0,
@@ -32584,27 +33328,27 @@
      "moved": true,
      "name": "Simeon Wilcher",
      "obpr": 0.13,
-     "old_fp": 14.3,
-     "old_ppm": 0.668,
+     "old_fp": 14.2,
+     "old_ppm": 0.664,
      "opp": "STJN",
      "ou": 142.5,
      "p_dd": 0.008,
      "position": "G",
      "poss": 310.0,
-     "ppm": 0.657,
+     "ppm": 0.653,
      "ppm_parts": {
       "baseline": 0.689,
       "game_adj": 0.979,
       "games": 8,
-      "matchup": 0.9436,
-      "ppm": 0.626,
-      "vegas": 0.9832
+      "matchup": 0.9429,
+      "ppm": 0.623,
+      "vegas": 0.9802
      },
      "prior": "2025-26 texas-longhorns",
      "qmin": 24.1,
      "roster": "G/UTIL",
-     "ruler_fp": 14.2,
-     "ruler_fp_gate": 14.2,
+     "ruler_fp": 14.1,
+     "ruler_fp_gate": 14.1,
      "ruler_min": 21.2,
      "sal_prev": 4600,
      "salary": 4300,
@@ -32618,7 +33362,7 @@
       12.75,
       30.25
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "status": "Out",
      "status_dk": "OUT",
@@ -32626,7 +33370,7 @@
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 3.12
+     "value": 3.09
     },
     "45463728": {
      "bpr": 0.57,
@@ -32728,7 +33472,7 @@
       "baseline": 0.661,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9299,
+      "matchup": 0.9297,
       "ppm": 0.564,
       "vegas": 0.9376
      },
@@ -32855,8 +33599,8 @@
       "baseline": 0.789,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9553,
-      "ppm": 0.748,
+      "matchup": 0.9564,
+      "ppm": 0.749,
       "vegas": 1.0138
      },
      "prior": "2025-26 marquette-golden-eagles",
@@ -32978,7 +33722,7 @@
       "baseline": 0.785,
       "game_adj": 0.979,
       "games": 4,
-      "matchup": 0.9746,
+      "matchup": 0.9742,
       "ppm": 0.759,
       "vegas": 1.0138
      },
@@ -33097,7 +33841,7 @@
       "baseline": 0.88,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9796,
+      "matchup": 0.9794,
       "ppm": 0.856,
       "vegas": 1.0138
      },
@@ -33228,7 +33972,7 @@
       "baseline": 0.747,
       "game_adj": 0.979,
       "games": 10,
-      "matchup": 0.9772,
+      "matchup": 0.9764,
       "ppm": 0.774,
       "vegas": 1.0834
      },
@@ -33359,7 +34103,7 @@
       "baseline": 0.79,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9899,
+      "matchup": 0.9891,
       "ppm": 0.777,
       "vegas": 1.015
      },
@@ -33486,8 +34230,8 @@
       "baseline": 0.939,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9767,
-      "ppm": 0.973,
+      "matchup": 0.976,
+      "ppm": 0.972,
       "vegas": 1.0834
      },
      "prior": "2025-26 grand-canyon-lopes",
@@ -33750,7 +34494,7 @@
       "baseline": 0.826,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9171,
+      "matchup": 0.9169,
       "ppm": 0.695,
       "vegas": 0.9376
      },
@@ -33876,8 +34620,8 @@
       "baseline": 0.689,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9858,
-      "ppm": 0.675,
+      "matchup": 0.985,
+      "ppm": 0.674,
       "vegas": 1.015
      },
      "qmin": 20.1,
@@ -33967,7 +34711,7 @@
      "min_avg": 20.3,
      "min_ctx": {
       "45463682": 18.3,
-      "45463690": 18.51
+      "45463690": 18.52
      },
      "min_cv": 0.23,
      "min_f1_from": 15.0,
@@ -34007,8 +34751,8 @@
       "baseline": 0.779,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9832,
-      "ppm": 0.748,
+      "matchup": 0.9842,
+      "ppm": 0.749,
       "vegas": 0.9976
      },
      "prior": "2025-26 kansas-state-wildcats",
@@ -34055,12 +34799,12 @@
      "espn": "5110117",
      "espn_team": "2599",
      "event": "401920577",
-     "fp": 8.2,
-     "fp_base": 7.8,
-     "fp_blend": 8.2,
-     "fp_dk": 8.2,
+     "fp": 8.3,
+     "fp_base": 7.9,
+     "fp_blend": 8.1,
+     "fp_dk": 8.1,
      "fp_dk_f1_from": 7.5,
-     "fp_gate": 8.2,
+     "fp_gate": 8.1,
      "fragile": true,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -34116,7 +34860,7 @@
      "min_poss": 5.3,
      "min_pre": 12.18,
      "min_raw": 10.6,
-     "miss": 5.1,
+     "miss": 5.2,
      "miss_dk": 5.1,
      "miya_ppm": 0.789,
      "name": "Babacar Sane",
@@ -34132,19 +34876,19 @@
      "p_play_why": "thin sample (12 games) \u00b7 missed 1 of the team's games",
      "position": "F",
      "poss": 126.0,
-     "ppm": 0.717,
+     "ppm": 0.722,
      "ppm_parts": {
       "baseline": 0.823,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9357,
-      "ppm": 0.724,
-      "vegas": 0.9604
+      "matchup": 0.9338,
+      "ppm": 0.725,
+      "vegas": 0.9634
      },
      "qmin": 10.9,
      "roster": "F/UTIL",
-     "ruler_fp": 7.3,
-     "ruler_fp_gate": 7.3,
+     "ruler_fp": 7.4,
+     "ruler_fp_gate": 7.4,
      "ruler_min": 9.8,
      "sal_prev": 4300,
      "salary": 3900,
@@ -34162,13 +34906,13 @@
       21.25,
       4.75
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "miya",
      "team": "STJN",
      "team_rank": 14,
      "tv": "FS1",
      "ud": null,
-     "value": 2.1
+     "value": 2.08
     },
     "45463752": {
      "bpr": 0.71,
@@ -34256,14 +35000,14 @@
      "p_play_why": "projected 3 min \u00b7 played 5 of 13 games \u00b7 last game 15 days ago",
      "position": "F",
      "poss": 0.0,
-     "ppm": 0.826,
+     "ppm": 0.832,
      "ppm_parts": {
       "baseline": 0.809,
       "game_adj": 0.979,
       "games": 5,
-      "matchup": 0.9399,
-      "ppm": 0.715,
-      "vegas": 0.9604
+      "matchup": 0.9381,
+      "ppm": 0.716,
+      "vegas": 0.9634
      },
      "qmin": 0.0,
      "roster": "F/UTIL",
@@ -34279,7 +35023,7 @@
       3.0,
       9.5
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "miya",
      "team": "STJN",
      "team_rank": 14,
@@ -34387,7 +35131,7 @@
       "baseline": 0.716,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.989,
+      "matchup": 0.9882,
       "ppm": 0.703,
       "vegas": 1.015
      },
@@ -34644,8 +35388,8 @@
       "baseline": 1.049,
       "game_adj": 0.979,
       "games": 8,
-      "matchup": 0.9746,
-      "ppm": 1.015,
+      "matchup": 0.9741,
+      "ppm": 1.014,
       "vegas": 1.0138
      },
      "prior": "2025-26 alabama-state-hornets",
@@ -34731,7 +35475,7 @@
      "min_avg": 17.6,
      "min_ctx": {
       "45463682": 14.19,
-      "45463690": 13.73
+      "45463690": 13.74
      },
      "min_cv": 0.35,
      "min_f1_from": 10.7,
@@ -34771,8 +35515,8 @@
       "baseline": 0.879,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9788,
-      "ppm": 0.84,
+      "matchup": 0.9798,
+      "ppm": 0.841,
       "vegas": 0.9976
      },
      "prior": "2025-26 santa-clara-broncos",
@@ -34819,12 +35563,12 @@
      "espn": "5102799",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 8.2,
-     "fp_base": 8.3,
-     "fp_blend": 7.6,
-     "fp_dk": 7.6,
-     "fp_dk_f1_from": 7.1,
-     "fp_gate": 7.6,
+     "fp": 8.1,
+     "fp_base": 8.2,
+     "fp_blend": 7.5,
+     "fp_dk": 7.5,
+     "fp_dk_f1_from": 7.0,
+     "fp_gate": 7.5,
      "fragile": true,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -34864,10 +35608,10 @@
      "min": 11.6,
      "min_avg": 10.2,
      "min_ctx": {
-      "45463668": 13.08,
-      "45463686": 13.06,
-      "45463698": 13.08,
-      "45463710": 13.08,
+      "45463668": 13.09,
+      "45463686": 13.07,
+      "45463698": 13.09,
+      "45463710": 13.09,
       "45463726": 11.72
      },
      "min_cv": 0.54,
@@ -34886,7 +35630,7 @@
       "pre": 13.2,
       "qmin": 13.6
      },
-     "min_pre": 13.16,
+     "min_pre": 13.17,
      "min_raw": 12.5,
      "miss": 5.4,
      "miss_dk": 5.0,
@@ -34894,8 +35638,8 @@
      "moved": true,
      "name": "Mayar Wol",
      "obpr": 0.31,
-     "old_fp": 7.1,
-     "old_ppm": 0.657,
+     "old_fp": 7.0,
+     "old_ppm": 0.648,
      "opp": "STJN",
      "ou": 142.5,
      "out_from": "Simeon Wilcher",
@@ -34905,14 +35649,14 @@
      "p_play_why": "#9 on his team by minutes \u00b7 last game 4 days ago",
      "position": "F",
      "poss": 90.0,
-     "ppm": 0.711,
+     "ppm": 0.706,
      "ppm_parts": {
       "baseline": 0.721,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9403,
-      "ppm": 0.653,
-      "vegas": 0.9832
+      "matchup": 0.9395,
+      "ppm": 0.65,
+      "vegas": 0.9802
      },
      "prior": "2025-26 bowling-green-falcons",
      "qmin": 16.0,
@@ -34937,13 +35681,13 @@
       13.75,
       10.5
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 2.05
+     "value": 2.03
     },
     "45463764": {
      "bpr": 1.01,
@@ -35016,7 +35760,7 @@
       "pre": 9.4,
       "qmin": 7.1
      },
-     "min_pre": 9.35,
+     "min_pre": 9.36,
      "min_raw": 10.4,
      "miss": 4.3,
      "miss_dk": 4.4,
@@ -35038,8 +35782,8 @@
       "baseline": 0.735,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9507,
-      "ppm": 0.694,
+      "matchup": 0.9519,
+      "ppm": 0.695,
       "vegas": 1.0138
      },
      "prior": "2025-26 marquette-golden-eagles",
@@ -35086,11 +35830,11 @@
      "espn_team": "2550",
      "event": "401920577",
      "fp": 7.3,
-     "fp_base": 6.6,
-     "fp_blend": 6.1,
-     "fp_dk": 6.1,
-     "fp_dk_f1_from": 5.7,
-     "fp_gate": 6.1,
+     "fp_base": 6.5,
+     "fp_blend": 6.0,
+     "fp_dk": 6.0,
+     "fp_dk_f1_from": 5.6,
+     "fp_gate": 6.0,
      "fragile": true,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -35130,10 +35874,10 @@
      "min": 11.1,
      "min_avg": 12.8,
      "min_ctx": {
-      "45463668": 12.6,
-      "45463698": 12.6,
-      "45463710": 12.6,
-      "45463726": 11.74
+      "45463668": 12.61,
+      "45463698": 12.61,
+      "45463710": 12.61,
+      "45463726": 11.75
      },
      "min_cv": 0.43,
      "min_f1_from": 10.3,
@@ -35149,18 +35893,18 @@
       "final": 10.3,
       "form": 13.0,
       "pre": 12.7,
-      "qmin": 12.3
+      "qmin": 12.4
      },
      "min_pre": 12.68,
      "min_raw": 12.7,
      "miss": 5.0,
-     "miss_dk": 4.2,
+     "miss_dk": 4.1,
      "miya_ppm": 0.747,
      "moved": true,
      "name": "Del Jones",
      "obpr": -0.3,
-     "old_fp": 5.7,
-     "old_ppm": 0.553,
+     "old_fp": 5.6,
+     "old_ppm": 0.544,
      "opp": "STJN",
      "ou": 142.5,
      "out_from": "Simeon Wilcher",
@@ -35170,14 +35914,14 @@
      "p_play_why": "#10 on his team by minutes \u00b7 played 10 of 13 games \u00b7 last game 4 days ago",
      "position": "G",
      "poss": 168.0,
-     "ppm": 0.666,
+     "ppm": 0.661,
      "ppm_parts": {
       "baseline": 0.606,
       "game_adj": 0.979,
       "games": 10,
-      "matchup": 0.9431,
-      "ppm": 0.55,
-      "vegas": 0.9832
+      "matchup": 0.9423,
+      "ppm": 0.548,
+      "vegas": 0.9802
      },
      "prior": "2025-26 radford-highlanders",
      "qmin": 13.6,
@@ -35199,13 +35943,13 @@
       1.25,
       14.0
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 1.65
+     "value": 1.62
     },
     "45463768": {
      "crowd": 186.5,
@@ -35252,7 +35996,7 @@
       "pre": 16.3,
       "qmin": 15.2
      },
-     "min_pre": 16.28,
+     "min_pre": 16.27,
      "miss": 7.1,
      "miss_dk": 7.0,
      "moved": false,
@@ -35268,7 +36012,7 @@
       "baseline": 0.787,
       "game_adj": 0.99,
       "games": 2,
-      "matchup": 0.9808,
+      "matchup": 0.9811,
       "ppm": 0.785,
       "vegas": 1.027
      },
@@ -35387,7 +36131,7 @@
       "baseline": 0.622,
       "game_adj": 0.947,
       "games": 13,
-      "matchup": 0.9036,
+      "matchup": 0.9035,
       "ppm": 0.509,
       "vegas": 0.9574
      },
@@ -35478,7 +36222,7 @@
      "min_avg": 8.1,
      "min_ctx": {
       "45463686": 7.3,
-      "45463726": 7.5
+      "45463726": 7.51
      },
      "min_cv": 0.85,
      "min_f1_from": 5.3,
@@ -35500,7 +36244,7 @@
      "min_pre": 7.23,
      "min_raw": 7.1,
      "miss": 4.6,
-     "miss_dk": 4.5,
+     "miss_dk": 4.6,
      "miya_ppm": 0.884,
      "name": "Ilay Dolinski",
      "obpr": 0.11,
@@ -35513,14 +36257,14 @@
      "p_play_why": "#13 on his team by minutes \u00b7 projected 5 min \u00b7 played 8 of 13 games",
      "position": "F",
      "poss": 63.0,
-     "ppm": 0.901,
+     "ppm": 0.895,
      "ppm_parts": {
       "baseline": 0.968,
       "game_adj": 0.979,
       "games": 8,
-      "matchup": 0.9459,
-      "ppm": 0.882,
-      "vegas": 0.9832
+      "matchup": 0.9452,
+      "ppm": 0.878,
+      "vegas": 0.9802
      },
      "qmin": 3.9,
      "roster": "F/UTIL",
@@ -35539,7 +36283,7 @@
       35.5,
       0.0
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "miya",
      "team": "SHU",
      "team_rank": null,
@@ -35606,7 +36350,7 @@
       "45463632": 10.31,
       "45463636": 10.31,
       "45463678": 10.31,
-      "45463728": 10.54
+      "45463728": 10.55
      },
      "min_cv": 0.54,
      "min_f1_from": 7.9,
@@ -35646,7 +36390,7 @@
       "baseline": 0.653,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.922,
+      "matchup": 0.9218,
       "ppm": 0.552,
       "vegas": 0.9376
      },
@@ -35694,10 +36438,10 @@
      "event": "401920576",
      "fp": 10.2,
      "fp_base": 9.1,
-     "fp_blend": 11.1,
-     "fp_dk": 11.1,
-     "fp_dk_f1_from": 10.3,
-     "fp_gate": 11.1,
+     "fp_blend": 11.2,
+     "fp_dk": 11.2,
+     "fp_dk_f1_from": 10.4,
+     "fp_gate": 11.2,
      "fragile": true,
      "game": "MARQ@BUTLE",
      "game_start": "2026-12-23T23:00Z",
@@ -35760,8 +36504,8 @@
      "moved": true,
      "name": "Colin Porter",
      "obpr": 3.65,
-     "old_fp": 10.3,
-     "old_ppm": 0.831,
+     "old_fp": 10.4,
+     "old_ppm": 0.839,
      "opp": "BUTLE",
      "ou": 146.5,
      "p_dd": 0.008,
@@ -35774,8 +36518,8 @@
       "baseline": 0.882,
       "game_adj": 0.979,
       "games": 11,
-      "matchup": 0.9534,
-      "ppm": 0.834,
+      "matchup": 0.9544,
+      "ppm": 0.835,
       "vegas": 1.0138
      },
      "prior": "2025-26 liberty-flames",
@@ -35807,7 +36551,7 @@
      "team_rank": null,
      "tv": "FS1",
      "ud": null,
-     "value": 3.08
+     "value": 3.11
     },
     "45463778": {
      "bpr": 1.16,
@@ -35821,7 +36565,7 @@
      "espn": "5044386",
      "espn_team": "2599",
      "event": "401920577",
-     "fp": 7.1,
+     "fp": 7.2,
      "fp_base": 8.1,
      "fp_blend": 7.6,
      "fp_dk": 7.6,
@@ -35879,31 +36623,31 @@
      },
      "min_poss": 7.5,
      "min_pre": 9.98,
-     "miss": 5.0,
+     "miss": 5.1,
      "miss_dk": 5.4,
      "miya_ppm": 0.702,
      "name": "Zsombor Maronka",
      "obpr": 0.98,
-     "old_fp": 7.1,
-     "old_ppm": 0.657,
+     "old_fp": 7.2,
+     "old_ppm": 0.667,
      "opp": "SHU",
      "ou": 142.5,
      "p_dd": 0.008,
      "position": "F",
      "poss": 177.0,
-     "ppm": 0.661,
+     "ppm": 0.666,
      "ppm_parts": {
       "baseline": 0.799,
       "game_adj": 0.979,
       "games": 9,
-      "matchup": 0.9384,
+      "matchup": 0.9365,
       "ppm": 0.705,
-      "vegas": 0.9604
+      "vegas": 0.9634
      },
      "qmin": 5.5,
      "roster": "F/UTIL",
-     "ruler_fp": 8.1,
-     "ruler_fp_gate": 8.1,
+     "ruler_fp": 8.2,
+     "ruler_fp_gate": 8.2,
      "ruler_min": 12.2,
      "sal_prev": 3500,
      "salary": 3500,
@@ -35918,7 +36662,7 @@
       3.25,
       21.25
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "miya",
      "status": "Out",
      "status_dk": "OUT",
@@ -35999,7 +36743,7 @@
       "qmin": 14.7
      },
      "min_poss": 8.2,
-     "min_pre": 15.19,
+     "min_pre": 15.2,
      "min_raw": 15.5,
      "miss": 5.2,
      "miss_dk": 5.1,
@@ -36022,7 +36766,7 @@
       "baseline": 0.659,
       "game_adj": 0.99,
       "games": 12,
-      "matchup": 0.9881,
+      "matchup": 0.9883,
       "ppm": 0.662,
       "vegas": 1.027
      },
@@ -36126,7 +36870,7 @@
       "qmin": 10.8
      },
      "min_poss": 5.8,
-     "min_pre": 11.42,
+     "min_pre": 11.43,
      "min_raw": 12.5,
      "miss": 5.0,
      "miss_dk": 5.4,
@@ -36147,8 +36891,8 @@
       "baseline": 0.895,
       "game_adj": 0.979,
       "games": 9,
-      "matchup": 0.9862,
-      "ppm": 0.878,
+      "matchup": 0.9854,
+      "ppm": 0.877,
       "vegas": 1.015
      },
      "qmin": 12.0,
@@ -36235,7 +36979,7 @@
       "pre": 8.9,
       "qmin": 7.0
      },
-     "min_pre": 8.94,
+     "min_pre": 8.95,
      "min_raw": 10.2,
      "miss": 4.4,
      "miss_dk": 4.3,
@@ -36256,8 +37000,8 @@
       "baseline": 0.765,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9741,
-      "ppm": 0.74,
+      "matchup": 0.9737,
+      "ppm": 0.739,
       "vegas": 1.0138
      },
      "qmin": 7.2,
@@ -36293,7 +37037,7 @@
      "espn_team": "2599",
      "event": "401920577",
      "fp": 7.5,
-     "fp_base": 6.7,
+     "fp_base": 6.8,
      "fp_blend": 8.7,
      "fp_dk": 8.7,
      "fp_dk_f1_from": 8.0,
@@ -36370,14 +37114,14 @@
      "p_play_why": "",
      "position": "G",
      "poss": 227.0,
-     "ppm": 0.585,
+     "ppm": 0.589,
      "ppm_parts": {
       "baseline": 0.773,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9338,
+      "matchup": 0.9321,
       "ppm": 0.679,
-      "vegas": 0.9604
+      "vegas": 0.9634
      },
      "prior": "2025-26 st-johns-red-storm",
      "qmin": 12.8,
@@ -36402,7 +37146,7 @@
       10.25,
       2.0
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
@@ -36501,14 +37245,14 @@
      "p_play_why": "#8 on his team by minutes",
      "position": "F",
      "poss": 172.0,
-     "ppm": 0.623,
+     "ppm": 0.627,
      "ppm_parts": {
       "baseline": 0.598,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9448,
-      "ppm": 0.531,
-      "vegas": 0.9604
+      "matchup": 0.9431,
+      "ppm": 0.532,
+      "vegas": 0.9634
      },
      "prior": "2025-26 indiana-hoosiers",
      "qmin": 12.0,
@@ -36533,7 +37277,7 @@
       7.75,
       1.5
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
@@ -36635,8 +37379,8 @@
       "baseline": 0.729,
       "game_adj": 0.979,
       "games": 14,
-      "matchup": 0.9751,
-      "ppm": 0.754,
+      "matchup": 0.9742,
+      "ppm": 0.753,
       "vegas": 1.0834
      },
      "prior": "2025-26 providence-friars",
@@ -36683,7 +37427,7 @@
      "espn": "5241721",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 6.7,
+     "fp": 6.6,
      "fp_base": 6.2,
      "fp_blend": 6.5,
      "fp_dk": 6.5,
@@ -36729,10 +37473,10 @@
      "min_avg": 10.3,
      "min_ctx": {
       "45463668": 12.41,
-      "45463686": 12.39,
+      "45463686": 12.4,
       "45463698": 12.41,
       "45463710": 12.41,
-      "45463726": 11.57
+      "45463726": 11.58
      },
      "min_cv": 0.64,
      "min_f1_from": 10.1,
@@ -36769,14 +37513,14 @@
      "p_play_why": "#11 on his team by minutes \u00b7 missed 1 of the team's games \u00b7 last game 4 days ago",
      "position": "G",
      "poss": 68.0,
-     "ppm": 0.618,
+     "ppm": 0.614,
      "ppm_parts": {
       "baseline": 0.663,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9429,
-      "ppm": 0.602,
-      "vegas": 0.9832
+      "matchup": 0.9422,
+      "ppm": 0.599,
+      "vegas": 0.9802
      },
      "prior": "2025-26 dartmouth-big-green",
      "qmin": 13.6,
@@ -36800,7 +37544,7 @@
       18.5,
       6.5
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
@@ -36897,14 +37641,14 @@
      "p_play_why": "projected 2 min \u00b7 #12 on his team by minutes \u00b7 played 6 of 13 games",
      "position": "G",
      "poss": 4.0,
-     "ppm": 0.595,
+     "ppm": 0.599,
      "ppm_parts": {
       "baseline": 0.764,
       "game_adj": 0.979,
       "games": 6,
-      "matchup": 0.9394,
-      "ppm": 0.675,
-      "vegas": 0.9604
+      "matchup": 0.9376,
+      "ppm": 0.676,
+      "vegas": 0.9634
      },
      "prior": "2025-26 mercer-bears",
      "qmin": 0.0,
@@ -36922,7 +37666,7 @@
       7.5,
       1.5
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
@@ -37022,8 +37766,8 @@
       "baseline": 0.836,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9576,
-      "ppm": 0.795,
+      "matchup": 0.9587,
+      "ppm": 0.796,
       "vegas": 1.0138
      },
      "qmin": 1.4,
@@ -37148,8 +37892,8 @@
       "baseline": 0.77,
       "game_adj": 0.979,
       "games": 5,
-      "matchup": 0.9573,
-      "ppm": 0.732,
+      "matchup": 0.9583,
+      "ppm": 0.733,
       "vegas": 1.0138
      },
      "prior": "2025-26 marquette-golden-eagles",
@@ -37253,7 +37997,7 @@
       "qmin": 6.9
      },
      "min_poss": 8.8,
-     "min_pre": 9.46,
+     "min_pre": 9.47,
      "min_raw": 11.0,
      "miss": 4.1,
      "miss_dk": 4.6,
@@ -37274,8 +38018,8 @@
       "baseline": 0.626,
       "game_adj": 0.979,
       "games": 13,
-      "matchup": 0.9817,
-      "ppm": 0.652,
+      "matchup": 0.981,
+      "ppm": 0.651,
       "vegas": 1.0834
      },
      "qmin": 8.0,
@@ -37403,7 +38147,7 @@
       "baseline": 0.784,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9845,
+      "matchup": 0.9838,
       "ppm": 0.767,
       "vegas": 1.015
      },
@@ -37511,7 +38255,7 @@
       "qmin": 3.9
      },
      "min_poss": 0.2,
-     "min_pre": 4.43,
+     "min_pre": 4.44,
      "min_raw": 5.8,
      "miss": 3.4,
      "miss_dk": 3.4,
@@ -37532,7 +38276,7 @@
       "baseline": 0.769,
       "game_adj": 0.979,
       "games": 5,
-      "matchup": 0.9207,
+      "matchup": 0.9204,
       "ppm": 0.649,
       "vegas": 0.9376
      },
@@ -37641,7 +38385,7 @@
       "baseline": 0.714,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9749,
+      "matchup": 0.9745,
       "ppm": 0.69,
       "vegas": 1.0138
      },
@@ -37737,7 +38481,7 @@
       "qmin": 6.8
      },
      "min_poss": 0.3,
-     "min_pre": 5.65,
+     "min_pre": 5.66,
      "min_raw": 5.7,
      "miss": 3.8,
      "miss_dk": 3.1,
@@ -37758,7 +38502,7 @@
       "baseline": 0.738,
       "game_adj": 0.947,
       "games": 6,
-      "matchup": 0.9039,
+      "matchup": 0.9038,
       "ppm": 0.604,
       "vegas": 0.9574
      },
@@ -37797,8 +38541,8 @@
      "espn": "5210796",
      "espn_team": "2550",
      "event": "401920577",
-     "fp": 8.2,
-     "fp_base": 10.4,
+     "fp": 8.1,
+     "fp_base": 10.3,
      "fp_blend": 8.8,
      "fp_dk": 8.8,
      "fp_dk_f1_from": 8.2,
@@ -37830,10 +38574,10 @@
      "min": 11.8,
      "min_avg": 14.0,
      "min_ctx": {
-      "45463668": 13.23,
-      "45463686": 12.63,
-      "45463698": 13.23,
-      "45463710": 13.23,
+      "45463668": 13.24,
+      "45463686": 12.64,
+      "45463698": 13.24,
+      "45463710": 13.24,
       "45463726": 11.98
      },
      "min_cv": 0.53,
@@ -37851,10 +38595,10 @@
       "qmin": 11.9
      },
      "min_poss": 0.8,
-     "min_pre": 13.4,
+     "min_pre": 13.41,
      "min_raw": 14.8,
      "miss": 5.4,
-     "miss_dk": 5.8,
+     "miss_dk": 5.9,
      "miya_ppm": 0.674,
      "name": "Darien Moore Jr.",
      "obpr": -0.34,
@@ -37869,14 +38613,14 @@
      "p_play_why": "played 3 of 13 games \u00b7 last game 15 days ago \u00b7 missed the last game",
      "position": "G",
      "poss": 18.0,
-     "ppm": 0.686,
+     "ppm": 0.681,
      "ppm_parts": {
       "baseline": 0.809,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9552,
-      "ppm": 0.744,
-      "vegas": 0.9832
+      "matchup": 0.9546,
+      "ppm": 0.741,
+      "vegas": 0.9802
      },
      "qmin": 10.8,
      "roster": "G/UTIL",
@@ -37890,7 +38634,7 @@
       6.0,
       17.75
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "miya",
      "team": "SHU",
      "team_rank": null,
@@ -37992,7 +38736,7 @@
       "baseline": 0.712,
       "game_adj": 0.99,
       "games": 9,
-      "matchup": 0.9786,
+      "matchup": 0.9788,
       "ppm": 0.708,
       "vegas": 1.027
      },
@@ -38078,7 +38822,7 @@
      "min_avg": 4.2,
      "min_ctx": {
       "45463682": 4.69,
-      "45463690": 5.03
+      "45463690": 5.04
      },
      "min_cv": 0.66,
      "min_f1_from": 3.1,
@@ -38118,7 +38862,7 @@
       "baseline": 0.817,
       "game_adj": 0.979,
       "games": 9,
-      "matchup": 0.9794,
+      "matchup": 0.9805,
       "ppm": 0.782,
       "vegas": 0.9976
      },
@@ -38240,7 +38984,7 @@
       "baseline": 0.773,
       "game_adj": 0.979,
       "games": 9,
-      "matchup": 0.9539,
+      "matchup": 0.955,
       "ppm": 0.732,
       "vegas": 1.0138
      },
@@ -38339,7 +39083,7 @@
       "final": 6.4,
       "form": 11.5,
       "pre": 8.4,
-      "qmin": 5.3
+      "qmin": 5.4
      },
      "min_pre": 8.4,
      "min_raw": 11.1,
@@ -38363,7 +39107,7 @@
       "baseline": 0.634,
       "game_adj": 0.979,
       "games": 12,
-      "matchup": 0.9784,
+      "matchup": 0.978,
       "ppm": 0.615,
       "vegas": 1.0138
      },
@@ -38460,7 +39204,7 @@
       "qmin": 7.6
      },
      "min_poss": 0.2,
-     "min_pre": 7.71,
+     "min_pre": 7.72,
      "min_raw": 7.2,
      "miss": 3.8,
      "miss_dk": 4.4,
@@ -38476,14 +39220,14 @@
      "p_play_why": "played 3 of 13 games \u00b7 last game 18 days ago \u00b7 #12 on his team by minutes",
      "position": "F",
      "poss": 4.0,
-     "ppm": 0.528,
+     "ppm": 0.525,
      "ppm_parts": {
       "baseline": 0.68,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9446,
-      "ppm": 0.618,
-      "vegas": 0.9832
+      "matchup": 0.9438,
+      "ppm": 0.616,
+      "vegas": 0.9802
      },
      "qmin": 6.9,
      "roster": "F/UTIL",
@@ -38497,7 +39241,7 @@
       2.75,
       4.5
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "miya",
      "status": "Questionable",
      "status_dk": "Q",
@@ -38573,7 +39317,7 @@
       "baseline": 0.794,
       "game_adj": 0.979,
       "games": 1,
-      "matchup": 0.9208,
+      "matchup": 0.9206,
       "ppm": 0.671,
       "vegas": 0.9376
      },
@@ -38641,7 +39385,7 @@
      "espn_team": "2550",
      "event": "401920577",
      "fp": 0.1,
-     "fp_base": 3.1,
+     "fp_base": 3.0,
      "fp_blend": 0.1,
      "fp_dk": 0.1,
      "fp_dk_f1_from": 2.5,
@@ -38715,14 +39459,14 @@
      "p_play_why": "projected 4 min \u00b7 played 4 of 13 games \u00b7 #14 on his team by minutes",
      "position": "F",
      "poss": 0.0,
-     "ppm": 0.841,
+     "ppm": 0.836,
      "ppm_parts": {
       "baseline": 0.784,
       "game_adj": 0.979,
       "games": 4,
-      "matchup": 0.9416,
-      "ppm": 0.71,
-      "vegas": 0.9832
+      "matchup": 0.9408,
+      "ppm": 0.707,
+      "vegas": 0.9802
      },
      "prior": "2025-26 western-carolina-catamounts",
      "qmin": 1.7,
@@ -38738,7 +39482,7 @@
       9.0,
       3.5
      ],
-     "spread": 7.5,
+     "spread": 8.5,
      "src": "box",
      "team": "SHU",
      "team_rank": null,
@@ -38834,7 +39578,7 @@
       "baseline": 0.738,
       "game_adj": 0.99,
       "games": 4,
-      "matchup": 0.9764,
+      "matchup": 0.9767,
       "ppm": 0.733,
       "vegas": 1.027
      },
@@ -38946,8 +39690,8 @@
       "baseline": 0.743,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9547,
-      "ppm": 0.704,
+      "matchup": 0.9558,
+      "ppm": 0.705,
       "vegas": 1.0138
      },
      "qmin": 0.0,
@@ -39026,7 +39770,7 @@
      "min_parts": {
       "final": 2.0,
       "form": 2.3,
-      "pre": 3.0,
+      "pre": 3.1,
       "qmin": 3.8
      },
      "min_pre": 3.05,
@@ -39050,8 +39794,8 @@
       "baseline": 0.707,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9861,
-      "ppm": 0.693,
+      "matchup": 0.9853,
+      "ppm": 0.692,
       "vegas": 1.015
      },
      "qmin": 2.0,
@@ -39156,7 +39900,7 @@
       "baseline": 0.734,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9263,
+      "matchup": 0.9261,
       "ppm": 0.624,
       "vegas": 0.9376
      },
@@ -39275,7 +40019,7 @@
       "baseline": 0.72,
       "game_adj": 0.979,
       "games": 5,
-      "matchup": 0.9185,
+      "matchup": 0.9183,
       "ppm": 0.607,
       "vegas": 0.9376
      },
@@ -39395,7 +40139,7 @@
       "baseline": 0.701,
       "game_adj": 0.99,
       "games": 5,
-      "matchup": 0.9788,
+      "matchup": 0.9791,
       "ppm": 0.698,
       "vegas": 1.027
      },
@@ -39493,7 +40237,7 @@
       "qmin": 2.6
      },
      "min_poss": 0.2,
-     "min_pre": 2.43,
+     "min_pre": 2.44,
      "min_raw": 2.0,
      "miss": 3.0,
      "miss_dk": 3.0,
@@ -39514,7 +40258,7 @@
       "baseline": 0.693,
       "game_adj": 0.99,
       "games": 6,
-      "matchup": 0.9766,
+      "matchup": 0.9768,
       "ppm": 0.688,
       "vegas": 1.027
      },
@@ -39608,14 +40352,14 @@
      "min_parts": {
       "final": 2.0,
       "form": 4.0,
-      "pre": 3.1,
+      "pre": 3.0,
       "qmin": 2.1
      },
      "min_poss": 0.3,
      "min_pre": 3.05,
      "min_raw": 3.9,
-     "miss": 3.2,
-     "miss_dk": 3.2,
+     "miss": 3.1,
+     "miss_dk": 3.3,
      "miya_ppm": 0.7,
      "name": "Ian Miletic",
      "obpr": -0.34,
@@ -39633,8 +40377,8 @@
       "baseline": 0.803,
       "game_adj": 0.979,
       "games": 6,
-      "matchup": 0.953,
-      "ppm": 0.759,
+      "matchup": 0.9541,
+      "ppm": 0.76,
       "vegas": 1.0138
      },
      "qmin": 0.0,
@@ -39752,8 +40496,8 @@
       "baseline": 0.885,
       "game_adj": 0.979,
       "games": 7,
-      "matchup": 0.9755,
-      "ppm": 0.916,
+      "matchup": 0.9747,
+      "ppm": 0.915,
       "vegas": 1.0834
      },
      "qmin": 0.0,
@@ -39872,7 +40616,7 @@
       "baseline": 0.751,
       "game_adj": 0.979,
       "games": 8,
-      "matchup": 0.9784,
+      "matchup": 0.9776,
       "ppm": 0.779,
       "vegas": 1.0834
      },
@@ -39996,8 +40740,8 @@
       "baseline": 0.825,
       "game_adj": 0.979,
       "games": 7,
-      "matchup": 0.9761,
-      "ppm": 0.786,
+      "matchup": 0.9773,
+      "ppm": 0.787,
       "vegas": 0.9976
      },
      "qmin": 5.9,
@@ -40111,14 +40855,14 @@
      "p_play_why": "projected 4 min \u00b7 last game 15 days ago \u00b7 missed the last game",
      "position": "F",
      "poss": 55.0,
-     "ppm": 0.571,
+     "ppm": 0.575,
      "ppm_parts": {
       "baseline": 0.656,
       "game_adj": 0.979,
       "games": 8,
-      "matchup": 0.9429,
+      "matchup": 0.9411,
       "ppm": 0.582,
-      "vegas": 0.9604
+      "vegas": 0.9634
      },
      "qmin": 2.8,
      "roster": "F/UTIL",
@@ -40137,7 +40881,7 @@
       1.5,
       4.5
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "miya",
      "team": "STJN",
      "team_rank": 14,
@@ -40216,7 +40960,7 @@
       "qmin": 6.8
      },
      "min_poss": 0.4,
-     "min_pre": 6.16,
+     "min_pre": 6.17,
      "min_raw": 6.5,
      "miss": 3.5,
      "miss_dk": 3.8,
@@ -40237,7 +40981,7 @@
       "baseline": 0.728,
       "game_adj": 0.947,
       "games": 8,
-      "matchup": 0.9067,
+      "matchup": 0.9066,
       "ppm": 0.599,
       "vegas": 0.9574
      },
@@ -40360,7 +41104,7 @@
       "baseline": 0.809,
       "game_adj": 0.979,
       "games": 8,
-      "matchup": 0.9771,
+      "matchup": 0.9767,
       "ppm": 0.785,
       "vegas": 1.0138
      },
@@ -40482,7 +41226,7 @@
       "baseline": 0.823,
       "game_adj": 0.979,
       "games": 9,
-      "matchup": 0.9747,
+      "matchup": 0.9743,
       "ppm": 0.796,
       "vegas": 1.0138
      },
@@ -40584,7 +41328,7 @@
       "pre": 4.4,
       "qmin": 5.5
      },
-     "min_pre": 4.36,
+     "min_pre": 4.37,
      "min_raw": 3.2,
      "miss": 3.3,
      "miss_dk": 4.3,
@@ -40606,7 +41350,7 @@
       "baseline": 0.83,
       "game_adj": 0.947,
       "games": 9,
-      "matchup": 0.9029,
+      "matchup": 0.9028,
       "ppm": 0.679,
       "vegas": 0.9574
      },
@@ -40734,8 +41478,8 @@
       "baseline": 0.716,
       "game_adj": 0.979,
       "games": 11,
-      "matchup": 0.9763,
-      "ppm": 0.683,
+      "matchup": 0.9774,
+      "ppm": 0.684,
       "vegas": 0.9976
      },
      "prior": "2025-26 santa-clara-broncos",
@@ -40860,7 +41604,7 @@
       "baseline": 0.765,
       "game_adj": 0.979,
       "games": 11,
-      "matchup": 0.9753,
+      "matchup": 0.9747,
       "ppm": 0.74,
       "vegas": 1.0138
      },
@@ -40943,10 +41687,10 @@
      "min_parts": {
       "final": 2.2,
       "form": 2.0,
-      "pre": 3.2,
+      "pre": 3.3,
       "qmin": 4.5
      },
-     "min_pre": 3.25,
+     "min_pre": 3.26,
      "min_raw": 2.0,
      "miss": 2.9,
      "miss_dk": 3.8,
@@ -40969,7 +41713,7 @@
       "baseline": 0.738,
       "game_adj": 0.947,
       "games": 2,
-      "matchup": 0.9066,
+      "matchup": 0.9065,
       "ppm": 0.606,
       "vegas": 0.9574
      },
@@ -41077,7 +41821,7 @@
       "baseline": 0.721,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9221,
+      "matchup": 0.9219,
       "ppm": 0.61,
       "vegas": 0.9376
      },
@@ -41192,8 +41936,8 @@
       "baseline": 0.702,
       "game_adj": 0.979,
       "games": 4,
-      "matchup": 0.9785,
-      "ppm": 0.671,
+      "matchup": 0.9796,
+      "ppm": 0.672,
       "vegas": 0.9976
      },
      "qmin": 0.0,
@@ -41279,7 +42023,7 @@
      "min_pre": 1.74,
      "min_raw": 1.2,
      "miss": 2.8,
-     "miss_dk": 3.9,
+     "miss_dk": 3.3,
      "miya_ppm": 0.594,
      "moved": false,
      "name": "Fotis Konstantinidis",
@@ -41293,14 +42037,14 @@
      "p_play_why": "projected 1 min \u00b7 played 3 of 13 games \u00b7 last game 21 days ago",
      "position": "G",
      "poss": 0.0,
-     "ppm": 0.53,
+     "ppm": 0.534,
      "ppm_parts": {
       "baseline": 0.727,
       "game_adj": 0.979,
       "games": 3,
-      "matchup": 0.9402,
+      "matchup": 0.9384,
       "ppm": 0.643,
-      "vegas": 0.9604
+      "vegas": 0.9634
      },
      "prior": "2025-26 st-johns-red-storm",
      "qmin": 0.0,
@@ -41315,7 +42059,7 @@
       1.0,
       0.0
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
@@ -41329,10 +42073,10 @@
      "espn": "4873145",
      "espn_team": "2599",
      "event": "401920577",
-     "fp": 19.0,
-     "fp_blend": 15.7,
-     "fp_dk": 15.7,
-     "fp_gate": 15.7,
+     "fp": 19.1,
+     "fp_blend": 15.8,
+     "fp_dk": 15.8,
+     "fp_gate": 15.8,
      "fragile": true,
      "game": "STJN@SHU",
      "game_start": "2026-12-24T01:00Z",
@@ -41350,35 +42094,35 @@
       "pre": 6.0,
       "qmin": 6.0
      },
-     "min_pre": 5.98,
-     "miss": 9.5,
+     "min_pre": 6.03,
+     "miss": 9.6,
      "miss_dk": 7.9,
      "moved": true,
      "name": "Donnie Freeman",
-     "old_fp": 19.4,
-     "old_ppm": 0.815,
+     "old_fp": 19.5,
+     "old_ppm": 0.819,
      "opp": "SHU",
      "ou": 142.5,
      "p_dd": 0.008,
      "position": "F",
-     "ppm": 0.799,
+     "ppm": 0.804,
      "ppm_parts": {
       "baseline": 0.748,
       "game_adj": 0.979,
       "games": 0,
-      "matchup": 0.9405,
+      "matchup": 0.9387,
       "ppm": 0.662,
-      "vegas": 0.9604
+      "vegas": 0.9634
      },
      "prior": "2025-26 syracuse-orange",
      "qmin": null,
      "roster": "F/UTIL",
-     "ruler_fp": 19.4,
-     "ruler_fp_gate": 19.4,
+     "ruler_fp": 19.5,
+     "ruler_fp_gate": 19.5,
      "ruler_min": 23.8,
      "sal_prev": 3000,
      "salary": 3000,
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "status": "Out",
      "status_dk": "OUT",
@@ -41386,7 +42130,7 @@
      "team_rank": 14,
      "tv": "FS1",
      "ud": null,
-     "value": 5.23
+     "value": 5.27
     },
     "45463876": {
      "bpr": -0.19,
@@ -41474,8 +42218,8 @@
       "baseline": 0.711,
       "game_adj": 0.979,
       "games": 4,
-      "matchup": 0.955,
-      "ppm": 0.674,
+      "matchup": 0.9561,
+      "ppm": 0.675,
       "vegas": 1.0138
      },
      "qmin": 0.0,
@@ -41584,7 +42328,7 @@
       "baseline": 0.753,
       "game_adj": 0.979,
       "games": 4,
-      "matchup": 0.9766,
+      "matchup": 0.9762,
       "ppm": 0.73,
       "vegas": 1.0138
      },
@@ -41701,8 +42445,8 @@
       "baseline": 0.759,
       "game_adj": 0.979,
       "games": 5,
-      "matchup": 0.9563,
-      "ppm": 0.72,
+      "matchup": 0.9574,
+      "ppm": 0.721,
       "vegas": 1.0138
      },
      "qmin": 0.0,
@@ -41786,7 +42530,7 @@
       "qmin": 5.1
      },
      "min_poss": 0.2,
-     "min_pre": 3.95,
+     "min_pre": 3.96,
      "min_raw": 3.1,
      "miss": 3.2,
      "miss_dk": 3.4,
@@ -41807,7 +42551,7 @@
       "baseline": 0.723,
       "game_adj": 0.947,
       "games": 3,
-      "matchup": 0.9014,
+      "matchup": 0.9013,
       "ppm": 0.591,
       "vegas": 0.9574
      },
@@ -41911,7 +42655,7 @@
       "baseline": 0.73,
       "game_adj": 0.947,
       "games": 3,
-      "matchup": 0.9066,
+      "matchup": 0.9065,
       "ppm": 0.6,
       "vegas": 0.9574
      },
@@ -42030,8 +42774,8 @@
       "baseline": 0.762,
       "game_adj": 0.979,
       "games": 6,
-      "matchup": 0.978,
-      "ppm": 0.728,
+      "matchup": 0.9791,
+      "ppm": 0.729,
       "vegas": 0.9976
      },
      "qmin": 0.0,
@@ -42145,14 +42889,14 @@
      "p_play_why": "projected 2 min \u00b7 played 5 of 13 games \u00b7 #13 on his team by minutes",
      "position": "G",
      "poss": 4.0,
-     "ppm": 0.35,
+     "ppm": 0.352,
      "ppm_parts": {
       "baseline": 0.72,
       "game_adj": 0.979,
       "games": 5,
-      "matchup": 0.9411,
+      "matchup": 0.9394,
       "ppm": 0.638,
-      "vegas": 0.9604
+      "vegas": 0.9634
      },
      "prior": "2025-26 st-johns-red-storm",
      "qmin": 0.0,
@@ -42169,7 +42913,7 @@
       0.0,
       4.75
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
@@ -42273,7 +43017,7 @@
       "baseline": 0.65,
       "game_adj": 0.99,
       "games": 9,
-      "matchup": 0.9796,
+      "matchup": 0.9798,
       "ppm": 0.647,
       "vegas": 1.027
      },
@@ -42398,7 +43142,7 @@
       "baseline": 0.712,
       "game_adj": 0.99,
       "games": 7,
-      "matchup": 0.9793,
+      "matchup": 0.9795,
       "ppm": 0.709,
       "vegas": 1.027
      },
@@ -42440,7 +43184,7 @@
      "espn_team": "2599",
      "event": "401920577",
      "fp": 0.4,
-     "fp_base": 2.5,
+     "fp_base": 2.6,
      "fp_blend": 0.5,
      "fp_dk": 0.5,
      "fp_dk_f1_from": 2.8,
@@ -42517,14 +43261,14 @@
      "p_play_why": "projected 4 min \u00b7 played 7 of 13 games \u00b7 #9 on his team by minutes",
      "position": "G",
      "poss": 39.0,
-     "ppm": 0.568,
+     "ppm": 0.572,
      "ppm_parts": {
       "baseline": 0.698,
       "game_adj": 0.979,
       "games": 7,
-      "matchup": 0.9421,
-      "ppm": 0.618,
-      "vegas": 0.9604
+      "matchup": 0.9402,
+      "ppm": 0.619,
+      "vegas": 0.9634
      },
      "prior": "2024-25 columbia-lions",
      "qmin": 4.2,
@@ -42543,7 +43287,7 @@
       0.0,
       2.0
      ],
-     "spread": -7.5,
+     "spread": -8.5,
      "src": "box",
      "team": "STJN",
      "team_rank": 14,
@@ -42643,7 +43387,7 @@
       "baseline": 0.601,
       "game_adj": 0.947,
       "games": 13,
-      "matchup": 0.9003,
+      "matchup": 0.9001,
       "ppm": 0.491,
       "vegas": 0.9574
      },
@@ -42771,8 +43515,8 @@
       "baseline": 0.716,
       "game_adj": 0.979,
       "games": 5,
-      "matchup": 0.981,
-      "ppm": 0.745,
+      "matchup": 0.9803,
+      "ppm": 0.744,
       "vegas": 1.0834
      },
      "prior": "2025-26 san-francisco-dons",

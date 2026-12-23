@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:26:31Z",
+ "generated_at": "2026-12-23T11:28:02Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,13 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 18,
-  "out_played": 33,
-  "low_played": 43,
+  "start_short": 22,
+  "out_played": 36,
+  "low_played": 45,
   "rw_not_listed": 39
  },
  "pending": [
-  "2026-12-22_158518",
   "2026-12-23_158520"
  ],
  "slates": [
@@ -1992,6 +1991,197 @@
     "ours",
     "Gajewski",
     "RotoWire"
+   ]
+  },
+  {
+   "slate": "2026-12-22_158518",
+   "date": "2026-12-22",
+   "players": [
+    {
+     "dk_id": "45432978",
+     "player": "BJ Davis",
+     "team": "CRE",
+     "proj": {
+      "US": 33.4,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 26.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45433064",
+     "player": "Jaeden Mustaf",
+     "team": "IU",
+     "proj": {
+      "US": 29.1,
+      "GJ": 25.0,
+      "RW": "no file"
+     },
+     "actual": 5.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45433227",
+     "player": "Trent Sisley",
+     "team": "IU",
+     "proj": {
+      "US": 3.5,
+      "GJ": 10.0,
+      "RW": "no file"
+     },
+     "actual": 16.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45433024",
+     "player": "Tae Davis",
+     "team": "OU",
+     "proj": {
+      "US": 0.0,
+      "GJ": 12.0,
+      "RW": "no file"
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45433195",
+     "player": "Samson Aletan",
+     "team": "PROV",
+     "proj": {
+      "US": 1.9,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 10.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45432982",
+     "player": "Alijah Arenas",
+     "team": "USC",
+     "proj": {
+      "US": 29.0,
+      "GJ": 35.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45432980",
+     "player": "Rodney Rice",
+     "team": "USC",
+     "proj": {
+      "US": 33.6,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45433068",
+     "player": "Jovan Milicevic",
+     "team": "XAV",
+     "proj": {
+      "US": 28.3,
+      "GJ": 24.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45433156",
+     "player": "Rolyns Aligbe",
+     "team": "XAV",
+     "proj": {
+      "US": 7.2,
+      "GJ": 9.0,
+      "RW": "no file"
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski"
    ]
   }
  ]
