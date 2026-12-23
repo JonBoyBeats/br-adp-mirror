@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:25:50Z",
+ "generated_at": "2026-12-23T16:25:10Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -695,6 +695,26 @@
    "own_column": false,
    "lock_players": 150,
    "ours_matched": 150,
+   "teams_covered": 10,
+   "teams": 10,
+   "teams_missing": []
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-23_all.csv",
+   "slate": "2026-12-23_158520",
+   "rows": 1315,
+   "matched": 148,
+   "slate_players": 148,
+   "how": {
+    "full": 148,
+    "name+salary": 0,
+    "none": 1167
+   },
+   "rate": 0.1125,
+   "own_column": false,
+   "lock_players": 147,
+   "ours_matched": 147,
    "teams_covered": 10,
    "teams": 10,
    "teams_missing": []
@@ -4408,6 +4428,17 @@
        "bias_ours": 0.009264708531452262,
        "bias_source": -0.15652854847912204
       }
+     }
+    },
+    {
+     "slate": "2026-12-23_158520",
+     "status": "not final",
+     "coverage": {
+      "ours_matched": 147,
+      "lock_players": 147,
+      "teams_covered": 10,
+      "teams": 10,
+      "teams_missing": []
      }
     }
    ]
@@ -15311,6 +15342,13 @@
       "nl_played": 3
      }
     }
+   },
+   {
+    "slate": "2026-12-23_158520",
+    "status": "not final",
+    "players": 141,
+    "changed": 117,
+    "splits": 5
    }
   ],
   "graded_slates": 30
@@ -17372,10 +17410,10 @@
     "stale_note": "the last heavy run before lock (2026-12-22 23:30Z): news after 23:26Z is not in this file (heavy runs 11/14/16/22/23 UTC)"
    },
    "2026-12-23_158520": {
-    "model": "V0",
+    "model": "VA",
     "players": 147,
-    "as_of": "2026-12-23T14:26:05Z",
-    "stale_note": "a later heavy run (16:00Z) comes before lock (20:00Z); this is refreshed then"
+    "as_of": "2026-12-23T16:25:21Z",
+    "stale_note": "the last heavy run before lock (2026-12-23 20:00Z): news after 16:25Z is not in this file (heavy runs 11/14/16/22/23 UTC)"
    }
   },
   "skipped": {}
