@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:25:16Z",
+ "generated_at": "2026-12-23T22:24:07Z",
  "since": "2026-12-10",
  "miss_min": 15.0,
  "about": "Ownership-miss review queue (battle-royale-research scripts/dk_own_queue.py). Every player whose real ownership in the night's biggest-field contest was 15+ points from our projection at lock. Per-player Gajewski / RotoWire FP and minutes are published for this queue only (the owner's override, 2026-12-09). Our projection: from 2026-12-10 the page's live ownership at lock (VA + the 12-10 stack, capped at 80, rebuilt from the mirror at lock); before, the night record's (the field file's); each slate's our_own says which.",
@@ -9,7 +9,6 @@
   "RW": "RotoWire"
  },
  "pending": [
-  "2026-12-22_158518",
   "2026-12-23_158520"
  ],
  "slates": [
@@ -1633,6 +1632,131 @@
      "act_min": 28.0,
      "gj_value": 4.36,
      "cause": ""
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-22_158518",
+   "date": "2026-12-22",
+   "contest": "$1.25K And-One",
+   "entries": 1486,
+   "puj": "$6K Pull Up Jumper [$2K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski"
+   ],
+   "our_own": "the night record's ownership (the field file's)",
+   "players": [
+    {
+     "dk_id": "45433026",
+     "player": "David Terrell Jr.",
+     "team": "SMU",
+     "game": "OU@SMU",
+     "salary": 6400.0,
+     "status": "",
+     "our_own": 13.93,
+     "real_own": 34.19,
+     "miss": 20.26,
+     "puj_real_own": 45.92,
+     "offset": null,
+     "team_net_miss": 3.7,
+     "fp": {
+      "US": 21.3,
+      "GJ": 28.71,
+      "RW": null
+     },
+     "min": {
+      "US": 27.8,
+      "GJ": 31.0,
+      "RW": null
+     },
+     "act_min": 30.0,
+     "gj_value": 4.49,
+     "cause": "teammate out; minutes role change; blowout; stale DK avg; chalk concentration"
+    },
+    {
+     "dk_id": "45432986",
+     "player": "Luigi Suigo",
+     "team": "VU",
+     "game": "PROV@VU",
+     "salary": 8400.0,
+     "status": "",
+     "our_own": 50.54,
+     "real_own": 32.17,
+     "miss": -18.37,
+     "puj_real_own": 46.62,
+     "offset": null,
+     "team_net_miss": -41.0,
+     "fp": {
+      "US": 26.9,
+      "GJ": 39.03,
+      "RW": null
+     },
+     "min": {
+      "US": 29.3,
+      "GJ": 33.0,
+      "RW": null
+     },
+     "act_min": 24.0,
+     "gj_value": 4.65,
+     "cause": ""
+    },
+    {
+     "dk_id": "45433046",
+     "player": "Christian Collins",
+     "team": "USC",
+     "game": "WMU@USC",
+     "salary": 5900.0,
+     "status": "",
+     "our_own": 10.61,
+     "real_own": 26.38,
+     "miss": 15.77,
+     "puj_real_own": 31.0,
+     "offset": {
+      "player": "Alijah Arenas",
+      "miss": -9.74
+     },
+     "team_net_miss": 13.2,
+     "fp": {
+      "US": 18.3,
+      "GJ": 29.34,
+      "RW": null
+     },
+     "min": {
+      "US": 22.8,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 23.0,
+     "gj_value": 4.97,
+     "cause": "teammate out; minutes role change; newcomer / few games; blowout; stale DK avg; chalk concentration"
+    },
+    {
+     "dk_id": "45433098",
+     "player": "Travis Torain",
+     "team": "FDU",
+     "game": "FDU@IU",
+     "salary": 4700.0,
+     "status": "",
+     "our_own": 21.04,
+     "real_own": 5.52,
+     "miss": -15.52,
+     "puj_real_own": 4.9,
+     "offset": null,
+     "team_net_miss": -31.9,
+     "fp": {
+      "US": 15.2,
+      "GJ": 17.35,
+      "RW": null
+     },
+     "min": {
+      "US": 29.8,
+      "GJ": 28.0,
+      "RW": null
+     },
+     "act_min": 25.0,
+     "gj_value": 3.69,
+     "cause": "teammate out; blowout"
     }
    ]
   }
