@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:24:03Z",
+ "generated_at": "2026-12-24T11:26:06Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,14 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 22,
+  "start_short": 25,
   "out_played": 36,
-  "low_played": 45,
+  "low_played": 47,
   "rw_not_listed": 39
  },
- "pending": [
-  "2026-12-23_158520"
- ],
+ "pending": [],
  "slates": [
   {
    "slate": "2026-12-10_157975",
@@ -2171,6 +2169,117 @@
      "cats": [
       {
        "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski"
+   ]
+  },
+  {
+   "slate": "2026-12-23_158520",
+   "date": "2026-12-23",
+   "players": [
+    {
+     "dk_id": "45463652",
+     "player": "Nigel James Jr.",
+     "team": "MARQ",
+     "proj": {
+      "US": 31.1,
+      "GJ": 28.5,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45463894",
+     "player": "Avery Brown",
+     "team": "STJN",
+     "proj": {
+      "US": 0.8,
+      "GJ": 8.0,
+      "RW": "no file"
+     },
+     "actual": 21.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45463680",
+     "player": "Ian Jackson",
+     "team": "STJN",
+     "proj": {
+      "US": 28.8,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45463890",
+     "player": "Nils Machowski",
+     "team": "UCONN",
+     "proj": {
+      "US": 2.0,
+      "GJ": 8.0,
+      "RW": "no file"
+     },
+     "actual": 23.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45463604",
+     "player": "Silas Demary Jr.",
+     "team": "UCONN",
+     "proj": {
+      "US": 37.2,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
        "sources": [
         "US"
        ]
