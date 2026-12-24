@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:23:37Z",
+ "generated_at": "2026-12-24T23:23:28Z",
  "baseline_cutoff": "2026-12-24T17:00:00Z",
  "slates": [
   {
@@ -8,7 +8,7 @@
    "slate_id": "d0dfc156-7922-40dc-9505-9974a29810f2",
    "title": "Christmas Late Slate",
    "cutoff": "2026-12-26T00:52:00Z",
-   "snapshot_utc": "2026-12-24T222308Z",
+   "snapshot_utc": "2026-12-24T232301Z",
    "players": [
     {
      "appearance_id": "a3625e37-bf0d-4228-8adf-3861307f3a53",
@@ -162,7 +162,7 @@
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "PG",
      "adp": 14.1,
-     "injury": null
+     "injury": "Out"
     },
     {
      "appearance_id": "7968722d-fbeb-434d-b139-cf7c9ec45f65",
@@ -184,7 +184,11 @@
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "PF",
      "adp": 15.7,
-     "injury": null
+     "injury": "Questionable",
+     "pre_tag_adp": 15.7,
+     "pre_tag_at": "2026-12-24T222308Z",
+     "pre_tag_src": "this slate",
+     "pre_tag_passed": null
     },
     {
      "appearance_id": "d22388ba-239a-4279-9fb0-28de7771f34e",
@@ -288,17 +292,6 @@
      "position": "PF",
      "adp": 23.6,
      "injury": null
-    },
-    {
-     "appearance_id": "ca0de979-0fed-4ed6-92a1-5fa48a9de454",
-     "player_id": "24d4f912-b73a-4920-802d-63f286fc1fc4",
-     "first_name": "Jaylin",
-     "last_name": "Williams",
-     "team": "OKC",
-     "team_id": "f6d5eae0-8f7d-4c63-85b3-b06298f3852c",
-     "position": "PF",
-     "adp": 23.7,
-     "injury": "Out"
     },
     {
      "appearance_id": "d20e53d2-0573-490a-be03-a2c032f1b3e0",
@@ -414,7 +407,7 @@
      "team": "MIN",
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "SG",
-     "injury": "Questionable"
+     "injury": "Out"
     },
     {
      "appearance_id": null,
@@ -458,6 +451,16 @@
     },
     {
      "appearance_id": null,
+     "player_id": "24d4f912-b73a-4920-802d-63f286fc1fc4",
+     "first_name": "Jaylin",
+     "last_name": "Williams",
+     "team": "OKC",
+     "team_id": "f6d5eae0-8f7d-4c63-85b3-b06298f3852c",
+     "position": "PF",
+     "injury": "Out"
+    },
+    {
+     "appearance_id": null,
      "player_id": "52a05dd9-006d-4839-93af-1fd75aa30374",
      "first_name": "Jalen",
      "last_name": "Williams",
@@ -478,13 +481,17 @@
       [
        "2026-12-24T22:23Z",
        72
+      ],
+      [
+       "2026-12-24T23:23Z",
+       73
       ]
      ],
      "cutoff_at": "2026-12-26T00:47:00Z",
      "description": "4 person drafts - $500 to first!",
-     "entry_count": 72,
+     "entry_count": 73,
      "first_seen": "2026-12-24T21:22:55.654000+00:00",
-     "last_seen": "2026-12-24T22:23:08.248687+00:00",
+     "last_seen": "2026-12-24T23:23:01.362937+00:00",
      "max_entries": 13,
      "slug": "the-late-christmas-layup-line-12-25-2026",
      "status": "unfilled",
@@ -501,7 +508,7 @@
    "slate_id": "277c73ce-c09b-4151-9864-41580387443c",
    "title": "Christmas Main Slate",
    "cutoff": "2026-12-25T16:52:00Z",
-   "snapshot_utc": "2026-12-24T222308Z",
+   "snapshot_utc": "2026-12-24T232301Z",
    "players": [
     {
      "appearance_id": "b952d7c6-eddd-4f3b-bf15-a9d28c258090",
@@ -559,7 +566,7 @@
      "team": "BOS",
      "team_id": "8f5852b6-c8dc-4cce-980a-eab09b28919a",
      "position": "PF",
-     "adp": 4.8,
+     "adp": 4.9,
      "injury": null
     },
     {
@@ -647,7 +654,7 @@
      "team": "LAL",
      "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
      "position": "SG",
-     "adp": 12.7,
+     "adp": 12.8,
      "injury": null
     },
     {
@@ -669,7 +676,7 @@
      "team": "SA",
      "team_id": "fee4a894-1970-402a-873b-8faea88f4ec9",
      "position": "PG",
-     "adp": 15.4,
+     "adp": 15.5,
      "injury": null
     },
     {
@@ -680,7 +687,7 @@
      "team": "PHI",
      "team_id": "4dd50e92-0a87-4a6a-bb5d-31c36d88ae72",
      "position": "PG",
-     "adp": 15.7,
+     "adp": 15.6,
      "injury": null
     },
     {
@@ -779,7 +786,7 @@
      "team": "OKC",
      "team_id": "f6d5eae0-8f7d-4c63-85b3-b06298f3852c",
      "position": "C",
-     "adp": 25.9,
+     "adp": 25.8,
      "injury": null
     },
     {
@@ -801,7 +808,7 @@
      "team": "GS",
      "team_id": "d399490e-0df0-4c33-b7c2-fafdadc3a4eb",
      "position": "SG",
-     "adp": 27.1,
+     "adp": 27.2,
      "injury": null
     },
     {
@@ -890,7 +897,7 @@
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "PG",
      "adp": 34.6,
-     "injury": null
+     "injury": "Out"
     },
     {
      "appearance_id": "f4d7d3a7-f2fd-4a02-a1c1-376241df917f",
@@ -901,7 +908,11 @@
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "PF",
      "adp": 35.1,
-     "injury": null
+     "injury": "Questionable",
+     "pre_tag_adp": 35.1,
+     "pre_tag_at": "2026-12-24T222308Z",
+     "pre_tag_src": "this slate",
+     "pre_tag_passed": null
     },
     {
      "appearance_id": "0a6abb3b-3557-46b9-82a6-c2790ff40f4c",
@@ -911,7 +922,7 @@
      "team": "OKC",
      "team_id": "f6d5eae0-8f7d-4c63-85b3-b06298f3852c",
      "position": "SG",
-     "adp": 35.3,
+     "adp": 35.2,
      "injury": null
     },
     {
@@ -959,6 +970,17 @@
      "injury": null
     },
     {
+     "appearance_id": "d22388ba-239a-4279-9fb0-28de7771f34e",
+     "player_id": "0ba32eee-bd42-4efd-8e6f-14d3251932d8",
+     "first_name": "Christian",
+     "last_name": "Braun",
+     "team": "DEN",
+     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
+     "position": "SG",
+     "adp": 35.8,
+     "injury": null
+    },
+    {
      "appearance_id": "142c22e2-7dc5-4fa4-a1d2-a487d6f30cb0",
      "player_id": "c759c9df-9bf2-4e05-9497-6a5ba5694984",
      "first_name": "Rui",
@@ -970,13 +992,13 @@
      "injury": null
     },
     {
-     "appearance_id": "d22388ba-239a-4279-9fb0-28de7771f34e",
-     "player_id": "0ba32eee-bd42-4efd-8e6f-14d3251932d8",
-     "first_name": "Christian",
-     "last_name": "Braun",
-     "team": "DEN",
-     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
-     "position": "SG",
+     "appearance_id": "cef680b0-a96f-428f-9d87-6d6170b1cdf0",
+     "player_id": "64725f3d-a9df-4237-b4e1-e237316eff98",
+     "first_name": "Julian",
+     "last_name": "Champagnie",
+     "team": "SA",
+     "team_id": "fee4a894-1970-402a-873b-8faea88f4ec9",
+     "position": "SF",
      "adp": 35.9,
      "injury": null
     },
@@ -988,17 +1010,6 @@
      "team": "DEN",
      "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
      "position": "PF",
-     "adp": 35.9,
-     "injury": null
-    },
-    {
-     "appearance_id": "cef680b0-a96f-428f-9d87-6d6170b1cdf0",
-     "player_id": "64725f3d-a9df-4237-b4e1-e237316eff98",
-     "first_name": "Julian",
-     "last_name": "Champagnie",
-     "team": "SA",
-     "team_id": "fee4a894-1970-402a-873b-8faea88f4ec9",
-     "position": "SF",
      "adp": 35.9,
      "injury": null
     },
@@ -1058,6 +1069,17 @@
      "injury": null
     },
     {
+     "appearance_id": "e49f3254-3a3f-4b9f-afea-4460d2068bc9",
+     "player_id": "cc019af6-d9b8-4af8-832a-4a6e71c31c85",
+     "first_name": "Julian",
+     "last_name": "Strawther",
+     "team": "DEN",
+     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
+     "position": "SG",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
      "appearance_id": "58a2a907-a0c3-4985-b38c-a3a5f5733ff7",
      "player_id": "4c2af247-627d-4dba-bb93-49f03ace9e53",
      "first_name": "Marvin",
@@ -1102,6 +1124,17 @@
      "injury": null
     },
     {
+     "appearance_id": "7000e23c-337d-460b-8ae6-b6f1beb1be78",
+     "player_id": "fc154c93-c140-469e-be8e-06930c2f261f",
+     "first_name": "DeMar",
+     "last_name": "DeRozan",
+     "team": "DEN",
+     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
+     "position": "SF",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
      "appearance_id": "0721acd5-e272-4001-9fda-1c51b3a701a8",
      "player_id": "ae2501ea-b9bc-4eb7-a7ca-be876e4c91c3",
      "first_name": "Tobias",
@@ -1109,17 +1142,6 @@
      "team": "SA",
      "team_id": "fee4a894-1970-402a-873b-8faea88f4ec9",
      "position": "PF",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "e49f3254-3a3f-4b9f-afea-4460d2068bc9",
-     "player_id": "cc019af6-d9b8-4af8-832a-4a6e71c31c85",
-     "first_name": "Julian",
-     "last_name": "Strawther",
-     "team": "DEN",
-     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
-     "position": "SG",
      "adp": 36.0,
      "injury": null
     },
@@ -1157,17 +1179,6 @@
      "team": "LAL",
      "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
      "position": "SG",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "7000e23c-337d-460b-8ae6-b6f1beb1be78",
-     "player_id": "fc154c93-c140-469e-be8e-06930c2f261f",
-     "first_name": "DeMar",
-     "last_name": "DeRozan",
-     "team": "DEN",
-     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
-     "position": "SF",
      "adp": 36.0,
      "injury": null
     },
@@ -1284,7 +1295,7 @@
      "team": "MIN",
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "SG",
-     "injury": "Questionable"
+     "injury": "Out"
     },
     {
      "appearance_id": null,
@@ -1458,13 +1469,17 @@
       [
        "2026-12-24T22:23Z",
        189
+      ],
+      [
+       "2026-12-24T23:23Z",
+       191
       ]
      ],
      "cutoff_at": "2026-12-25T16:41:00Z",
      "description": "Merry Christmas and Happy Holidays!",
-     "entry_count": 189,
+     "entry_count": 191,
      "first_seen": "2026-12-24T21:22:55.654000+00:00",
-     "last_seen": "2026-12-24T22:23:08.248687+00:00",
+     "last_seen": "2026-12-24T23:23:01.362937+00:00",
      "max_entries": 15,
      "slug": "ud-santa-s-shootaround-12-25-2026",
      "status": "unfilled",
@@ -1481,13 +1496,17 @@
       [
        "2026-12-24T22:23Z",
        1257
+      ],
+      [
+       "2026-12-24T23:23Z",
+       1382
       ]
      ],
      "cutoff_at": "2026-12-25T16:41:00Z",
      "description": "20 entry max - $1k to first!",
-     "entry_count": 1257,
+     "entry_count": 1382,
      "first_seen": "2026-12-24T21:22:55.654000+00:00",
-     "last_seen": "2026-12-24T22:23:08.248687+00:00",
+     "last_seen": "2026-12-24T23:23:01.362937+00:00",
      "max_entries": 20,
      "slug": "blitzen-s-buzzer-beater-12-25-2026",
      "status": "unfilled",
@@ -1504,13 +1523,17 @@
       [
        "2026-12-24T22:23Z",
        155
+      ],
+      [
+       "2026-12-24T23:23Z",
+       176
       ]
      ],
      "cutoff_at": "2026-12-25T16:41:00Z",
      "description": "6 person drafts - $500 to first!",
-     "entry_count": 155,
+     "entry_count": 176,
      "first_seen": "2026-12-24T21:22:55.654000+00:00",
-     "last_seen": "2026-12-24T22:23:08.248687+00:00",
+     "last_seen": "2026-12-24T23:23:01.362937+00:00",
      "max_entries": 20,
      "slug": "the-christmas-layup-line-12-25-2026",
      "status": "unfilled",
@@ -1527,13 +1550,17 @@
       [
        "2026-12-24T22:23Z",
        35
+      ],
+      [
+       "2026-12-24T23:23Z",
+       43
       ]
      ],
      "cutoff_at": "2026-12-25T16:41:00Z",
      "description": "5 entry max - $2k to first!",
-     "entry_count": 35,
+     "entry_count": 43,
      "first_seen": "2026-12-24T21:22:55.654000+00:00",
-     "last_seen": "2026-12-24T22:23:08.248687+00:00",
+     "last_seen": "2026-12-24T23:23:01.362937+00:00",
      "max_entries": 5,
      "slug": "comet-s-crossover-12-25-2026",
      "status": "unfilled",
@@ -1550,13 +1577,17 @@
       [
        "2026-12-24T22:23Z",
        5529
+      ],
+      [
+       "2026-12-24T23:23Z",
+       5990
       ]
      ],
      "cutoff_at": "2026-12-25T16:41:00Z",
      "description": "6 person drafts - $20k to first!",
-     "entry_count": 5529,
+     "entry_count": 5990,
      "first_seen": "2026-12-24T21:22:55.654000+00:00",
-     "last_seen": "2026-12-24T22:23:08.248687+00:00",
+     "last_seen": "2026-12-24T23:23:01.362937+00:00",
      "max_entries": 150,
      "slug": "santa-s-shootaround-12-25-2026",
      "status": "unfilled",
@@ -1573,13 +1604,17 @@
       [
        "2026-12-24T22:23Z",
        2
+      ],
+      [
+       "2026-12-24T23:23Z",
+       2
       ]
      ],
      "cutoff_at": "2026-12-25T16:41:00Z",
      "description": "Single Entry - $1k to first!",
      "entry_count": 2,
      "first_seen": "2026-12-24T21:22:55.654000+00:00",
-     "last_seen": "2026-12-24T22:23:08.248687+00:00",
+     "last_seen": "2026-12-24T23:23:01.362937+00:00",
      "max_entries": 1,
      "slug": "prancer-s-pick-roll-12-25-2026",
      "status": "unfilled",
