@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:23:49Z",
+ "generated_at": "2026-12-25T11:25:07Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -18154,10 +18154,10 @@
    ]
   },
   "4a": {
-   "value": "5.64 pooled (our-entries weighted)",
+   "value": "5.82 pooled (our-entries weighted)",
    "verdict": "Reading: 3 of 7 nights",
-   "n": 46,
-   "nights": 6,
+   "n": 36,
+   "nights": 5,
    "window": "rolling 7",
    "baseline": "set from the first 7 nights from 2026-12-17 (3 so far); reference paybase-1216 7.533 (200 harness draws, different estimator)",
    "columns": [
@@ -18172,38 +18172,38 @@
    "rows": [
     [
      "mains",
-     22,
-     369,
-     5.21,
-     0.88,
-     6,
+     17,
+     292,
+     5.43,
+     1.35,
+     5,
      6.895
     ],
     [
      "flagship",
-     5,
-     53,
-     7.99,
-     0.25,
-     5,
+     4,
+     44,
+     8.12,
+     1.8,
+     4,
      10.223
     ],
     [
      "sharp",
-     12,
-     19,
-     9.07,
-     -2.9,
-     5,
+     9,
+     14,
+     10.49,
+     -2.22,
+     4,
      10.272
     ],
     [
      "small",
-     7,
-     11,
-     8.12,
-     3.22,
-     5,
+     6,
+     10,
+     8.74,
+     3.37,
+     4,
      10.559
     ]
    ],
@@ -18221,33 +18221,33 @@
      "rows": [
       [
        "dead",
-       0.39,
-       0.98,
-       -0.59,
+       0.5,
+       0.46,
+       0.04,
        1,
-       3
+       2
       ],
       [
        "unspent",
-       273.87,
-       169.09,
-       104.78,
-       4,
+       243.91,
+       162.83,
+       81.09,
+       3,
        0
       ],
       [
        "dup_rate",
-       18.19,
-       22.03,
-       -3.85,
+       17.94,
+       19.57,
+       -1.63,
        0,
-       2
+       1
       ],
       [
        "top5",
-       286.83,
-       289.25,
-       -2.43,
+       270.09,
+       274.02,
+       -3.93,
        1,
        0
       ]
@@ -18260,10 +18260,6 @@
       "MAE"
      ],
      "rows": [
-      [
-       "2026-12-14_158001",
-       4.7
-      ],
       [
        "2026-12-15_158003",
        11.27
@@ -18300,30 +18296,22 @@
      "+ 6b"
     ],
     "hurts": [],
-    "nights": 7,
+    "nights": 6,
     "mean": [
-     2.37,
-     2.19,
-     2.22,
-     2.17,
-     2.2
+     2.36,
+     2.16,
+     2.14,
+     2.09,
+     2.1
     ],
     "worse_nights": [
      null,
+     0,
      1,
-     2,
      1,
-     4
+     3
     ],
     "rows": [
-     [
-      "2026-12-14_158001",
-      2.4,
-      2.4,
-      2.72,
-      2.68,
-      2.74
-     ],
      [
       "2026-12-15_158003",
       3.18,
@@ -18383,16 +18371,8 @@
      "Q/unlisted"
     ],
     "leans": [],
-    "nights": 7,
+    "nights": 6,
     "rows": [
-     [
-      "2026-12-14_158001",
-      -0.71,
-      -0.79,
-      -1.56,
-      1.11,
-      1.36
-     ],
      [
       "2026-12-15_158003",
       -0.25,
