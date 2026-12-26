@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:23:50Z",
+ "generated_at": "2026-12-26T23:23:51Z",
  "slates": [
   {
    "draft_group_id": 158833,
@@ -13532,7 +13532,7 @@
      "name": "NBA $20K Fadeaway [$5K to 1st] (Night)",
      "entry_fee": 18,
      "size": 1307,
-     "entries": 391,
+     "entries": 643,
      "prizes": 20000.0,
      "max_per_user": 39,
      "payouts": [
@@ -13618,7 +13618,7 @@
      "name": "NBA $5K Zone [$1K to 1st] (Night)",
      "entry_fee": 5,
      "size": 1189,
-     "entries": 574,
+     "entries": 874,
      "prizes": 5000.0,
      "max_per_user": 35,
      "payouts": [
@@ -13700,20 +13700,11 @@
      ]
     },
     {
-     "id": 199193877,
-     "name": "NBA $720 Showtime [Single Entry, Top 2 Win] (Night)",
-     "entry_fee": 100,
-     "size": 8,
-     "entries": 2,
-     "prizes": 720.0,
-     "max_per_user": 1
-    },
-    {
      "id": 199193868,
      "name": "NBA $2.6K Windmill [$1K to 1st] (Night)",
      "entry_fee": 180,
      "size": 16,
-     "entries": 9,
+     "entries": 11,
      "prizes": 2600.0,
      "max_per_user": 1
     },
@@ -13727,107 +13718,11 @@
      "max_per_user": 1
     },
     {
-     "id": 199193876,
-     "name": "NBA $2.1K mini-MAX [150 Entry Max] (Night)",
-     "entry_fee": 0.5,
-     "size": 5112,
-     "entries": 4108,
-     "prizes": 2150.0,
-     "max_per_user": 150,
-     "payouts": [
-      [
-       1,
-       1,
-       500.0
-      ],
-      [
-       2,
-       2,
-       100.0
-      ],
-      [
-       3,
-       3,
-       50.0
-      ],
-      [
-       4,
-       4,
-       40.0
-      ],
-      [
-       5,
-       5,
-       30.0
-      ],
-      [
-       6,
-       6,
-       25.0
-      ],
-      [
-       7,
-       7,
-       20.0
-      ],
-      [
-       8,
-       8,
-       15.0
-      ],
-      [
-       9,
-       10,
-       10.0
-      ],
-      [
-       11,
-       15,
-       8.0
-      ],
-      [
-       16,
-       20,
-       6.0
-      ],
-      [
-       21,
-       30,
-       5.0
-      ],
-      [
-       31,
-       40,
-       4.0
-      ],
-      [
-       41,
-       60,
-       3.0
-      ],
-      [
-       61,
-       125,
-       2.0
-      ],
-      [
-       126,
-       325,
-       1.5
-      ],
-      [
-       326,
-       1025,
-       1.0
-      ]
-     ]
-    },
-    {
      "id": 199193874,
      "name": "NBA $2K And-One [20 Entry Max] (Night)",
      "entry_fee": 1,
      "size": 2378,
-     "entries": 1613,
+     "entries": 2220,
      "prizes": 2000.0,
      "max_per_user": 20,
      "payouts": [
@@ -13914,11 +13809,77 @@
      ]
     },
     {
+     "id": 199233465,
+     "name": "NBA $750 And-One [20 Entry Max] (Night)",
+     "entry_fee": 1,
+     "size": 891,
+     "entries": 105,
+     "prizes": 750.0,
+     "max_per_user": 20,
+     "payouts": [
+      [
+       1,
+       1,
+       100.0
+      ],
+      [
+       2,
+       2,
+       75.0
+      ],
+      [
+       3,
+       3,
+       50.0
+      ],
+      [
+       4,
+       5,
+       25.0
+      ],
+      [
+       6,
+       7,
+       15.0
+      ],
+      [
+       8,
+       11,
+       10.0
+      ],
+      [
+       12,
+       16,
+       7.5
+      ],
+      [
+       17,
+       26,
+       5.0
+      ],
+      [
+       27,
+       51,
+       2.5
+      ],
+      [
+       52,
+       102,
+       2.0
+      ],
+      [
+       103,
+       204,
+       1.5
+      ]
+     ]
+    },
+    {
      "id": 199193879,
      "name": "NBA $750 High Five [Single Entry] (Night)",
      "entry_fee": 5,
      "size": 178,
-     "entries": 84,
+     "entries": 137,
      "prizes": 750.0,
      "max_per_user": 1,
      "payouts": [
@@ -13963,6 +13924,15 @@
        9.38
       ]
      ]
+    },
+    {
+     "id": 199233622,
+     "name": "NBA $540 Showtime [Single Entry, Top 2 Win] (Night)",
+     "entry_fee": 100,
+     "size": 6,
+     "entries": 0,
+     "prizes": 540.0,
+     "max_per_user": 1
     },
     {
      "id": 199193866,
@@ -14064,7 +14034,7 @@
      "name": "NBA $267 Winner Take All [$1K to 1st] (Must Fill) (Night)",
      "entry_fee": 267,
      "size": 4,
-     "entries": 0,
+     "entries": 1,
      "prizes": 1000.0,
      "max_per_user": 1
     },
@@ -14086,29 +14056,11 @@
      "tickets": true
     },
     {
-     "id": 199193878,
-     "name": "NBA $200 Pick and Roll [Single Entry] (Night)",
-     "entry_fee": 12,
-     "size": 19,
-     "entries": 15,
-     "prizes": 200.0,
-     "max_per_user": 1
-    },
-    {
-     "id": 199193870,
-     "name": "NBA $340 Triple Threat [Single Entry] (Night)",
-     "entry_fee": 33,
-     "size": 12,
-     "entries": 7,
-     "prizes": 340.0,
-     "max_per_user": 1
-    },
-    {
      "id": 199193873,
      "name": "NBA $100 Sharpshooter (Night)",
      "entry_fee": 3,
      "size": 39,
-     "entries": 20,
+     "entries": 28,
      "prizes": 100.0,
      "max_per_user": 1,
      "payouts": [
@@ -14150,91 +14102,70 @@
      ]
     },
     {
-     "id": 199195870,
-     "name": "NBA $25 Winner Take All [$110 to 1st] (Night)",
-     "entry_fee": 25,
-     "size": 5,
-     "entries": 4,
-     "prizes": 110.0,
+     "id": 199193878,
+     "name": "NBA $200 Pick and Roll [Single Entry] (Night)",
+     "entry_fee": 12,
+     "size": 19,
+     "entries": 16,
+     "prizes": 200.0,
      "max_per_user": 1
     },
     {
-     "id": 199193875,
-     "name": "NBA $400 Quarter Jukebox [Just $0.25!] (Night)",
+     "id": 199193870,
+     "name": "NBA $340 Triple Threat [Single Entry] (Night)",
+     "entry_fee": 33,
+     "size": 12,
+     "entries": 7,
+     "prizes": 340.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199232376,
+     "name": "NBA $50 Quarter Jukebox [Just $0.25!] (Night)",
      "entry_fee": 0.25,
-     "size": 1902,
-     "entries": 1556,
-     "prizes": 400.0,
-     "max_per_user": 20,
+     "size": 237,
+     "entries": 93,
+     "prizes": 50.0,
+     "max_per_user": 7,
      "payouts": [
       [
        1,
        1,
-       40.0
-      ],
-      [
-       2,
-       2,
-       20.0
-      ],
-      [
-       3,
-       3,
-       15.0
-      ],
-      [
-       4,
-       4,
-       10.0
-      ],
-      [
-       5,
-       5,
-       8.0
-      ],
-      [
-       6,
-       6,
-       6.0
-      ],
-      [
-       7,
-       7,
        5.0
       ],
       [
-       8,
-       8,
+       2,
+       2,
        4.0
       ],
       [
-       9,
-       10,
+       3,
+       3,
        3.0
       ],
       [
-       11,
-       15,
+       4,
+       5,
        2.0
       ],
       [
-       16,
-       30,
+       6,
+       8,
        1.5
       ],
       [
-       31,
-       70,
+       9,
+       14,
        1.0
       ],
       [
-       71,
-       180,
+       15,
+       26,
        0.75
       ],
       [
-       181,
-       442,
+       27,
+       55,
        0.5
       ]
      ]
@@ -14261,7 +14192,7 @@
      "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill] (Night)",
      "entry_fee": 9,
      "size": 3,
-     "entries": 0,
+     "entries": 1,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -14363,7 +14294,7 @@
      "name": "NBA $10 Triple Up [Top 3 Win $30] (Night)",
      "entry_fee": 10,
      "size": 10,
-     "entries": 7,
+     "entries": 8,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -14372,7 +14303,7 @@
      "name": "NBA $10 Triple Up [Top 3 Win $30] (Night)",
      "entry_fee": 10,
      "size": 10,
-     "entries": 7,
+     "entries": 8,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -14381,7 +14312,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15] (Night)",
      "entry_fee": 5,
      "size": 20,
-     "entries": 12,
+     "entries": 14,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -14390,7 +14321,7 @@
      "name": "NBA $5 Triple Up [Top 6 Win $15] (Night)",
      "entry_fee": 5,
      "size": 20,
-     "entries": 10,
+     "entries": 11,
      "prizes": 90.0,
      "max_per_user": 1
     },
@@ -14399,7 +14330,7 @@
      "name": "NBA $1 Triple Up [Top 6 Win $3] (Night)",
      "entry_fee": 1,
      "size": 20,
-     "entries": 12,
+     "entries": 15,
      "prizes": 18.0,
      "max_per_user": 1
     },
@@ -14408,7 +14339,7 @@
      "name": "NBA $1 Triple Up [Top 6 Win $3] (Night)",
      "entry_fee": 1,
      "size": 20,
-     "entries": 7,
+     "entries": 8,
      "prizes": 18.0,
      "max_per_user": 1
     },
@@ -14417,7 +14348,7 @@
      "name": "NBA $1 Triple Up [Top 6 Win $3] (Night)",
      "entry_fee": 1,
      "size": 20,
-     "entries": 10,
+     "entries": 11,
      "prizes": 18.0,
      "max_per_user": 1
     },
@@ -14426,7 +14357,7 @@
      "name": "NBA $25 Double Up (Night)",
      "entry_fee": 25,
      "size": 11,
-     "entries": 5,
+     "entries": 6,
      "prizes": 250.0,
      "max_per_user": 1
     },
@@ -14435,7 +14366,7 @@
      "name": "NBA $10 Double Up (Night)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 5,
+     "entries": 7,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -14444,7 +14375,7 @@
      "name": "NBA $10 Double Up (Night)",
      "entry_fee": 10,
      "size": 11,
-     "entries": 8,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -14453,7 +14384,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 9,
+     "entries": 15,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -14462,7 +14393,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 7,
+     "entries": 10,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -14471,7 +14402,7 @@
      "name": "NBA $5 Double Up (Night)",
      "entry_fee": 5,
      "size": 23,
-     "entries": 6,
+     "entries": 9,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -14480,16 +14411,16 @@
      "name": "NBA $3 Double Up (Night)",
      "entry_fee": 3,
      "size": 23,
-     "entries": 10,
+     "entries": 14,
      "prizes": 60.0,
      "max_per_user": 1
     },
     {
-     "id": 199195862,
+     "id": 199231931,
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 22,
+     "entries": 6,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -14498,7 +14429,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 13,
+     "entries": 22,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -14507,7 +14438,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 11,
+     "entries": 15,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -14516,7 +14447,7 @@
      "name": "NBA $1 Double Up (Night)",
      "entry_fee": 1,
      "size": 23,
-     "entries": 11,
+     "entries": 16,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -14525,7 +14456,17 @@
      "name": "NBA FREE 200-Player (Night)",
      "entry_fee": 0,
      "size": 200,
-     "entries": 34,
+     "entries": 40,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null
+    },
+    {
+     "id": 199232979,
+     "name": "NBA FREE 50-Player (Night)",
+     "entry_fee": 0,
+     "size": 50,
+     "entries": 2,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
@@ -14535,10 +14476,28 @@
      "name": "NBA FREE 25-Player (Night)",
      "entry_fee": 0,
      "size": 25,
-     "entries": 6,
+     "entries": 9,
      "prizes": 0,
      "max_per_user": 1,
      "payouts": null
+    },
+    {
+     "id": 199232306,
+     "name": "NBA FREE 10-Player (Night)",
+     "entry_fee": 0,
+     "size": 10,
+     "entries": 4,
+     "prizes": 0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199233456,
+     "name": "NBA FREE 3-Player (Night)",
+     "entry_fee": 0,
+     "size": 3,
+     "entries": 1,
+     "prizes": 0,
+     "max_per_user": 1
     },
     {
      "id": 199195035,
@@ -14612,7 +14571,7 @@
      "name": "NBA $2 3-Player (Night)",
      "entry_fee": 2,
      "size": 3,
-     "entries": 1,
+     "entries": 2,
      "prizes": 5.4,
      "max_per_user": 1
     },
@@ -14648,12 +14607,21 @@
      "name": "NBA $1 5-Player (Night)",
      "entry_fee": 1,
      "size": 5,
-     "entries": 2,
+     "entries": 3,
      "prizes": 4.5,
      "max_per_user": 1
     },
     {
      "id": 199212657,
+     "name": "NBA $1 5-Player (Night)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 1,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199215458,
      "name": "NBA $1 5-Player (Night)",
      "entry_fee": 1,
      "size": 5,
@@ -14708,6 +14676,15 @@
     },
     {
      "id": 199213822,
+     "name": "NBA $1 3-Player (Night)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 1,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199215459,
      "name": "NBA $1 3-Player (Night)",
      "entry_fee": 1,
      "size": 3,
@@ -15776,7 +15753,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199215458,
+     "id": 199232645,
      "name": "NBA $1 5-Player (Night)",
      "entry_fee": 1,
      "size": 5,
@@ -15785,7 +15762,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199215459,
+     "id": 199215467,
      "name": "NBA $1 3-Player (Night)",
      "entry_fee": 1,
      "size": 3,
@@ -15794,7 +15771,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199215467,
+     "id": 199232646,
      "name": "NBA $1 3-Player (Night)",
      "entry_fee": 1,
      "size": 3,
@@ -15828,6 +15805,215 @@
      "entries": 0,
      "prizes": 40000.0,
      "max_per_user": 1
+    },
+    {
+     "id": 199193877,
+     "name": "NBA $720 Showtime [Single Entry, Top 2 Win] (Night)",
+     "entry_fee": 100,
+     "size": 8,
+     "entries": 8,
+     "prizes": 720.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 199193876,
+     "name": "NBA $2.1K mini-MAX [150 Entry Max] (Night)",
+     "entry_fee": 0.5,
+     "size": 5112,
+     "entries": 5112,
+     "prizes": 2150.0,
+     "max_per_user": 150,
+     "payouts": [
+      [
+       1,
+       1,
+       500.0
+      ],
+      [
+       2,
+       2,
+       100.0
+      ],
+      [
+       3,
+       3,
+       50.0
+      ],
+      [
+       4,
+       4,
+       40.0
+      ],
+      [
+       5,
+       5,
+       30.0
+      ],
+      [
+       6,
+       6,
+       25.0
+      ],
+      [
+       7,
+       7,
+       20.0
+      ],
+      [
+       8,
+       8,
+       15.0
+      ],
+      [
+       9,
+       10,
+       10.0
+      ],
+      [
+       11,
+       15,
+       8.0
+      ],
+      [
+       16,
+       20,
+       6.0
+      ],
+      [
+       21,
+       30,
+       5.0
+      ],
+      [
+       31,
+       40,
+       4.0
+      ],
+      [
+       41,
+       60,
+       3.0
+      ],
+      [
+       61,
+       125,
+       2.0
+      ],
+      [
+       126,
+       325,
+       1.5
+      ],
+      [
+       326,
+       1025,
+       1.0
+      ]
+     ],
+     "full": true
+    },
+    {
+     "id": 199195870,
+     "name": "NBA $25 Winner Take All [$110 to 1st] (Night)",
+     "entry_fee": 25,
+     "size": 5,
+     "entries": 5,
+     "prizes": 110.0,
+     "max_per_user": 1,
+     "full": true
+    },
+    {
+     "id": 199193875,
+     "name": "NBA $400 Quarter Jukebox [Just $0.25!] (Night)",
+     "entry_fee": 0.25,
+     "size": 1902,
+     "entries": 1902,
+     "prizes": 400.0,
+     "max_per_user": 20,
+     "payouts": [
+      [
+       1,
+       1,
+       40.0
+      ],
+      [
+       2,
+       2,
+       20.0
+      ],
+      [
+       3,
+       3,
+       15.0
+      ],
+      [
+       4,
+       4,
+       10.0
+      ],
+      [
+       5,
+       5,
+       8.0
+      ],
+      [
+       6,
+       6,
+       6.0
+      ],
+      [
+       7,
+       7,
+       5.0
+      ],
+      [
+       8,
+       8,
+       4.0
+      ],
+      [
+       9,
+       10,
+       3.0
+      ],
+      [
+       11,
+       15,
+       2.0
+      ],
+      [
+       16,
+       30,
+       1.5
+      ],
+      [
+       31,
+       70,
+       1.0
+      ],
+      [
+       71,
+       180,
+       0.75
+      ],
+      [
+       181,
+       442,
+       0.5
+      ]
+     ],
+     "full": true
+    },
+    {
+     "id": 199195862,
+     "name": "NBA $1 Double Up (Night)",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 23,
+     "prizes": 20.0,
+     "max_per_user": 1,
+     "full": true
     },
     {
      "id": 199195869,
@@ -15890,7 +16076,4435 @@
      "full": true
     }
    ],
-   "contests_at": "2026-12-26T21:23:50+00:00"
+   "contests_at": "2026-12-26T23:23:51+00:00"
+  },
+  {
+   "draft_group_id": 158910,
+   "start": "2026-12-27T23:00:00+00:00",
+   "games": 5,
+   "day": "2026-12-27",
+   "players": [
+    {
+     "dk_id": "45502565",
+     "name": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 10900,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 55.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502568",
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 10000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 48.2,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502572",
+     "name": "Karl-Anthony Towns",
+     "team": "NYK",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 9500,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 48.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502574",
+     "name": "Franz Wagner",
+     "team": "ORL",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 9100,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 46.9,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502578",
+     "name": "Darius Acuff Jr.",
+     "team": "SAC",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 9000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 42.3,
+     "status": null
+    },
+    {
+     "dk_id": "45502582",
+     "name": "Donovan Mitchell",
+     "team": "CLE",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 8700,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 42.1,
+     "status": null
+    },
+    {
+     "dk_id": "45502585",
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 8600,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 40.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502588",
+     "name": "Paolo Banchero",
+     "team": "ORL",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 8200,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 45.4,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502591",
+     "name": "Domantas Sabonis",
+     "team": "SAC",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 8100,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 37.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502593",
+     "name": "Trae Young",
+     "team": "WAS",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 8000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 37.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502596",
+     "name": "James Harden",
+     "team": "CLE",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 7900,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 37.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502599",
+     "name": "AJ Dybantsa",
+     "team": "WAS",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 7800,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 33.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502603",
+     "name": "Bam Adebayo",
+     "team": "MIA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 7700,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 39.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502605",
+     "name": "Tyler Herro",
+     "team": "MIL",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 7600,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 35.3,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45502608",
+     "name": "Julius Randle",
+     "team": "BKN",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 7500,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 38.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502611",
+     "name": "Jalen Suggs",
+     "team": "ORL",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 7400,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 31.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502614",
+     "name": "Kyshawn George",
+     "team": "WAS",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 7300,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 34.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502617",
+     "name": "Keyonte George",
+     "team": "UTA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 7200,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 37.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502620",
+     "name": "Evan Mobley",
+     "team": "CLE",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 7200,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 34.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502624",
+     "name": "Kel'el Ware",
+     "team": "MIL",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 7100,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 28.1,
+     "status": null
+    },
+    {
+     "dk_id": "45502628",
+     "name": "Naz Reid",
+     "team": "CHA",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 7000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 35.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502632",
+     "name": "Desmond Bane",
+     "team": "ORL",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 6900,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 32.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502637",
+     "name": "Brandon Miller",
+     "team": "CHA",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 6800,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 33.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502642",
+     "name": "Ryan Rollins",
+     "team": "MIL",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 6700,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 27.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502645",
+     "name": "Lauri Markkanen",
+     "team": "UTA",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 6600,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 31.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502649",
+     "name": "Darryn Peterson",
+     "team": "UTA",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 6500,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 30.5,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502652",
+     "name": "Coby White",
+     "team": "CHA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 6500,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 29.6,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502655",
+     "name": "Brayden Burries",
+     "team": "MIL",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 6400,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 26.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502659",
+     "name": "Kon Knueppel",
+     "team": "CHA",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 6400,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 2.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502662",
+     "name": "Davion Mitchell",
+     "team": "MIA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 6200,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 34.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502665",
+     "name": "Day'Ron Sharpe",
+     "team": "BKN",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 6100,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 29.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502667",
+     "name": "Josh Hart",
+     "team": "NYK",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 6100,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 27.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502672",
+     "name": "Jarrett Allen",
+     "team": "CLE",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 6000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 29.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502674",
+     "name": "OG Anunoby",
+     "team": "NYK",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 6000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 30.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502677",
+     "name": "Zach LaVine",
+     "team": "SAC",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 5900,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 31.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502680",
+     "name": "Trey Murphy III",
+     "team": "BKN",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 5900,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 30.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502685",
+     "name": "Anthony Black",
+     "team": "ORL",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 5800,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 31.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502690",
+     "name": "Mikel Brown Jr.",
+     "team": "BKN",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 5700,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 25.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502693",
+     "name": "Moussa Diabate",
+     "team": "CHA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 5600,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 29.6,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502695",
+     "name": "Mikal Bridges",
+     "team": "NYK",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 5500,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 24.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502698",
+     "name": "Alexandre Sarr",
+     "team": "WAS",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 5500,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 24.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502700",
+     "name": "Wendell Carter Jr.",
+     "team": "ORL",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 5500,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 27.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502704",
+     "name": "Precious Achiuwa",
+     "team": "SAC",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 5500,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 22.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502708",
+     "name": "Ace Bailey",
+     "team": "UTA",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 5400,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 28.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502711",
+     "name": "Jaime Jaquez Jr.",
+     "team": "MIL",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 5400,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 27.1,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45502714",
+     "name": "De'Andre Hunter",
+     "team": "SAC",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 5300,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 25.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502718",
+     "name": "Nikola Vucevic",
+     "team": "ORL",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 5300,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 14.1,
+     "status": null
+    },
+    {
+     "dk_id": "45502722",
+     "name": "Jusuf Nurkic",
+     "team": "UTA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 5300,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 29.4,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502724",
+     "name": "Brice Sensabaugh",
+     "team": "UTA",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 5200,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 21.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502727",
+     "name": "Grayson Allen",
+     "team": "CHA",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 5200,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 25.6,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502732",
+     "name": "Keegan Murray",
+     "team": "SAC",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 5000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 21.9,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502736",
+     "name": "Tristan da Silva",
+     "team": "ORL",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 4900,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 23.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502740",
+     "name": "Kyle Kuzma",
+     "team": "MIL",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 4900,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 25.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502743",
+     "name": "Myles Turner",
+     "team": "MIL",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 4800,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 25.1,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502745",
+     "name": "Jaren Jackson Jr.",
+     "team": "UTA",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 4800,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 24.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502749",
+     "name": "Klay Thompson",
+     "team": "MIA",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 4700,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 23.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502754",
+     "name": "Jaxson Hayes",
+     "team": "UTA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 4700,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 23.1,
+     "status": null
+    },
+    {
+     "dk_id": "45502756",
+     "name": "Danny Wolf",
+     "team": "BKN",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 4600,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 21.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502760",
+     "name": "Peyton Watson",
+     "team": "CLE",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 4500,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 24.1,
+     "status": null
+    },
+    {
+     "dk_id": "45502764",
+     "name": "Nolan Traore",
+     "team": "BKN",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 4500,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 22.2,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502768",
+     "name": "Ryan Kalkbrenner",
+     "team": "CHA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 4400,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 16.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502770",
+     "name": "Kevin Porter Jr.",
+     "team": "ORL",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 4400,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 19.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502774",
+     "name": "Pelle Larsson",
+     "team": "MIA",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 4300,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 21.3,
+     "status": null
+    },
+    {
+     "dk_id": "45502779",
+     "name": "Egor Demin",
+     "team": "BKN",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 4300,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 20.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502783",
+     "name": "Miles McBride",
+     "team": "NYK",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 4300,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 13.0,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45502787",
+     "name": "Dennis Schroder",
+     "team": "CHA",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 4300,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 18.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502791",
+     "name": "Landry Shamet",
+     "team": "NYK",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 4200,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 19.8,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45502796",
+     "name": "Sam Merrill",
+     "team": "CLE",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 4200,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 19.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502801",
+     "name": "Ousmane Dieng",
+     "team": "MIL",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 4200,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 15.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502805",
+     "name": "Christian Anderson",
+     "team": "CHA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 4100,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 14.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502808",
+     "name": "Nate Ament",
+     "team": "MIL",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 4100,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 13.0,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45502812",
+     "name": "AJ Green",
+     "team": "MIL",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 4000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 12.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502815",
+     "name": "Bilal Coulibaly",
+     "team": "WAS",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 4000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 15.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502820",
+     "name": "Noah Clowney",
+     "team": "BKN",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 4000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 16.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502824",
+     "name": "Jordan Poole",
+     "team": "BKN",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3900,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 18.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502828",
+     "name": "Jose Alvarado",
+     "team": "NYK",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3900,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 10.1,
+     "status": null
+    },
+    {
+     "dk_id": "45502831",
+     "name": "Ryan Conwell",
+     "team": "MIA",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3800,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 14.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502835",
+     "name": "Andre Drummond",
+     "team": "NYK",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3800,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 14.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502837",
+     "name": "Pete Nance",
+     "team": "MIL",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3800,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 12.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502839",
+     "name": "Maxime Raynaud",
+     "team": "SAC",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3800,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 17.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502841",
+     "name": "Tristan Vukcevic",
+     "team": "WAS",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3800,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502843",
+     "name": "Bobby Portis",
+     "team": "MIA",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 3700,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 18.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502847",
+     "name": "Tyler Kolek",
+     "team": "NYK",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3700,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 12.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502850",
+     "name": "Grant Nelson",
+     "team": "BKN",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3700,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 12.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502852",
+     "name": "Malik Monk",
+     "team": "SAC",
+     "position": "PG/SF",
+     "roster": "PG/SF/F/G/UTIL",
+     "salary": 3600,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 15.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502857",
+     "name": "Mo Bamba",
+     "team": "UTA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3600,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 18.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502859",
+     "name": "Caris LeVert",
+     "team": "MIL",
+     "position": "PG/SF",
+     "roster": "PG/SF/F/G/UTIL",
+     "salary": 3600,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 6.9,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45502864",
+     "name": "Svi Mykhailiuk",
+     "team": "UTA",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3500,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 13.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502869",
+     "name": "Moritz Wagner",
+     "team": "BKN",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3500,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 16.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502871",
+     "name": "Hannes Steinbach",
+     "team": "CHA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3500,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 11.3,
+     "status": null
+    },
+    {
+     "dk_id": "45502873",
+     "name": "Colin Castleton",
+     "team": "ORL",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3500,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 6.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502875",
+     "name": "Andrew Wiggins",
+     "team": "MIA",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3400,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 16.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502879",
+     "name": "Meleek Thomas",
+     "team": "CLE",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3400,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 19.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502884",
+     "name": "Deandre Ayton",
+     "team": "WAS",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3400,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 10.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502886",
+     "name": "Grant Williams",
+     "team": "CHA",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3400,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 14.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502890",
+     "name": "Cam Thomas",
+     "team": "UTA",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3400,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 17.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502894",
+     "name": "Dalton Knecht",
+     "team": "NYK",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3400,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 5.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502899",
+     "name": "Tre Johnson",
+     "team": "WAS",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3300,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 13.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502903",
+     "name": "Tidjane Salaun",
+     "team": "CHA",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3300,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 11.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502907",
+     "name": "Nikola Jovic",
+     "team": "MIA",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 3300,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 13.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502911",
+     "name": "Craig Porter Jr.",
+     "team": "CLE",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3300,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 10.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502914",
+     "name": "James Wiseman",
+     "team": "NYK",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3300,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 9.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502916",
+     "name": "Tyler Bilodeau",
+     "team": "BKN",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3300,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 11.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502919",
+     "name": "Emanuel Sharp",
+     "team": "SAC",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3200,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 10.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502923",
+     "name": "Keon Ellis",
+     "team": "BKN",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3200,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 11.3,
+     "status": null
+    },
+    {
+     "dk_id": "45502928",
+     "name": "Will Riley",
+     "team": "WAS",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3200,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 8.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502931",
+     "name": "Jevon Carter",
+     "team": "ORL",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3200,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 10.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502934",
+     "name": "Isaiah Collier",
+     "team": "UTA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3200,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 16.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502937",
+     "name": "Jericho Sims",
+     "team": "MIL",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3200,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 5.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502939",
+     "name": "Jaylon Tyson",
+     "team": "CLE",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3200,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 15.2,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502942",
+     "name": "Pacome Dadiet",
+     "team": "NYK",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3200,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 6.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502945",
+     "name": "Dru Smith",
+     "team": "MIA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3200,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 8.7,
+     "status": null
+    },
+    {
+     "dk_id": "45502948",
+     "name": "Josh Okogie",
+     "team": "UTA",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3100,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 10.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502952",
+     "name": "Sion James",
+     "team": "CHA",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 3100,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 12.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502955",
+     "name": "Leaky Black",
+     "team": "SAC",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3100,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 12.9,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45502959",
+     "name": "Thomas Bryant",
+     "team": "CLE",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3100,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 14.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502961",
+     "name": "Myron Gardner",
+     "team": "MIA",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3100,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 7.9,
+     "status": null
+    },
+    {
+     "dk_id": "45502966",
+     "name": "Kasparas Jakucionis",
+     "team": "MIL",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3100,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 16.5,
+     "status": null
+    },
+    {
+     "dk_id": "45502970",
+     "name": "Joshua Jefferson",
+     "team": "BKN",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3100,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 10.8,
+     "status": null
+    },
+    {
+     "dk_id": "45502973",
+     "name": "Tyrese Proctor",
+     "team": "CLE",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 14.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502976",
+     "name": "Bub Carrington",
+     "team": "WAS",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 9.2,
+     "status": null
+    },
+    {
+     "dk_id": "45502979",
+     "name": "Goga Bitadze",
+     "team": "ORL",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 17.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45502981",
+     "name": "Mario Hezonja",
+     "team": "CLE",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 17.3,
+     "status": null
+    },
+    {
+     "dk_id": "45502984",
+     "name": "Khris Middleton",
+     "team": "WAS",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 8.0,
+     "status": null
+    },
+    {
+     "dk_id": "45502988",
+     "name": "Jamal Cain",
+     "team": "ORL",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 7.4,
+     "status": null
+    },
+    {
+     "dk_id": "45502993",
+     "name": "Daeqwon Plowden",
+     "team": "SAC",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 5.6,
+     "status": null
+    },
+    {
+     "dk_id": "45502997",
+     "name": "Kyle Filipowski",
+     "team": "UTA",
+     "position": "PF/C",
+     "roster": "PF/C/F/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 10.4,
+     "status": null
+    },
+    {
+     "dk_id": "45503001",
+     "name": "Josh Green",
+     "team": "UTA",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 9.6,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503006",
+     "name": "Jase Richardson",
+     "team": "ORL",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 10.5,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503010",
+     "name": "Dylan Cardwell",
+     "team": "SAC",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 11.8,
+     "status": null
+    },
+    {
+     "dk_id": "45503012",
+     "name": "Chaney Johnson",
+     "team": "BKN",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 8.4,
+     "status": null
+    },
+    {
+     "dk_id": "45503016",
+     "name": "Royce O'Neale",
+     "team": "CHA",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 11.5,
+     "status": null
+    },
+    {
+     "dk_id": "45503020",
+     "name": "Tim Hardaway Jr.",
+     "team": "MIA",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 9.4,
+     "status": null
+    },
+    {
+     "dk_id": "45503025",
+     "name": "Mohamed Diawara",
+     "team": "NYK",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 8.2,
+     "status": "Q"
+    },
+    {
+     "dk_id": "45503028",
+     "name": "Simone Fontecchio",
+     "team": "MIA",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 7.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503032",
+     "name": "Alex Morales",
+     "team": "ORL",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 4.5,
+     "status": null
+    },
+    {
+     "dk_id": "45503036",
+     "name": "Josh Minott",
+     "team": "BKN",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 5.7,
+     "status": null
+    },
+    {
+     "dk_id": "45503040",
+     "name": "Jordan Clarkson",
+     "team": "NYK",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 8.1,
+     "status": null
+    },
+    {
+     "dk_id": "45503045",
+     "name": "Tre Mann",
+     "team": "WAS",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 3.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503048",
+     "name": "Norchad Omier",
+     "team": "CLE",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 11.3,
+     "status": null
+    },
+    {
+     "dk_id": "45503052",
+     "name": "Gabe Vincent",
+     "team": "SAC",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 8.2,
+     "status": null
+    },
+    {
+     "dk_id": "45503056",
+     "name": "Nick Richards",
+     "team": "MIA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 3.2,
+     "status": null
+    },
+    {
+     "dk_id": "45503058",
+     "name": "Alex Karaban",
+     "team": "SAC",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 2.9,
+     "status": null
+    },
+    {
+     "dk_id": "45503061",
+     "name": "Liam McNeeley",
+     "team": "CHA",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 4.8,
+     "status": null
+    },
+    {
+     "dk_id": "45503064",
+     "name": "Anthony Gill",
+     "team": "WAS",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 2.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503066",
+     "name": "Bogoljub Markovic",
+     "team": "MIL",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 2.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503068",
+     "name": "Jonathan Mogbo",
+     "team": "SAC",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 9.2,
+     "status": null
+    },
+    {
+     "dk_id": "45503070",
+     "name": "Drake Powell",
+     "team": "BKN",
+     "position": "SG/SF",
+     "roster": "SG/SF/F/G/UTIL",
+     "salary": 3000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 4.6,
+     "status": null
+    },
+    {
+     "dk_id": "45503075",
+     "name": "Zack Austin",
+     "team": "CLE",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 4.4,
+     "status": null
+    },
+    {
+     "dk_id": "45503078",
+     "name": "Tyler Nickel",
+     "team": "NYK",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 3000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 1.3,
+     "status": null
+    },
+    {
+     "dk_id": "45503081",
+     "name": "Tre Donaldson",
+     "team": "MIA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 0.3,
+     "status": null
+    },
+    {
+     "dk_id": "45503084",
+     "name": "Cormac Ryan",
+     "team": "MIL",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 7.9,
+     "status": null
+    },
+    {
+     "dk_id": "45503088",
+     "name": "Felix Okpara",
+     "team": "WAS",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 2.4,
+     "status": null
+    },
+    {
+     "dk_id": "45503090",
+     "name": "Justin Champagnie",
+     "team": "WAS",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 21.1,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503093",
+     "name": "Jaden Akins",
+     "team": "NYK",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "BKN",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503096",
+     "name": "Keshad Johnson",
+     "team": "MIA",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 1.5,
+     "status": null
+    },
+    {
+     "dk_id": "45503099",
+     "name": "Khalifa Diop",
+     "team": "CLE",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 0.9,
+     "status": null
+    },
+    {
+     "dk_id": "45503101",
+     "name": "John Ukomadu",
+     "team": "WAS",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 2.1,
+     "status": null
+    },
+    {
+     "dk_id": "45503104",
+     "name": "Ben Saraf",
+     "team": "BKN",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "BKN@NYK",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "NYK",
+     "home": false,
+     "dk_avg": 7.1,
+     "status": null
+    },
+    {
+     "dk_id": "45503107",
+     "name": "PJ Hall",
+     "team": "CHA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 4.5,
+     "status": null
+    },
+    {
+     "dk_id": "45503109",
+     "name": "Ernest Udeh Jr.",
+     "team": "CLE",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 2.8,
+     "status": null
+    },
+    {
+     "dk_id": "45503111",
+     "name": "Kam Jones",
+     "team": "MIL",
+     "position": "PG/SG",
+     "roster": "PG/SG/G/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "ORL",
+     "home": false,
+     "dk_avg": 3.5,
+     "status": null
+    },
+    {
+     "dk_id": "45503115",
+     "name": "Jonas Aidoo",
+     "team": "UTA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 1.3,
+     "status": null
+    },
+    {
+     "dk_id": "45503117",
+     "name": "Harrison Ingram",
+     "team": "UTA",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503120",
+     "name": "Kobe Bufkin",
+     "team": "UTA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "SAC",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503123",
+     "name": "Noah Penda",
+     "team": "ORL",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503126",
+     "name": "Izaiyah Nelson",
+     "team": "ORL",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503128",
+     "name": "Jonathan Isaac",
+     "team": "ORL",
+     "position": "PF",
+     "roster": "PF/F/UTIL",
+     "salary": 3000,
+     "game": "MIL@ORL",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIL",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503131",
+     "name": "Sean Pedulla",
+     "team": "SAC",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503134",
+     "name": "Ben Simmons",
+     "team": "SAC",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "UTA@SAC",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "UTA",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503137",
+     "name": "Nae'Qwan Tomlin",
+     "team": "CLE",
+     "position": "SF/PF",
+     "roster": "SF/PF/F/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "WAS",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503141",
+     "name": "Vladislav Goldin",
+     "team": "MIA",
+     "position": "C",
+     "roster": "C/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CHA",
+     "home": true,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503143",
+     "name": "Jamir Watkins",
+     "team": "WAS",
+     "position": "SG",
+     "roster": "SG/G/UTIL",
+     "salary": 3000,
+     "game": "WAS@CLE",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "CLE",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": "OUT"
+    },
+    {
+     "dk_id": "45503146",
+     "name": "Kylan Boswell",
+     "team": "CHA",
+     "position": "PG",
+     "roster": "PG/G/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    },
+    {
+     "dk_id": "45503149",
+     "name": "Michael Ajayi",
+     "team": "CHA",
+     "position": "SF",
+     "roster": "SF/F/UTIL",
+     "salary": 3000,
+     "game": "CHA@MIA",
+     "game_start": "2026-12-27T23:00Z",
+     "opp": "MIA",
+     "home": false,
+     "dk_avg": 0.0,
+     "status": null
+    }
+   ],
+   "contests": [
+    {
+     "id": 199224406,
+     "name": "NBA $8K Fadeaway [$2K to 1st] (Early)",
+     "entry_fee": 15,
+     "size": 627,
+     "entries": 1,
+     "prizes": 8000.0,
+     "max_per_user": 18,
+     "payouts": [
+      [
+       1,
+       1,
+       2000.0
+      ],
+      [
+       2,
+       2,
+       1000.0
+      ],
+      [
+       3,
+       3,
+       500.0
+      ],
+      [
+       4,
+       4,
+       300.0
+      ],
+      [
+       5,
+       5,
+       200.0
+      ],
+      [
+       6,
+       6,
+       125.0
+      ],
+      [
+       7,
+       7,
+       100.0
+      ],
+      [
+       8,
+       8,
+       80.0
+      ],
+      [
+       9,
+       10,
+       60.0
+      ],
+      [
+       11,
+       15,
+       50.0
+      ],
+      [
+       16,
+       25,
+       40.0
+      ],
+      [
+       26,
+       55,
+       30.0
+      ],
+      [
+       56,
+       136,
+       25.0
+      ]
+     ]
+    },
+    {
+     "id": 199224407,
+     "name": "NBA $4K Zone [$1K to 1st] (Early)",
+     "entry_fee": 5,
+     "size": 951,
+     "entries": 2,
+     "prizes": 4000.0,
+     "max_per_user": 28,
+     "payouts": [
+      [
+       1,
+       1,
+       1000.0
+      ],
+      [
+       2,
+       2,
+       400.0
+      ],
+      [
+       3,
+       3,
+       200.0
+      ],
+      [
+       4,
+       4,
+       100.0
+      ],
+      [
+       5,
+       5,
+       75.0
+      ],
+      [
+       6,
+       6,
+       60.0
+      ],
+      [
+       7,
+       8,
+       50.0
+      ],
+      [
+       9,
+       10,
+       40.0
+      ],
+      [
+       11,
+       15,
+       30.0
+      ],
+      [
+       16,
+       20,
+       25.0
+      ],
+      [
+       21,
+       30,
+       20.0
+      ],
+      [
+       31,
+       50,
+       15.0
+      ],
+      [
+       51,
+       95,
+       10.0
+      ],
+      [
+       96,
+       190,
+       8.0
+      ]
+     ]
+    },
+    {
+     "id": 199224410,
+     "name": "NBA $2.1K mini-MAX [150 Entry Max] (Early)",
+     "entry_fee": 0.5,
+     "size": 5112,
+     "entries": 18,
+     "prizes": 2150.0,
+     "max_per_user": 150,
+     "payouts": [
+      [
+       1,
+       1,
+       500.0
+      ],
+      [
+       2,
+       2,
+       100.0
+      ],
+      [
+       3,
+       3,
+       50.0
+      ],
+      [
+       4,
+       4,
+       40.0
+      ],
+      [
+       5,
+       5,
+       30.0
+      ],
+      [
+       6,
+       6,
+       25.0
+      ],
+      [
+       7,
+       7,
+       20.0
+      ],
+      [
+       8,
+       8,
+       15.0
+      ],
+      [
+       9,
+       10,
+       10.0
+      ],
+      [
+       11,
+       15,
+       8.0
+      ],
+      [
+       16,
+       20,
+       6.0
+      ],
+      [
+       21,
+       30,
+       5.0
+      ],
+      [
+       31,
+       40,
+       4.0
+      ],
+      [
+       41,
+       60,
+       3.0
+      ],
+      [
+       61,
+       125,
+       2.0
+      ],
+      [
+       126,
+       325,
+       1.5
+      ],
+      [
+       326,
+       1025,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": 199224408,
+     "name": "NBA $2K And-One [20 Entry Max] (Early)",
+     "entry_fee": 1,
+     "size": 2378,
+     "entries": 16,
+     "prizes": 2000.0,
+     "max_per_user": 20,
+     "payouts": [
+      [
+       1,
+       1,
+       200.0
+      ],
+      [
+       2,
+       2,
+       100.0
+      ],
+      [
+       3,
+       3,
+       60.0
+      ],
+      [
+       4,
+       4,
+       45.0
+      ],
+      [
+       5,
+       5,
+       35.0
+      ],
+      [
+       6,
+       7,
+       25.0
+      ],
+      [
+       8,
+       10,
+       20.0
+      ],
+      [
+       11,
+       15,
+       15.0
+      ],
+      [
+       16,
+       20,
+       10.0
+      ],
+      [
+       21,
+       25,
+       8.0
+      ],
+      [
+       26,
+       35,
+       6.0
+      ],
+      [
+       36,
+       55,
+       5.0
+      ],
+      [
+       56,
+       95,
+       4.0
+      ],
+      [
+       96,
+       165,
+       3.0
+      ],
+      [
+       166,
+       322,
+       2.0
+      ],
+      [
+       323,
+       616,
+       1.5
+      ]
+     ]
+    },
+    {
+     "id": 199224413,
+     "name": "NBA $500 High Five [Single Entry] (Early)",
+     "entry_fee": 5,
+     "size": 118,
+     "entries": 1,
+     "prizes": 500.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       80.0
+      ],
+      [
+       2,
+       2,
+       61.0
+      ],
+      [
+       3,
+       3,
+       40.0
+      ],
+      [
+       4,
+       4,
+       30.0
+      ],
+      [
+       5,
+       6,
+       20.0
+      ],
+      [
+       7,
+       9,
+       15.0
+      ],
+      [
+       10,
+       16,
+       12.0
+      ],
+      [
+       17,
+       28,
+       10.0
+      ]
+     ]
+    },
+    {
+     "id": 199224411,
+     "name": "NBA $1K Showtime [Single Entry] (Early)",
+     "entry_fee": 100,
+     "size": 11,
+     "entries": 1,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225206,
+     "name": "NBA Satellite to NBA $2.5K MEGA Millionaire (12-29) [Must Fill] (Early)",
+     "entry_fee": 880,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2500.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1000,
+       2.5
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199224412,
+     "name": "NBA $200 Pick and Roll [Single Entry] (Early)",
+     "entry_fee": 12,
+     "size": 19,
+     "entries": 0,
+     "prizes": 200.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225212,
+     "name": "NBA Satellite to NFL 1-3 Ultimate Main Event [Must Fill] (Early)",
+     "entry_fee": 1413,
+     "size": 3,
+     "entries": 0,
+     "prizes": 4000.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       4000.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225203,
+     "name": "NBA $4K All-Star (Must Fill) (Early)",
+     "entry_fee": 1060,
+     "size": 4,
+     "entries": 0,
+     "prizes": 4000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225205,
+     "name": "NBA $408 Winner Take All [$1.5K to 1st, Must Fill] (Early)",
+     "entry_fee": 408,
+     "size": 4,
+     "entries": 0,
+     "prizes": 1500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225209,
+     "name": "NBA Satellite to 2-11 $888 PGA People's Open Special [Must Fill] (Early)",
+     "entry_fee": 322,
+     "size": 3,
+     "entries": 0,
+     "prizes": 888.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       888.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225216,
+     "name": "NBA Satellite to NBA $888 MEGA 8's Special (Jan) [Must Fill] (Early)",
+     "entry_fee": 322,
+     "size": 3,
+     "entries": 0,
+     "prizes": 888.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       888.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225214,
+     "name": "NBA Satellite to NHL 2-23 $555 Barn Bash [Must Fill] (Early)",
+     "entry_fee": 201,
+     "size": 3,
+     "entries": 0,
+     "prizes": 555.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       555.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225204,
+     "name": "NBA $267 Winner Take All [$1K to 1st] (Must Fill) (Early)",
+     "entry_fee": 267,
+     "size": 4,
+     "entries": 0,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225901,
+     "name": "NBA $25 Winner Take All [$110 to 1st] (Early)",
+     "entry_fee": 25,
+     "size": 5,
+     "entries": 0,
+     "prizes": 110.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199224404,
+     "name": "NBA $310 Ankle Breaker [Single Entry] (Early)",
+     "entry_fee": 50,
+     "size": 7,
+     "entries": 0,
+     "prizes": 310.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225902,
+     "name": "NBA $85 Winner Take All [$300 to 1st] (Early)",
+     "entry_fee": 85,
+     "size": 4,
+     "entries": 0,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199224405,
+     "name": "NBA $285 Triple Threat [Single Entry] (Early)",
+     "entry_fee": 33,
+     "size": 10,
+     "entries": 0,
+     "prizes": 285.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199224409,
+     "name": "NBA $400 Quarter Jukebox [Just $0.25!] (Early)",
+     "entry_fee": 0.25,
+     "size": 1902,
+     "entries": 42,
+     "prizes": 400.0,
+     "max_per_user": 20,
+     "payouts": [
+      [
+       1,
+       1,
+       40.0
+      ],
+      [
+       2,
+       2,
+       20.0
+      ],
+      [
+       3,
+       3,
+       15.0
+      ],
+      [
+       4,
+       4,
+       10.0
+      ],
+      [
+       5,
+       5,
+       8.0
+      ],
+      [
+       6,
+       6,
+       6.0
+      ],
+      [
+       7,
+       7,
+       5.0
+      ],
+      [
+       8,
+       8,
+       4.0
+      ],
+      [
+       9,
+       10,
+       3.0
+      ],
+      [
+       11,
+       15,
+       2.0
+      ],
+      [
+       16,
+       30,
+       1.5
+      ],
+      [
+       31,
+       70,
+       1.0
+      ],
+      [
+       71,
+       180,
+       0.75
+      ],
+      [
+       181,
+       442,
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": 199225211,
+     "name": "NBA Satellite to $50 FBWC Qualifier [Must Fill] (Early)",
+     "entry_fee": 18,
+     "size": 3,
+     "entries": 0,
+     "prizes": 50.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       50.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225213,
+     "name": "NBA Satellite to NFL $5M Best Ball Playoff Millionaire [Must Fill] (Early)",
+     "entry_fee": 9,
+     "size": 3,
+     "entries": 1,
+     "prizes": 25.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       5,
+       5.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225208,
+     "name": "NBA Satellite to 1-21 $25 PGA Season Tee Off [Must Fill] (Early)",
+     "entry_fee": 9,
+     "size": 3,
+     "entries": 0,
+     "prizes": 25.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       25.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225207,
+     "name": "NBA Satellite to $250 FBWC Qualifier [Must Fill] (Early)",
+     "entry_fee": 92,
+     "size": 3,
+     "entries": 0,
+     "prizes": 250.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       250.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225217,
+     "name": "NBA Satellite to NBA MEGA $222 SLAM Jam (Jan) [Must Fill] (Early)",
+     "entry_fee": 82,
+     "size": 3,
+     "entries": 0,
+     "prizes": 222.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       222.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225210,
+     "name": "NBA Satellite to $100 FBWC Qualifier [Must Fill] (Early)",
+     "entry_fee": 37,
+     "size": 3,
+     "entries": 0,
+     "prizes": 100.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       100.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225894,
+     "name": "NBA $5 Triple Up [Top 6 Win $15] (Early)",
+     "entry_fee": 5,
+     "size": 20,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225899,
+     "name": "NBA $5 Triple Up [Top 6 Win $15] (Early)",
+     "entry_fee": 5,
+     "size": 20,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225900,
+     "name": "NBA $1 Triple Up [Top 6 Win $3] (Early)",
+     "entry_fee": 1,
+     "size": 20,
+     "entries": 1,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225895,
+     "name": "NBA $25 Double Up (Early)",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 0,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225897,
+     "name": "NBA $10 Double Up (Early)",
+     "entry_fee": 10,
+     "size": 11,
+     "entries": 0,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225896,
+     "name": "NBA $10 Double Up (Early)",
+     "entry_fee": 10,
+     "size": 11,
+     "entries": 0,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225893,
+     "name": "NBA $5 Double Up (Early)",
+     "entry_fee": 5,
+     "size": 23,
+     "entries": 0,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225890,
+     "name": "NBA $5 Double Up (Early)",
+     "entry_fee": 5,
+     "size": 23,
+     "entries": 0,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225898,
+     "name": "NBA $1 Double Up (Early)",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 0,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225892,
+     "name": "NBA $1 Double Up (Early)",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 1,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225891,
+     "name": "NBA $1 Double Up (Early)",
+     "entry_fee": 1,
+     "size": 23,
+     "entries": 0,
+     "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199231029,
+     "name": "NBA FREE 50-Player (Early)",
+     "entry_fee": 0,
+     "size": 50,
+     "entries": 2,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null
+    },
+    {
+     "id": 199225215,
+     "name": "NBA Satellite to NHL 2-19 $5 Poke Check [Must Fill] (Early)",
+     "entry_fee": 1.85,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       5.0
+      ]
+     ],
+     "tickets": true
+    },
+    {
+     "id": 199225130,
+     "name": "Beginner NBA $5 3-Player (Early)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225194,
+     "name": "Casual NBA $109 5-Player (Early)",
+     "entry_fee": 109,
+     "size": 5,
+     "entries": 0,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225188,
+     "name": "Casual NBA $50 3-Player (Early)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 0,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225189,
+     "name": "Casual NBA $20 3-Player (Early)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225190,
+     "name": "Casual NBA $10 5-Player (Early)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225191,
+     "name": "Casual NBA $10 3-Player (Early)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225192,
+     "name": "Casual NBA $2 5-Player (Early)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225193,
+     "name": "Casual NBA $2 3-Player (Early)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225183,
+     "name": "Casual NBA $10 50-50 (Early)",
+     "entry_fee": 10,
+     "size": 10,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225184,
+     "name": "Casual NBA $5 50-50 (Early)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225187,
+     "name": "Casual NBA $1 50-50 (Early)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225185,
+     "name": "Casual NBA $3 50-50 (Early)",
+     "entry_fee": 3,
+     "size": 10,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225181,
+     "name": "Casual NBA $50 50-50 (Early)",
+     "entry_fee": 50,
+     "size": 4,
+     "entries": 0,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225182,
+     "name": "Casual NBA $20 50-50 (Early)",
+     "entry_fee": 20,
+     "size": 4,
+     "entries": 0,
+     "prizes": 72.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225186,
+     "name": "Casual NBA $3 50-50 (Early)",
+     "entry_fee": 3,
+     "size": 4,
+     "entries": 0,
+     "prizes": 10.8,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225087,
+     "name": "Beginner NBA $50 3-Player (Early)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 0,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225086,
+     "name": "Beginner NBA $20 3-Player (Early)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225088,
+     "name": "Beginner NBA $10 3-Player (Early)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225089,
+     "name": "Beginner NBA $5 3-Player (Early)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225132,
+     "name": "Beginner NBA $2 3-Player (Early)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225090,
+     "name": "Beginner NBA $1 3-Player (Early)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225128,
+     "name": "Beginner NBA $10 5-Player (Early)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225129,
+     "name": "Beginner NBA $5 5-Player (Early)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225131,
+     "name": "Beginner NBA $2 5-Player (Early)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225133,
+     "name": "Beginner NBA $1 5-Player (Early)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 0,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225122,
+     "name": "Beginner NBA $50 50-50 (Early)",
+     "entry_fee": 50,
+     "size": 4,
+     "entries": 0,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225123,
+     "name": "Beginner NBA $20 50-50 (Early)",
+     "entry_fee": 20,
+     "size": 4,
+     "entries": 0,
+     "prizes": 72.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225124,
+     "name": "Beginner NBA $10 50-50 (Early)",
+     "entry_fee": 10,
+     "size": 10,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225125,
+     "name": "Beginner NBA $5 50-50 (Early)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225126,
+     "name": "Beginner NBA $3 50-50 (Early)",
+     "entry_fee": 3,
+     "size": 10,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225127,
+     "name": "Beginner NBA $1 50-50 (Early)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225134,
+     "name": "NBA $10,600 3-Player (Early)",
+     "entry_fee": 10600,
+     "size": 3,
+     "entries": 0,
+     "prizes": 30000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225135,
+     "name": "NBA $5,300 3-Player (Early)",
+     "entry_fee": 5300,
+     "size": 3,
+     "entries": 0,
+     "prizes": 15000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225091,
+     "name": "NBA $5,300 50-50 (Early)",
+     "entry_fee": 5300,
+     "size": 4,
+     "entries": 0,
+     "prizes": 20000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225092,
+     "name": "NBA $1,060 50-50 (Early)",
+     "entry_fee": 1060,
+     "size": 4,
+     "entries": 0,
+     "prizes": 4000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225136,
+     "name": "NBA $1,060 3-Player (Early)",
+     "entry_fee": 1060,
+     "size": 3,
+     "entries": 0,
+     "prizes": 3000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225093,
+     "name": "NBA $530 50-50 (Early)",
+     "entry_fee": 530,
+     "size": 4,
+     "entries": 0,
+     "prizes": 2000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225137,
+     "name": "NBA $530 3-Player (Early)",
+     "entry_fee": 530,
+     "size": 3,
+     "entries": 0,
+     "prizes": 1500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225094,
+     "name": "NBA $162 50-50 (Early)",
+     "entry_fee": 162,
+     "size": 4,
+     "entries": 0,
+     "prizes": 600.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225138,
+     "name": "NBA $162 3-Player (Early)",
+     "entry_fee": 162,
+     "size": 3,
+     "entries": 0,
+     "prizes": 450.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225177,
+     "name": "NBA $109 50-50 (Early)",
+     "entry_fee": 109,
+     "size": 6,
+     "entries": 0,
+     "prizes": 600.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225095,
+     "name": "NBA $109 50-50 (Early)",
+     "entry_fee": 109,
+     "size": 4,
+     "entries": 0,
+     "prizes": 400.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225139,
+     "name": "NBA $109 3-Player (Early)",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 0,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225140,
+     "name": "NBA $109 3-Player (Early)",
+     "entry_fee": 109,
+     "size": 3,
+     "entries": 0,
+     "prizes": 300.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225096,
+     "name": "NBA $50 50-50 (Early)",
+     "entry_fee": 50,
+     "size": 4,
+     "entries": 0,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225202,
+     "name": "NBA $50 Double Up (Early)",
+     "entry_fee": 50,
+     "size": 22,
+     "entries": 0,
+     "prizes": 1000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225197,
+     "name": "NBA $50 Double Up (Early)",
+     "entry_fee": 50,
+     "size": 11,
+     "entries": 0,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225141,
+     "name": "NBA $50 5-Player (Early)",
+     "entry_fee": 50,
+     "size": 5,
+     "entries": 0,
+     "prizes": 225.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225142,
+     "name": "NBA $50 3-Player (Early)",
+     "entry_fee": 50,
+     "size": 3,
+     "entries": 0,
+     "prizes": 135.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225201,
+     "name": "NBA $25 Double Up (Early)",
+     "entry_fee": 25,
+     "size": 22,
+     "entries": 0,
+     "prizes": 500.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225196,
+     "name": "NBA $25 Double Up (Early)",
+     "entry_fee": 25,
+     "size": 11,
+     "entries": 0,
+     "prizes": 250.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225097,
+     "name": "NBA $20 50-50 (Early)",
+     "entry_fee": 20,
+     "size": 20,
+     "entries": 0,
+     "prizes": 360.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225098,
+     "name": "NBA $20 50-50 (Early)",
+     "entry_fee": 20,
+     "size": 10,
+     "entries": 0,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225099,
+     "name": "NBA $20 50-50 (Early)",
+     "entry_fee": 20,
+     "size": 4,
+     "entries": 0,
+     "prizes": 72.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225100,
+     "name": "NBA $20 50-50 (Early)",
+     "entry_fee": 20,
+     "size": 4,
+     "entries": 0,
+     "prizes": 72.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225143,
+     "name": "NBA $20 5-Player (Early)",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225144,
+     "name": "NBA $20 5-Player (Early)",
+     "entry_fee": 20,
+     "size": 5,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225145,
+     "name": "NBA $20 3-Player (Early)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225146,
+     "name": "NBA $20 3-Player (Early)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225147,
+     "name": "NBA $20 3-Player (Early)",
+     "entry_fee": 20,
+     "size": 3,
+     "entries": 0,
+     "prizes": 54.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225101,
+     "name": "NBA $10 50-50 (Early)",
+     "entry_fee": 10,
+     "size": 20,
+     "entries": 0,
+     "prizes": 180.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225102,
+     "name": "NBA $10 50-50 (Early)",
+     "entry_fee": 10,
+     "size": 10,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225103,
+     "name": "NBA $10 50-50 (Early)",
+     "entry_fee": 10,
+     "size": 10,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225195,
+     "name": "NBA $10 Double Up (Early)",
+     "entry_fee": 10,
+     "size": 11,
+     "entries": 0,
+     "prizes": 100.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225104,
+     "name": "NBA $10 50-50 (Early)",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225105,
+     "name": "NBA $10 50-50 (Early)",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225106,
+     "name": "NBA $10 50-50 (Early)",
+     "entry_fee": 10,
+     "size": 4,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225148,
+     "name": "NBA $10 10-Player (Early)",
+     "entry_fee": 10,
+     "size": 10,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225149,
+     "name": "NBA $10 5-Player (Early)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225150,
+     "name": "NBA $10 5-Player (Early)",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225151,
+     "name": "NBA $10 3-Player (Early)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225152,
+     "name": "NBA $10 3-Player (Early)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225153,
+     "name": "NBA $10 3-Player (Early)",
+     "entry_fee": 10,
+     "size": 3,
+     "entries": 0,
+     "prizes": 27.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225107,
+     "name": "NBA $5 50-50 (Early)",
+     "entry_fee": 5,
+     "size": 20,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225108,
+     "name": "NBA $5 50-50 (Early)",
+     "entry_fee": 5,
+     "size": 20,
+     "entries": 0,
+     "prizes": 90.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225109,
+     "name": "NBA $5 50-50 (Early)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225110,
+     "name": "NBA $5 50-50 (Early)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225111,
+     "name": "NBA $5 50-50 (Early)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225198,
+     "name": "NBA $5 Double Up (Early)",
+     "entry_fee": 5,
+     "size": 11,
+     "entries": 0,
+     "prizes": 50.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225154,
+     "name": "NBA $5 10-Player (Early)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225155,
+     "name": "NBA $5 10-Player (Early)",
+     "entry_fee": 5,
+     "size": 10,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225156,
+     "name": "NBA $5 5-Player (Early)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225157,
+     "name": "NBA $5 5-Player (Early)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225158,
+     "name": "NBA $5 5-Player (Early)",
+     "entry_fee": 5,
+     "size": 5,
+     "entries": 0,
+     "prizes": 22.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225159,
+     "name": "NBA $5 3-Player (Early)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225160,
+     "name": "NBA $5 3-Player (Early)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225161,
+     "name": "NBA $5 3-Player (Early)",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225199,
+     "name": "NBA $3 Double Up (Early)",
+     "entry_fee": 3,
+     "size": 11,
+     "entries": 0,
+     "prizes": 30.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225112,
+     "name": "NBA $2 50-50 (Early)",
+     "entry_fee": 2,
+     "size": 20,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225113,
+     "name": "NBA $2 50-50 (Early)",
+     "entry_fee": 2,
+     "size": 20,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225114,
+     "name": "NBA $2 50-50 (Early)",
+     "entry_fee": 2,
+     "size": 10,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225115,
+     "name": "NBA $2 50-50 (Early)",
+     "entry_fee": 2,
+     "size": 10,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225116,
+     "name": "NBA $2 50-50 (Early)",
+     "entry_fee": 2,
+     "size": 10,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225162,
+     "name": "NBA $2 20-Player (Early)",
+     "entry_fee": 2,
+     "size": 20,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       14.4
+      ],
+      [
+       2,
+       2,
+       10.8
+      ],
+      [
+       3,
+       3,
+       7.2
+      ],
+      [
+       4,
+       4,
+       3.6
+      ]
+     ]
+    },
+    {
+     "id": 199225163,
+     "name": "NBA $2 20-Player (Early)",
+     "entry_fee": 2,
+     "size": 20,
+     "entries": 0,
+     "prizes": 36.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       14.4
+      ],
+      [
+       2,
+       2,
+       10.8
+      ],
+      [
+       3,
+       3,
+       7.2
+      ],
+      [
+       4,
+       4,
+       3.6
+      ]
+     ]
+    },
+    {
+     "id": 199225164,
+     "name": "NBA $2 10-Player (Early)",
+     "entry_fee": 2,
+     "size": 10,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225165,
+     "name": "NBA $2 10-Player (Early)",
+     "entry_fee": 2,
+     "size": 10,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225166,
+     "name": "NBA $2 10-Player (Early)",
+     "entry_fee": 2,
+     "size": 10,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225167,
+     "name": "NBA $2 5-Player (Early)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225168,
+     "name": "NBA $2 5-Player (Early)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225169,
+     "name": "NBA $2 5-Player (Early)",
+     "entry_fee": 2,
+     "size": 5,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225170,
+     "name": "NBA $2 3-Player (Early)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225171,
+     "name": "NBA $2 3-Player (Early)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225172,
+     "name": "NBA $2 3-Player (Early)",
+     "entry_fee": 2,
+     "size": 3,
+     "entries": 0,
+     "prizes": 5.4,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225117,
+     "name": "NBA $1 50-50 (Early)",
+     "entry_fee": 1,
+     "size": 20,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225118,
+     "name": "NBA $1 50-50 (Early)",
+     "entry_fee": 1,
+     "size": 20,
+     "entries": 0,
+     "prizes": 18.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225119,
+     "name": "NBA $1 50-50 (Early)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225120,
+     "name": "NBA $1 50-50 (Early)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225121,
+     "name": "NBA $1 50-50 (Early)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225200,
+     "name": "NBA $1 Double Up (Early)",
+     "entry_fee": 1,
+     "size": 11,
+     "entries": 0,
+     "prizes": 10.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225173,
+     "name": "NBA $1 10-Player (Early)",
+     "entry_fee": 1,
+     "size": 10,
+     "entries": 0,
+     "prizes": 9.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225174,
+     "name": "NBA $1 5-Player (Early)",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 0,
+     "prizes": 4.5,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225175,
+     "name": "NBA $1 3-Player (Early)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225176,
+     "name": "NBA $1 3-Player (Early)",
+     "entry_fee": 1,
+     "size": 3,
+     "entries": 0,
+     "prizes": 2.7,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225178,
+     "name": "NBA $10,600 4-Player (Winner Takes All) (Early)",
+     "entry_fee": 10600,
+     "size": 4,
+     "entries": 0,
+     "prizes": 40000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225179,
+     "name": "NBA $10,600 4-Player (Winner Takes All) (Early)",
+     "entry_fee": 10600,
+     "size": 4,
+     "entries": 0,
+     "prizes": 40000.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199225180,
+     "name": "NBA $10,600 4-Player (Winner Takes All) (Early)",
+     "entry_fee": 10600,
+     "size": 4,
+     "entries": 0,
+     "prizes": 40000.0,
+     "max_per_user": 1
+    }
+   ],
+   "contests_at": "2026-12-26T23:23:51+00:00"
   }
  ]
 }
