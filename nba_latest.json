@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:23:48Z",
+ "generated_at": "2026-12-27T23:23:38Z",
  "baseline_cutoff": "2026-12-27T17:00:00Z",
  "slates": [
   {
@@ -8,7 +8,7 @@
    "slate_id": "1f4ac886-aaa1-405b-8437-82aac52cd005",
    "title": "Mon Main Slate",
    "cutoff": "2026-12-29T00:22:00Z",
-   "snapshot_utc": "2026-12-27T222315Z",
+   "snapshot_utc": "2026-12-27T232303Z",
    "players": [],
    "tagged": [
     {
@@ -222,7 +222,27 @@
      "injury": "Out"
     }
    ],
-   "contests": [],
+   "contests": [
+    {
+     "contest_style_id": "600d4716-261c-4c4e-9c17-1771a4334696",
+     "counts": [
+      [
+       "2026-12-27T23:23Z",
+       5
+      ]
+     ],
+     "cutoff_at": "2026-12-29T00:11:00Z",
+     "description": "6 person drafts - $500 to first!",
+     "entry_count": 5,
+     "first_seen": "2026-12-27T23:23:03.971774+00:00",
+     "last_seen": "2026-12-27T23:23:03.971774+00:00",
+     "max_entries": 20,
+     "slug": "the-layup-line-12-28-2026",
+     "status": "unfilled",
+     "title": "The Layup Line",
+     "id": "204f2da9-3742-4fa9-b7fe-8bbce11092d3"
+    }
+   ],
    "baseline": null,
    "pool": "pool/1f4ac886-aaa1-405b-8437-82aac52cd005.json"
   },
@@ -232,7 +252,7 @@
    "slate_id": "6eaf006e-5263-47ce-ab08-ef04299ee745",
    "title": "Sun Main Slate",
    "cutoff": "2026-12-27T23:52:00Z",
-   "snapshot_utc": "2026-12-27T222315Z",
+   "snapshot_utc": "2026-12-27T232303Z",
    "players": [
     {
      "appearance_id": "c6fd1713-2b4c-4d59-b4b8-97d16c3d83a5",
@@ -275,7 +295,7 @@
      "team": "LAL",
      "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
      "position": "SG",
-     "adp": 4.5,
+     "adp": 4.4,
      "injury": null
     },
     {
@@ -286,12 +306,8 @@
      "team": "SA",
      "team_id": "fee4a894-1970-402a-873b-8faea88f4ec9",
      "position": "PG",
-     "adp": 5.9,
-     "injury": "Questionable",
-     "pre_tag_adp": 4.9,
-     "pre_tag_at": "2026-12-27T202300Z",
-     "pre_tag_src": "this slate",
-     "pre_tag_passed": null
+     "adp": 6.2,
+     "injury": null
     },
     {
      "appearance_id": "48db05a6-d95d-4610-9342-ede2fd2daacd",
@@ -301,7 +317,7 @@
      "team": "GS",
      "team_id": "d399490e-0df0-4c33-b7c2-fafdadc3a4eb",
      "position": "PG",
-     "adp": 6.5,
+     "adp": 6.4,
      "injury": "Probable"
     },
     {
@@ -312,7 +328,7 @@
      "team": "PHI",
      "team_id": "4dd50e92-0a87-4a6a-bb5d-31c36d88ae72",
      "position": "PG",
-     "adp": 6.6,
+     "adp": 6.5,
      "injury": null
     },
     {
@@ -345,7 +361,7 @@
      "team": "SA",
      "team_id": "fee4a894-1970-402a-873b-8faea88f4ec9",
      "position": "SG",
-     "adp": 10.8,
+     "adp": 10.7,
      "injury": null
     },
     {
@@ -356,7 +372,7 @@
      "team": "PHI",
      "team_id": "4dd50e92-0a87-4a6a-bb5d-31c36d88ae72",
      "position": "SF",
-     "adp": 12.6,
+     "adp": 12.4,
      "injury": null
     },
     {
@@ -367,7 +383,7 @@
      "team": "DET",
      "team_id": "47f5f48d-3d14-46f3-b6dc-1e7b4dfb1e69",
      "position": "SF",
-     "adp": 13.8,
+     "adp": 13.7,
      "injury": null
     },
     {
@@ -378,7 +394,7 @@
      "team": "LAL",
      "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
      "position": "C",
-     "adp": 14.6,
+     "adp": 14.4,
      "injury": null
     },
     {
@@ -389,7 +405,7 @@
      "team": "MEM",
      "team_id": "56a5d8c8-eb72-47db-9e93-5b24d8f5443a",
      "position": "SG",
-     "adp": 15.3,
+     "adp": 15.2,
      "injury": null
     },
     {
@@ -400,7 +416,7 @@
      "team": "POR",
      "team_id": "0b3fe726-7730-492a-aa50-20413a5c8dae",
      "position": "C",
-     "adp": 17.2,
+     "adp": 17.1,
      "injury": null
     },
     {
@@ -411,7 +427,7 @@
      "team": "POR",
      "team_id": "0b3fe726-7730-492a-aa50-20413a5c8dae",
      "position": "PG",
-     "adp": 18.3,
+     "adp": 18.2,
      "injury": null
     },
     {
@@ -422,7 +438,7 @@
      "team": "ATL",
      "team_id": "04fc51d6-320c-4838-a087-f492067b71f5",
      "position": "C",
-     "adp": 18.4,
+     "adp": 18.3,
      "injury": null
     },
     {
@@ -433,7 +449,7 @@
      "team": "MEM",
      "team_id": "56a5d8c8-eb72-47db-9e93-5b24d8f5443a",
      "position": "SG",
-     "adp": 20.0,
+     "adp": 19.8,
      "injury": null
     },
     {
@@ -444,7 +460,7 @@
      "team": "ATL",
      "team_id": "04fc51d6-320c-4838-a087-f492067b71f5",
      "position": "SG",
-     "adp": 20.0,
+     "adp": 19.9,
      "injury": null
     },
     {
@@ -455,7 +471,7 @@
      "team": "MIN",
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "PF",
-     "adp": 21.0,
+     "adp": 20.9,
      "injury": null
     },
     {
@@ -466,7 +482,7 @@
      "team": "GS",
      "team_id": "d399490e-0df0-4c33-b7c2-fafdadc3a4eb",
      "position": "SF",
-     "adp": 21.8,
+     "adp": 21.6,
      "injury": null
     },
     {
@@ -477,7 +493,7 @@
      "team": "MIN",
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "SG",
-     "adp": 24.7,
+     "adp": 24.5,
      "injury": null
     },
     {
@@ -488,7 +504,7 @@
      "team": "MIN",
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "C",
-     "adp": 25.6,
+     "adp": 25.5,
      "injury": null
     },
     {
@@ -499,7 +515,7 @@
      "team": "PHI",
      "team_id": "4dd50e92-0a87-4a6a-bb5d-31c36d88ae72",
      "position": "SG",
-     "adp": 26.3,
+     "adp": 26.0,
      "injury": null
     },
     {
@@ -510,7 +526,7 @@
      "team": "IND",
      "team_id": "4da4781a-a2c2-49d7-a042-1dee71740668",
      "position": "C",
-     "adp": 28.9,
+     "adp": 28.7,
      "injury": null
     },
     {
@@ -521,7 +537,7 @@
      "team": "LAL",
      "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
      "position": "PG",
-     "adp": 28.9,
+     "adp": 29.2,
      "injury": "Doubtful"
     },
     {
@@ -532,7 +548,7 @@
      "team": "IND",
      "team_id": "4da4781a-a2c2-49d7-a042-1dee71740668",
      "position": "SG",
-     "adp": 30.5,
+     "adp": 30.3,
      "injury": null
     },
     {
@@ -543,7 +559,7 @@
      "team": "LAL",
      "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
      "position": "SG",
-     "adp": 31.3,
+     "adp": 31.1,
      "injury": null
     },
     {
@@ -554,7 +570,7 @@
      "team": "GS",
      "team_id": "d399490e-0df0-4c33-b7c2-fafdadc3a4eb",
      "position": "SG",
-     "adp": 31.9,
+     "adp": 31.7,
      "injury": null
     },
     {
@@ -565,7 +581,7 @@
      "team": "DET",
      "team_id": "47f5f48d-3d14-46f3-b6dc-1e7b4dfb1e69",
      "position": "C",
-     "adp": 32.2,
+     "adp": 32.1,
      "injury": null
     },
     {
@@ -576,7 +592,7 @@
      "team": "SA",
      "team_id": "fee4a894-1970-402a-873b-8faea88f4ec9",
      "position": "SG",
-     "adp": 32.6,
+     "adp": 32.4,
      "injury": null
     },
     {
@@ -587,7 +603,7 @@
      "team": "DET",
      "team_id": "47f5f48d-3d14-46f3-b6dc-1e7b4dfb1e69",
      "position": "PG",
-     "adp": 34.4,
+     "adp": 34.2,
      "injury": null
     },
     {
@@ -609,7 +625,7 @@
      "team": "ATL",
      "team_id": "04fc51d6-320c-4838-a087-f492067b71f5",
      "position": "PG",
-     "adp": 35.1,
+     "adp": 34.9,
      "injury": null
     },
     {
@@ -620,7 +636,7 @@
      "team": "IND",
      "team_id": "4da4781a-a2c2-49d7-a042-1dee71740668",
      "position": "SF",
-     "adp": 35.4,
+     "adp": 35.2,
      "injury": null
     },
     {
@@ -686,7 +702,7 @@
      "team": "MIN",
      "team_id": "f15a9fdd-f178-42ff-aab6-63b9198a34c8",
      "position": "PF",
-     "adp": 35.8,
+     "adp": 35.7,
      "injury": "Questionable",
      "pre_tag_adp": 14.8,
      "pre_tag_at": "2026-12-25T192310Z",
@@ -716,7 +732,7 @@
      "team": "DET",
      "team_id": "47f5f48d-3d14-46f3-b6dc-1e7b4dfb1e69",
      "position": "SG",
-     "adp": 35.9,
+     "adp": 35.8,
      "injury": null
     },
     {
@@ -742,17 +758,6 @@
      "injury": null
     },
     {
-     "appearance_id": "fd52e894-b481-42b8-b5e7-7ccbb5c3faef",
-     "player_id": "8a7a6c80-3342-403f-ad44-d821f8de4f1f",
-     "first_name": "Derrick",
-     "last_name": "Jones Jr.",
-     "team": "DEN",
-     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
-     "position": "SF",
-     "adp": 35.9,
-     "injury": null
-    },
-    {
      "appearance_id": "1930f6ca-5728-451b-8e6e-a65c7f08d6d1",
      "player_id": "0fab5b5c-8cae-47b0-8a3d-e53ef4eb328e",
      "first_name": "Aaron",
@@ -760,6 +765,17 @@
      "team": "LA",
      "team_id": "bd4b60cd-5adb-4cc6-8e8a-97084501f386",
      "position": "PF",
+     "adp": 35.9,
+     "injury": null
+    },
+    {
+     "appearance_id": "fd52e894-b481-42b8-b5e7-7ccbb5c3faef",
+     "player_id": "8a7a6c80-3342-403f-ad44-d821f8de4f1f",
+     "first_name": "Derrick",
+     "last_name": "Jones Jr.",
+     "team": "DEN",
+     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
+     "position": "SF",
      "adp": 35.9,
      "injury": null
     },
@@ -797,6 +813,17 @@
      "injury": null
     },
     {
+     "appearance_id": "62255b42-3d42-490e-8725-5fd87f4d63b3",
+     "player_id": "9edfb9d5-186c-4222-b6f4-3b476ad7a4b8",
+     "first_name": "Cam",
+     "last_name": "Johnson",
+     "team": "DEN",
+     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
+     "position": "PF",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
      "appearance_id": "3a37a34c-3c86-4cd2-a42d-ca1e8d346f82",
      "player_id": "59d19b1a-fb94-4073-a55d-ae3191656988",
      "first_name": "Max",
@@ -823,13 +850,13 @@
      "pre_tag_passed": null
     },
     {
-     "appearance_id": "62255b42-3d42-490e-8725-5fd87f4d63b3",
-     "player_id": "9edfb9d5-186c-4222-b6f4-3b476ad7a4b8",
-     "first_name": "Cam",
-     "last_name": "Johnson",
-     "team": "DEN",
-     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
-     "position": "PF",
+     "appearance_id": "1c0a7e32-11fa-4626-ac21-df5f3b1822d1",
+     "player_id": "4828df48-12ab-4982-b9c3-01ad3dd107f5",
+     "first_name": "Duncan",
+     "last_name": "Robinson",
+     "team": "DET",
+     "team_id": "47f5f48d-3d14-46f3-b6dc-1e7b4dfb1e69",
+     "position": "SF",
      "adp": 36.0,
      "injury": null
     },
@@ -840,17 +867,6 @@
      "last_name": "Slawson",
      "team": "IND",
      "team_id": "4da4781a-a2c2-49d7-a042-1dee71740668",
-     "position": "SF",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
-     "appearance_id": "1c0a7e32-11fa-4626-ac21-df5f3b1822d1",
-     "player_id": "4828df48-12ab-4982-b9c3-01ad3dd107f5",
-     "first_name": "Duncan",
-     "last_name": "Robinson",
-     "team": "DET",
-     "team_id": "47f5f48d-3d14-46f3-b6dc-1e7b4dfb1e69",
      "position": "SF",
      "adp": 36.0,
      "injury": null
@@ -889,6 +905,17 @@
      "injury": null
     },
     {
+     "appearance_id": "c20433ae-73a7-452b-baa3-0a72755487d6",
+     "player_id": "901859ec-a705-4a93-ad44-156ca49e4f3c",
+     "first_name": "Kobe",
+     "last_name": "Sanders",
+     "team": "LA",
+     "team_id": "bd4b60cd-5adb-4cc6-8e8a-97084501f386",
+     "position": "SG",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
      "appearance_id": "a860395d-4f05-458e-997f-12dc4b82a432",
      "player_id": "98a202a3-2dc2-48d8-823f-fc75418767da",
      "first_name": "Carter",
@@ -896,6 +923,17 @@
      "team": "SA",
      "team_id": "fee4a894-1970-402a-873b-8faea88f4ec9",
      "position": "PF",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "4c3137c0-563f-46fb-851b-bd24388756fb",
+     "player_id": "7d02c0a6-40c5-4167-ba69-a3586e2c5c05",
+     "first_name": "Ron",
+     "last_name": "Holland",
+     "team": "DET",
+     "team_id": "47f5f48d-3d14-46f3-b6dc-1e7b4dfb1e69",
+     "position": "SF",
      "adp": 36.0,
      "injury": null
     },
@@ -911,17 +949,6 @@
      "injury": null
     },
     {
-     "appearance_id": "770f7ca7-ecc0-4c72-81ef-4aa4fbf88181",
-     "player_id": "4fe6205f-3b28-4f12-af14-95bfa647875e",
-     "first_name": "Kris",
-     "last_name": "Dunn",
-     "team": "DEN",
-     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
-     "position": "PG",
-     "adp": 36.0,
-     "injury": null
-    },
-    {
      "appearance_id": "5d02bed3-d838-44c2-81cc-9f5db0d67590",
      "player_id": "192d86a6-5fb1-459a-9283-8b396357f073",
      "first_name": "Kevin",
@@ -933,13 +960,24 @@
      "injury": null
     },
     {
-     "appearance_id": "4c3137c0-563f-46fb-851b-bd24388756fb",
-     "player_id": "7d02c0a6-40c5-4167-ba69-a3586e2c5c05",
-     "first_name": "Ron",
-     "last_name": "Holland",
-     "team": "DET",
-     "team_id": "47f5f48d-3d14-46f3-b6dc-1e7b4dfb1e69",
-     "position": "SF",
+     "appearance_id": "770f7ca7-ecc0-4c72-81ef-4aa4fbf88181",
+     "player_id": "4fe6205f-3b28-4f12-af14-95bfa647875e",
+     "first_name": "Kris",
+     "last_name": "Dunn",
+     "team": "DEN",
+     "team_id": "5d478d55-84f7-4786-beb9-9c009c5814f4",
+     "position": "PG",
+     "adp": 36.0,
+     "injury": null
+    },
+    {
+     "appearance_id": "c2da2984-e8c4-426a-ac14-9bbf026dad33",
+     "player_id": "e4069d2d-31f6-48b7-9183-6f7790b6a427",
+     "first_name": "Matisse",
+     "last_name": "Thybulle",
+     "team": "LAL",
+     "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
+     "position": "SG",
      "adp": 36.0,
      "injury": null
     },
@@ -1573,13 +1611,17 @@
       [
        "2026-12-27T22:23Z",
        68
+      ],
+      [
+       "2026-12-27T23:23Z",
+       68
       ]
      ],
      "cutoff_at": "2026-12-27T23:41:00Z",
      "description": "6 person drafts - Admin",
      "entry_count": 68,
      "first_seen": "2026-12-27T15:23:07.365210+00:00",
-     "last_seen": "2026-12-27T22:23:15.687409+00:00",
+     "last_seen": "2026-12-27T23:23:03.971774+00:00",
      "max_entries": 10,
      "slug": "ud-happy-hour-hoops-12-27-2026",
      "status": "unfilled",
