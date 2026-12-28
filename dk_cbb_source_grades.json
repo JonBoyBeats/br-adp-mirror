@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:26:26Z",
+ "generated_at": "2026-12-28T22:26:38Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -17804,8 +17804,8 @@
    "2026-12-28_158524": {
     "model": "VA",
     "players": 144,
-    "as_of": "2026-12-28T16:26:45Z",
-    "stale_note": "a later heavy run (22:00Z) comes before lock (00:00Z); this is refreshed then"
+    "as_of": "2026-12-28T22:26:57Z",
+    "stale_note": "a later heavy run (23:00Z) comes before lock (00:00Z); this is refreshed then"
    }
   },
   "skipped": {}
@@ -18202,12 +18202,12 @@
    ]
   },
   "4a": {
-   "value": "3.50 pooled (our-entries weighted)",
-   "verdict": "Reading: 2 of 7 nights",
-   "n": 10,
-   "nights": 2,
+   "value": "4.46 pooled (our-entries weighted)",
+   "verdict": "Reading: 1 of 7 nights",
+   "n": 3,
+   "nights": 1,
    "window": "rolling 7",
-   "baseline": "set from the first 7 nights from 2026-12-17 (2 so far); reference paybase-1216 7.533 (200 harness draws, different estimator)",
+   "baseline": "set from the first 7 nights from 2026-12-17 (1 so far); reference paybase-1216 7.533 (200 harness draws, different estimator)",
    "columns": [
     "Type",
     "Contests",
@@ -18220,39 +18220,12 @@
    "rows": [
     [
      "mains",
-     6,
-     111,
-     3.21,
-     0.87,
-     2,
+     3,
+     51,
+     4.46,
+     -0.61,
+     1,
      6.895
-    ],
-    [
-     "flagship",
-     1,
-     9,
-     3.49,
-     -3.49,
-     1,
-     10.223
-    ],
-    [
-     "sharp",
-     2,
-     4,
-     6.23,
-     -1.35,
-     1,
-     10.272
-    ],
-    [
-     "small",
-     1,
-     1,
-     2.54,
-     -1.12,
-     1,
-     10.559
     ]
    ],
    "extra": [
@@ -18270,32 +18243,32 @@
       [
        "dead",
        0.0,
-       0.19,
-       -0.19,
-       0,
-       2
-      ],
-      [
-       "unspent",
-       297.24,
-       186.37,
-       110.87,
-       1,
-       0
-      ],
-      [
-       "dup_rate",
-       19.79,
-       25.91,
-       -6.12,
+       0.13,
+       -0.13,
        0,
        1
       ],
       [
+       "unspent",
+       150.11,
+       135.27,
+       14.84,
+       0,
+       0
+      ],
+      [
+       "dup_rate",
+       21.98,
+       23.83,
+       -1.85,
+       0,
+       0
+      ],
+      [
        "top5",
-       272.36,
-       267.21,
-       5.15,
+       201.31,
+       171.2,
+       30.1,
        1,
        0
       ]
@@ -18308,10 +18281,6 @@
       "MAE"
      ],
      "rows": [
-      [
-       "2026-12-18_158507",
-       2.53
-      ],
       [
        "2026-12-20_158514",
        4.46
@@ -18332,30 +18301,22 @@
      "+ 6b"
     ],
     "hurts": [],
-    "nights": 3,
+    "nights": 2,
     "mean": [
-     1.9,
-     1.85,
-     1.82,
-     1.8,
-     1.83
+     2.07,
+     2.0,
+     1.97,
+     1.94,
+     1.93
     ],
     "worse_nights": [
      null,
      0,
      0,
      1,
-     2
+     1
     ],
     "rows": [
-     [
-      "2026-12-18_158507",
-      1.57,
-      1.54,
-      1.54,
-      1.53,
-      1.63
-     ],
      [
       "2026-12-19_158512",
       1.72,
@@ -18383,16 +18344,8 @@
      "Q/unlisted"
     ],
     "leans": [],
-    "nights": 3,
+    "nights": 2,
     "rows": [
-     [
-      "2026-12-18_158507",
-      0.57,
-      -2.57,
-      -3.84,
-      -0.28,
-      0.45
-     ],
      [
       "2026-12-19_158512",
       0.99,
