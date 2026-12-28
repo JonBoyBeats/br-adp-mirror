@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:26:14Z",
+ "generated_at": "2026-12-28T16:26:26Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -731,6 +731,26 @@
    "own_column": false,
    "lock_players": 147,
    "ours_matched": 147,
+   "teams_covered": 10,
+   "teams": 10,
+   "teams_missing": []
+  },
+  {
+   "source": "gajewski",
+   "file": "2026-12-28_all.csv",
+   "slate": "2026-12-28_158524",
+   "rows": 1315,
+   "matched": 148,
+   "slate_players": 148,
+   "how": {
+    "full": 148,
+    "name+salary": 0,
+    "none": 1167
+   },
+   "rate": 0.1125,
+   "own_column": false,
+   "lock_players": 144,
+   "ours_matched": 144,
    "teams_covered": 10,
    "teams": 10,
    "teams_missing": []
@@ -4543,6 +4563,17 @@
        "bias_ours": -0.029983041086200805,
        "bias_source": -0.18441346188834717
       }
+     }
+    },
+    {
+     "slate": "2026-12-28_158524",
+     "status": "not final",
+     "coverage": {
+      "ours_matched": 144,
+      "lock_players": 144,
+      "teams_covered": 10,
+      "teams": 10,
+      "teams_missing": []
      }
     }
    ]
@@ -15670,6 +15701,13 @@
       "nl_played": 0
      }
     }
+   },
+   {
+    "slate": "2026-12-28_158524",
+    "status": "not final",
+    "players": 141,
+    "changed": 119,
+    "splits": 7
    }
   ],
   "graded_slates": 31
@@ -17764,10 +17802,10 @@
   "file": "dk_cbb_own_shown.json",
   "slates": {
    "2026-12-28_158524": {
-    "model": "V0",
+    "model": "VA",
     "players": 144,
-    "as_of": "2026-12-28T14:26:31Z",
-    "stale_note": "a later heavy run (16:00Z) comes before lock (00:00Z); this is refreshed then"
+    "as_of": "2026-12-28T16:26:45Z",
+    "stale_note": "a later heavy run (22:00Z) comes before lock (00:00Z); this is refreshed then"
    }
   },
   "skipped": {}
