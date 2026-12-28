@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:24:30Z",
+ "generated_at": "2026-12-28T04:16:54Z",
  "about": "Aggregate grades of external projection sources run in shadow (battle-royale-research scripts/dk_source.py). Aggregates only: the sources are paid content and no per-player value leaves the private repo.",
  "intake": [
   {
@@ -15678,7 +15678,7 @@
   "status": "ok",
   "slates": 16,
   "players": 101,
-  "pending": 0,
+  "pending": 1,
   "counts": {
    "start_short": 25,
    "out_played": 36,
@@ -16010,7 +16010,7 @@
   "status": "ok",
   "slates": 15,
   "players": 54,
-  "pending": 1
+  "pending": 2
  },
  "component": {
   "status": "off: the CBB freeze (2026-12-16 -> the week of 2027-01-04)"
@@ -17760,7 +17760,17 @@
   "status": "grade off: the CBB freeze"
  },
  "own_shown": {
-  "status": "no mirror morning file"
+  "status": "ok",
+  "file": "dk_cbb_own_shown.json",
+  "slates": {
+   "2026-12-28_158524": {
+    "model": "V0",
+    "players": 144,
+    "as_of": "2026-12-28T04:17:11Z",
+    "stale_note": "a later heavy run (11:00Z) comes before lock (00:00Z); this is refreshed then"
+   }
+  },
+  "skipped": {}
  },
  "own_misses": {
   "status": "off: the CBB freeze (2026-12-16 -> the week of 2027-01-04)"
