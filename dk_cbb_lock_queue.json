@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:27:53Z",
+ "generated_at": "2026-12-29T11:26:06Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,13 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 25,
-  "out_played": 36,
-  "low_played": 47,
+  "start_short": 27,
+  "out_played": 37,
+  "low_played": 49,
   "rw_not_listed": 39
  },
  "pending": [
-  "2026-12-28_158524",
   "2026-12-29_158989"
  ],
  "slates": [
@@ -2285,6 +2284,118 @@
        "cat": "start_short",
        "sources": [
         "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski"
+   ]
+  },
+  {
+   "slate": "2026-12-28_158524",
+   "date": "2026-12-28",
+   "players": [
+    {
+     "dk_id": "45481473",
+     "player": "Ivan Kharchenkov",
+     "team": "ARIZ",
+     "proj": {
+      "US": 31.5,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 15.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45481546",
+     "player": "Daeshun Ruffin",
+     "team": "JKST",
+     "proj": {
+      "US": 25.3,
+      "GJ": 28.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45481668",
+     "player": "Tamarion Hoover",
+     "team": "JKST",
+     "proj": {
+      "US": 2.4,
+      "GJ": 5.0,
+      "RW": "no file"
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45481650",
+     "player": "Bassala Bagayoko",
+     "team": "TTU",
+     "proj": {
+      "US": 11.3,
+      "GJ": 7.0,
+      "RW": "no file"
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45481481",
+     "player": "Cruz Davis",
+     "team": "TTU",
+     "proj": {
+      "US": 33.0,
+      "GJ": 31.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ"
        ]
       }
      ],
