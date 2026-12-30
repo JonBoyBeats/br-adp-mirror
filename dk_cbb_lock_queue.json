@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:27:15Z",
+ "generated_at": "2026-12-30T11:27:34Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,13 +13,12 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 27,
-  "out_played": 37,
-  "low_played": 49,
+  "start_short": 29,
+  "out_played": 42,
+  "low_played": 50,
   "rw_not_listed": 39
  },
  "pending": [
-  "2026-12-29_158989",
   "2026-12-30_158965"
  ],
  "slates": [
@@ -2394,6 +2393,178 @@
      "cats": [
       {
        "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski"
+   ]
+  },
+  {
+   "slate": "2026-12-29_158989",
+   "date": "2026-12-29",
+   "players": [
+    {
+     "dk_id": "45539927",
+     "player": "Sebastian Rancik",
+     "team": "FSU",
+     "proj": {
+      "US": 33.7,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45540057",
+     "player": "David Torresani",
+     "team": "SDSU",
+     "proj": {
+      "US": 6.2,
+      "GJ": 8.0,
+      "RW": "no file"
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45539946",
+     "player": "Elzie Harrington",
+     "team": "SDSU",
+     "proj": {
+      "US": 33.1,
+      "GJ": 32.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45540061",
+     "player": "Amare Larane",
+     "team": "SEA",
+     "proj": {
+      "US": 0.4,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 10.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45539987",
+     "player": "Junseok Yeo",
+     "team": "SEA",
+     "proj": {
+      "US": 20.4,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 25.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45539917",
+     "player": "Aiden Tobiason",
+     "team": "SYR",
+     "proj": {
+      "US": 14.7,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 12.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45539955",
+     "player": "Sadiq White Jr.",
+     "team": "SYR",
+     "proj": {
+      "US": "Out",
+      "GJ": 22.0,
+      "RW": "no file"
+     },
+     "actual": 24.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45539929",
+     "player": "Trent Perry",
+     "team": "UCLA",
+     "proj": {
+      "US": "Out",
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 35.0,
+     "cats": [
+      {
+       "cat": "out_played",
        "sources": [
         "US",
         "GJ"
