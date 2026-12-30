@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:26:51Z",
+ "generated_at": "2026-12-30T22:24:20Z",
  "since": "2026-12-10",
  "miss_min": 15.0,
  "about": "Ownership-miss review queue (battle-royale-research scripts/dk_own_queue.py). Every player whose real ownership in the night's biggest-field contest was 15+ points from our projection at lock. Per-player Gajewski / RotoWire FP and minutes are published for this queue only (the owner's override, 2026-12-09). Our projection: from 2026-12-10 the page's live ownership at lock (VA + the 12-10 stack, capped at 80, rebuilt from the mirror at lock); before, the night record's (the field file's); each slate's our_own says which.",
@@ -10,8 +10,6 @@
  },
  "pending": [
   "2026-12-23_158520",
-  "2026-12-28_158524",
-  "2026-12-29_158989",
   "2026-12-30_158965"
  ],
  "slates": [
@@ -1760,6 +1758,391 @@
      "act_min": 25.0,
      "gj_value": 3.69,
      "cause": "teammate out; blowout"
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-28_158524",
+   "date": "2026-12-28",
+   "contest": "$1K And-One",
+   "entries": 1189,
+   "puj": "$3K Pull Up Jumper [$1K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski"
+   ],
+   "our_own": "the page's live ownership at lock (VA + the 12-10 stack, capped at 80; scripts/dk_own_live.py)",
+   "players": [
+    {
+     "dk_id": "45481524",
+     "player": "Darrion Williams",
+     "team": "TTU",
+     "game": "MSVL@TTU",
+     "salary": 5700.0,
+     "status": "",
+     "our_own": 30.74,
+     "real_own": 56.85,
+     "miss": 26.11,
+     "puj_real_own": 46.38,
+     "offset": null,
+     "team_net_miss": 34.6,
+     "fp": {
+      "US": 23.3,
+      "GJ": 26.13,
+      "RW": null
+     },
+     "min": {
+      "US": 28.1,
+      "GJ": 26.0,
+      "RW": null
+     },
+     "act_min": 31.0,
+     "gj_value": 4.58,
+     "cause": "teammate out; blowout; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45481626",
+     "player": "Mikhail Pocknett",
+     "team": "GWB",
+     "game": "GWB@UK",
+     "salary": 3600.0,
+     "status": "",
+     "our_own": 53.41,
+     "real_own": 27.92,
+     "miss": -25.49,
+     "puj_real_own": 34.89,
+     "offset": null,
+     "team_net_miss": -39.9,
+     "fp": {
+      "US": 14.3,
+      "GJ": 17.47,
+      "RW": null
+     },
+     "min": {
+      "US": 22.5,
+      "GJ": 21.0,
+      "RW": null
+     },
+     "act_min": 18.0,
+     "gj_value": 4.85,
+     "cause": "teammate out; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45481465",
+     "player": "Motiejus Krivas",
+     "team": "ARIZ",
+     "game": "INCWO@ARIZ",
+     "salary": 11000.0,
+     "status": "",
+     "our_own": 78.36,
+     "real_own": 53.41,
+     "miss": -24.95,
+     "puj_real_own": 62.13,
+     "offset": null,
+     "team_net_miss": -16.1,
+     "fp": {
+      "US": 43.7,
+      "GJ": 56.32,
+      "RW": null
+     },
+     "min": {
+      "US": 29.4,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 22.0,
+     "gj_value": 5.12,
+     "cause": ""
+    },
+    {
+     "dk_id": "45481510",
+     "player": "Godswill Erheriene",
+     "team": "INCWO",
+     "game": "INCWO@ARIZ",
+     "salary": 6100.0,
+     "status": "",
+     "our_own": 33.54,
+     "real_own": 9.92,
+     "miss": -23.62,
+     "puj_real_own": 6.38,
+     "offset": null,
+     "team_net_miss": -45.1,
+     "fp": {
+      "US": 19.2,
+      "GJ": 25.92,
+      "RW": null
+     },
+     "min": {
+      "US": 29.7,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 25.0,
+     "gj_value": 4.25,
+     "cause": "blowout"
+    },
+    {
+     "dk_id": "45481471",
+     "player": "Caleb Holt",
+     "team": "ARIZ",
+     "game": "INCWO@ARIZ",
+     "salary": 9700.0,
+     "status": "",
+     "our_own": 35.41,
+     "real_own": 13.62,
+     "miss": -21.79,
+     "puj_real_own": 22.13,
+     "offset": {
+      "player": "Derek Dixon",
+      "miss": 12.32
+     },
+     "team_net_miss": -16.1,
+     "fp": {
+      "US": 36.4,
+      "GJ": 43.92,
+      "RW": null
+     },
+     "min": {
+      "US": 29.5,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 26.0,
+     "gj_value": 4.53,
+     "cause": ""
+    },
+    {
+     "dk_id": "45481590",
+     "player": "Alex Wilkins",
+     "team": "UK",
+     "game": "GWB@UK",
+     "salary": 4200.0,
+     "status": "",
+     "our_own": 9.12,
+     "real_own": 29.86,
+     "miss": 20.74,
+     "puj_real_own": 24.26,
+     "offset": null,
+     "team_net_miss": 40.7,
+     "fp": {
+      "US": 16.7,
+      "GJ": 15.89,
+      "RW": null
+     },
+     "min": {
+      "US": 20.7,
+      "GJ": 18.0,
+      "RW": null
+     },
+     "act_min": 27.0,
+     "gj_value": 3.78,
+     "cause": ""
+    },
+    {
+     "dk_id": "45481530",
+     "player": "Brice Dessert",
+     "team": "LSU",
+     "game": "WSU@LSU",
+     "salary": 5500.0,
+     "status": "",
+     "our_own": 12.01,
+     "real_own": 31.37,
+     "miss": 19.36,
+     "puj_real_own": 21.28,
+     "offset": {
+      "player": "Michael Ruzic",
+      "miss": -14.11
+     },
+     "team_net_miss": -0.8,
+     "fp": {
+      "US": 19.3,
+      "GJ": 23.37,
+      "RW": null
+     },
+     "min": {
+      "US": 20.1,
+      "GJ": 21.0,
+      "RW": null
+     },
+     "act_min": 27.0,
+     "gj_value": 4.25,
+     "cause": ""
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-29_158989",
+   "date": "2026-12-29",
+   "contest": "$1.25K And-One",
+   "entries": 1486,
+   "puj": "$6K Pull Up Jumper [$2K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski"
+   ],
+   "our_own": "the night record's ownership (the field file's)",
+   "players": [
+    {
+     "dk_id": "45539919",
+     "player": "Will Heimbrodt",
+     "team": "SEA",
+     "game": "SEA@IL",
+     "salary": 8800.0,
+     "status": "",
+     "our_own": 38.61,
+     "real_own": 6.19,
+     "miss": -32.42,
+     "puj_real_own": 7.52,
+     "offset": null,
+     "team_net_miss": -53.4,
+     "fp": {
+      "US": 27.1,
+      "GJ": 35.15,
+      "RW": null
+     },
+     "min": {
+      "US": 27.7,
+      "GJ": 29.0,
+      "RW": null
+     },
+     "act_min": 12.0,
+     "gj_value": 3.99,
+     "cause": "blowout"
+    },
+    {
+     "dk_id": "45539985",
+     "player": "Kam Taylor",
+     "team": "FSU",
+     "game": "SYR@FSU",
+     "salary": 5300.0,
+     "status": "",
+     "our_own": 31.96,
+     "real_own": 58.95,
+     "miss": 26.99,
+     "puj_real_own": 64.81,
+     "offset": null,
+     "team_net_miss": 30.8,
+     "fp": {
+      "US": 19.8,
+      "GJ": 26.51,
+      "RW": null
+     },
+     "min": {
+      "US": 30.9,
+      "GJ": 32.0,
+      "RW": null
+     },
+     "act_min": 35.0,
+     "gj_value": 5.0,
+     "cause": "teammate out; chalk concentration"
+    },
+    {
+     "dk_id": "45539948",
+     "player": "David Mirkovic",
+     "team": "IL",
+     "game": "SEA@IL",
+     "salary": 6600.0,
+     "status": "",
+     "our_own": 9.04,
+     "real_own": 34.19,
+     "miss": 25.15,
+     "puj_real_own": 44.42,
+     "offset": null,
+     "team_net_miss": 39.9,
+     "fp": {
+      "US": 22.4,
+      "GJ": 29.28,
+      "RW": null
+     },
+     "min": {
+      "US": 22.1,
+      "GJ": 26.0,
+      "RW": null
+     },
+     "act_min": 13.0,
+     "gj_value": 4.44,
+     "cause": "blowout; chalk concentration"
+    },
+    {
+     "dk_id": "45539973",
+     "player": "Mason Williams",
+     "team": "SEA",
+     "game": "SEA@IL",
+     "salary": 5600.0,
+     "status": "",
+     "our_own": 69.05,
+     "real_own": 51.35,
+     "miss": -17.7,
+     "puj_real_own": 65.53,
+     "offset": null,
+     "team_net_miss": -53.4,
+     "fp": {
+      "US": 21.5,
+      "GJ": 28.58,
+      "RW": null
+     },
+     "min": {
+      "US": 24.1,
+      "GJ": 26.0,
+      "RW": null
+     },
+     "act_min": 29.0,
+     "gj_value": 5.1,
+     "cause": ""
+    },
+    {
+     "dk_id": "45539971",
+     "player": "Malik Reneau",
+     "team": "MIA",
+     "game": "NCST@MIA",
+     "salary": 5600.0,
+     "status": "",
+     "our_own": 8.63,
+     "real_own": 24.16,
+     "miss": 15.53,
+     "puj_real_own": 21.12,
+     "offset": null,
+     "team_net_miss": 10.0,
+     "fp": {
+      "US": 18.3,
+      "GJ": 20.85,
+      "RW": null
+     },
+     "min": {
+      "US": 21.6,
+      "GJ": 19.5,
+      "RW": null
+     },
+     "act_min": 24.0,
+     "gj_value": 3.72,
+     "cause": ""
+    },
+    {
+     "dk_id": "45539921",
+     "player": "Ryan Moesch",
+     "team": "SYR",
+     "game": "SYR@FSU",
+     "salary": 8700.0,
+     "status": "",
+     "our_own": 27.74,
+     "real_own": 43.07,
+     "miss": 15.33,
+     "puj_real_own": 45.15,
+     "offset": null,
+     "team_net_miss": 33.2,
+     "fp": {
+      "US": 36.8,
+      "GJ": 38.53,
+      "RW": null
+     },
+     "min": {
+      "US": 38.0,
+      "GJ": 35.0,
+      "RW": null
+     },
+     "act_min": 34.0,
+     "gj_value": 4.43,
+     "cause": "teammate out; minutes role change; newcomer / few games; stale DK avg; salary-value spot; chalk concentration"
     }
    ]
   }
