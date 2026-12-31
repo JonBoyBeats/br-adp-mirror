@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:23:37Z",
+ "generated_at": "2026-12-31T19:23:47Z",
  "baseline_cutoff": "2026-12-31T17:00:00Z",
  "slates": [
   {
@@ -8,7 +8,7 @@
    "slate_id": "aa804433-62f4-41cd-8101-9abb1d29348b",
    "title": "Fri Main Slate",
    "cutoff": "2027-01-02T00:22:00Z",
-   "snapshot_utc": "2026-12-31T182305Z",
+   "snapshot_utc": "2026-12-31T192310Z",
    "players": [],
    "tagged": [
     {
@@ -382,7 +382,7 @@
    "slate_id": "56fe8709-f433-49c4-bb0e-28e90d3a6e23",
    "title": "Thu Early Slate",
    "cutoff": "2026-12-31T19:52:00Z",
-   "snapshot_utc": "2026-12-31T182305Z",
+   "snapshot_utc": "2026-12-31T192310Z",
    "players": [
     {
      "appearance_id": "a34eaf3d-02c8-4eee-abdb-574f5201838e",
@@ -818,21 +818,6 @@
      "injury": null
     },
     {
-     "appearance_id": "4e2feb4f-0050-4cc3-a599-a62d0cad2dfc",
-     "player_id": "c358d654-9e56-43e1-93aa-90fa1449aa63",
-     "first_name": "Baba",
-     "last_name": "Miller",
-     "team": "LA",
-     "team_id": "bd4b60cd-5adb-4cc6-8e8a-97084501f386",
-     "position": "SF",
-     "adp": 35.8,
-     "injury": "Questionable",
-     "pre_tag_adp": 35.8,
-     "pre_tag_at": "2026-12-29T232311Z",
-     "pre_tag_src": "previous slate",
-     "pre_tag_passed": 9
-    },
-    {
      "appearance_id": "db653856-6404-4169-a952-b03b9f3029d9",
      "player_id": "2a5d4e29-7344-477e-aa5a-472a11428c31",
      "first_name": "CJ",
@@ -896,11 +881,7 @@
      "team_id": "bd4b60cd-5adb-4cc6-8e8a-97084501f386",
      "position": "SG",
      "adp": 35.9,
-     "injury": "Questionable",
-     "pre_tag_adp": 36.0,
-     "pre_tag_at": "2026-12-29T232311Z",
-     "pre_tag_src": "previous slate",
-     "pre_tag_passed": 0
+     "injury": null
     },
     {
      "appearance_id": "e9f8bbc6-65f1-439f-8d20-29ffd3b1296f",
@@ -966,11 +947,7 @@
      "team_id": "4da4781a-a2c2-49d7-a042-1dee71740668",
      "position": "PG",
      "adp": 36.0,
-     "injury": "Questionable",
-     "pre_tag_adp": 36.0,
-     "pre_tag_at": "2026-12-31T152314Z",
-     "pre_tag_src": "this slate",
-     "pre_tag_passed": null
+     "injury": null
     },
     {
      "appearance_id": "2280cb3b-93c7-486b-a459-7ea99e45270c",
@@ -1036,6 +1013,16 @@
      "team": "ATL",
      "team_id": "04fc51d6-320c-4838-a087-f492067b71f5",
      "position": "SF",
+     "injury": "Out"
+    },
+    {
+     "appearance_id": null,
+     "player_id": "f15c44c6-40e2-4b01-9297-08dc9651e22e",
+     "first_name": "Jock",
+     "last_name": "Landale",
+     "team": "ATL",
+     "team_id": "04fc51d6-320c-4838-a087-f492067b71f5",
+     "position": "C",
      "injury": "Out"
     },
     {
@@ -1172,6 +1159,16 @@
      "appearance_id": null,
      "player_id": "d4edf5d4-e649-400d-8f37-b2646177061a",
      "first_name": "Jordan",
+     "last_name": "Miller",
+     "team": "LA",
+     "team_id": "bd4b60cd-5adb-4cc6-8e8a-97084501f386",
+     "position": "SF",
+     "injury": "Out"
+    },
+    {
+     "appearance_id": null,
+     "player_id": "c358d654-9e56-43e1-93aa-90fa1449aa63",
+     "first_name": "Baba",
      "last_name": "Miller",
      "team": "LA",
      "team_id": "bd4b60cd-5adb-4cc6-8e8a-97084501f386",
@@ -1464,13 +1461,17 @@
       [
        "2026-12-31T18:23Z",
        72
+      ],
+      [
+       "2026-12-31T19:23Z",
+       77
       ]
      ],
      "cutoff_at": "2026-12-31T19:41:00Z",
      "description": "6 person drafts - Admin",
-     "entry_count": 72,
+     "entry_count": 77,
      "first_seen": "2026-12-31T15:23:14.104180+00:00",
-     "last_seen": "2026-12-31T18:23:05.515677+00:00",
+     "last_seen": "2026-12-31T19:23:10.790006+00:00",
      "max_entries": 10,
      "slug": "ud-open-gym-12-31-2026",
      "status": "unfilled",
@@ -1547,7 +1548,7 @@
    "slate_id": "fee4f5a8-4ba8-4429-9d18-03b6c18bfe17",
    "title": "Thu Main Slate",
    "cutoff": "2027-01-01T00:52:00Z",
-   "snapshot_utc": "2026-12-31T182305Z",
+   "snapshot_utc": "2026-12-31T192310Z",
    "players": [
     {
      "appearance_id": "9270df66-6760-4b3c-8299-78a2454214be",
@@ -1623,8 +1624,12 @@
      "team": "LAL",
      "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
      "position": "C",
-     "adp": 7.4,
-     "injury": null
+     "adp": 7.5,
+     "injury": "Questionable",
+     "pre_tag_adp": 7.4,
+     "pre_tag_at": "2026-12-31T182305Z",
+     "pre_tag_src": "this slate",
+     "pre_tag_passed": null
     },
     {
      "appearance_id": "5c1864c2-bdb9-4872-947b-c06d1bb13fb0",
@@ -1657,7 +1662,7 @@
      "team_id": "40db32e9-eeb1-4fcf-9e0a-116518312ecf",
      "position": "PF",
      "adp": 10.6,
-     "injury": null
+     "injury": "Out"
     },
     {
      "appearance_id": "84460dab-7d7b-4f7d-9a3c-5f9e5fdaa9b2",
@@ -1711,7 +1716,7 @@
      "team": "NY",
      "team_id": "c71a1a59-28ee-4ac6-ba44-d8aeb0d2ac3e",
      "position": "PF",
-     "adp": 14.9,
+     "adp": 15.0,
      "injury": null
     },
     {
@@ -1744,7 +1749,7 @@
      "team": "MIA",
      "team_id": "4ea17ce5-80e9-47b3-9955-2729a02bbe92",
      "position": "PG",
-     "adp": 17.9,
+     "adp": 17.7,
      "injury": null
     },
     {
@@ -1766,7 +1771,7 @@
      "team": "NO",
      "team_id": "40db32e9-eeb1-4fcf-9e0a-116518312ecf",
      "position": "SF",
-     "adp": 20.3,
+     "adp": 20.4,
      "injury": "Questionable",
      "pre_tag_adp": 17.4,
      "pre_tag_at": "2026-12-28T232307Z",
@@ -1781,7 +1786,7 @@
      "team": "NY",
      "team_id": "c71a1a59-28ee-4ac6-ba44-d8aeb0d2ac3e",
      "position": "SF",
-     "adp": 21.4,
+     "adp": 21.3,
      "injury": null
     },
     {
@@ -1792,7 +1797,7 @@
      "team": "NO",
      "team_id": "40db32e9-eeb1-4fcf-9e0a-116518312ecf",
      "position": "C",
-     "adp": 21.8,
+     "adp": 21.9,
      "injury": null
     },
     {
@@ -1803,7 +1808,7 @@
      "team": "OKC",
      "team_id": "f6d5eae0-8f7d-4c63-85b3-b06298f3852c",
      "position": "SG",
-     "adp": 22.2,
+     "adp": 22.3,
      "injury": null
     },
     {
@@ -1814,7 +1819,7 @@
      "team": "LAL",
      "team_id": "97616c91-0509-42f8-99f3-04f3856a6377",
      "position": "SG",
-     "adp": 23.0,
+     "adp": 22.9,
      "injury": null
     },
     {
@@ -1825,7 +1830,7 @@
      "team": "NO",
      "team_id": "40db32e9-eeb1-4fcf-9e0a-116518312ecf",
      "position": "SG",
-     "adp": 23.6,
+     "adp": 23.5,
      "injury": null
     },
     {
@@ -1951,7 +1956,11 @@
      "team_id": "40db32e9-eeb1-4fcf-9e0a-116518312ecf",
      "position": "SF",
      "adp": 24.0,
-     "injury": null
+     "injury": "Questionable",
+     "pre_tag_adp": 24.0,
+     "pre_tag_at": "2026-12-31T182305Z",
+     "pre_tag_src": "this slate",
+     "pre_tag_passed": null
     }
    ],
    "tagged": [
@@ -2139,13 +2148,17 @@
       [
        "2026-12-31T18:23Z",
        3553
+      ],
+      [
+       "2026-12-31T19:23Z",
+       4534
       ]
      ],
      "cutoff_at": "2027-01-01T00:47:00Z",
      "description": "4 person drafts - $7.5k to first!",
-     "entry_count": 3553,
+     "entry_count": 4534,
      "first_seen": "2026-12-31T01:23:11.292557+00:00",
-     "last_seen": "2026-12-31T18:23:05.515677+00:00",
+     "last_seen": "2026-12-31T19:23:10.790006+00:00",
      "max_entries": 150,
      "slug": "thursday-night-hoops-12-31-2026",
      "status": "unfilled",
@@ -2198,13 +2211,17 @@
       [
        "2026-12-31T18:23Z",
        125
+      ],
+      [
+       "2026-12-31T19:23Z",
+       171
       ]
      ],
      "cutoff_at": "2027-01-01T00:47:00Z",
      "description": "4 person drafts - $500 to first!",
-     "entry_count": 125,
+     "entry_count": 171,
      "first_seen": "2026-12-31T00:23:38.830689+00:00",
-     "last_seen": "2026-12-31T18:23:05.515677+00:00",
+     "last_seen": "2026-12-31T19:23:10.790006+00:00",
      "max_entries": 13,
      "slug": "the-layup-line-12-31-2026",
      "status": "unfilled",
@@ -2229,13 +2246,17 @@
       [
        "2026-12-31T18:23Z",
        67
+      ],
+      [
+       "2026-12-31T19:23Z",
+       68
       ]
      ],
      "cutoff_at": "2027-01-01T00:47:00Z",
      "description": "4 person drafts - Admin",
-     "entry_count": 67,
+     "entry_count": 68,
      "first_seen": "2026-12-31T15:23:14.104180+00:00",
-     "last_seen": "2026-12-31T18:23:05.515677+00:00",
+     "last_seen": "2026-12-31T19:23:10.790006+00:00",
      "max_entries": 12,
      "slug": "ud-happy-hour-hoops-12-31-2026",
      "status": "unfilled",
