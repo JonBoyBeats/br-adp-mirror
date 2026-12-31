@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:24:21Z",
+ "generated_at": "2026-12-31T11:27:52Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -13,13 +13,13 @@
   "RW": "RotoWire"
  },
  "counts": {
-  "start_short": 29,
+  "start_short": 32,
   "out_played": 42,
-  "low_played": 50,
+  "low_played": 53,
   "rw_not_listed": 39
  },
  "pending": [
-  "2026-12-30_158965"
+  "2026-12-31_158969"
  ],
  "slates": [
   {
@@ -2567,6 +2567,137 @@
        "cat": "out_played",
        "sources": [
         "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski"
+   ]
+  },
+  {
+   "slate": "2026-12-30_158965",
+   "date": "2026-12-30",
+   "players": [
+    {
+     "dk_id": "45552103",
+     "player": "Jovani Ruff",
+     "team": "CAL",
+     "proj": {
+      "US": 6.8,
+      "GJ": 9.0,
+      "RW": "no file"
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45552081",
+     "player": "Deron Rippey Jr.",
+     "team": "DUKE",
+     "proj": {
+      "US": 8.6,
+      "GJ": 4.0,
+      "RW": "no file"
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45551781",
+     "player": "Colby Garland",
+     "team": "GT",
+     "proj": {
+      "US": 27.8,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45552011",
+     "player": "Jackson McVey",
+     "team": "GT",
+     "proj": {
+      "US": 2.0,
+      "GJ": 5.0,
+      "RW": "no file"
+     },
+     "actual": 22.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US",
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45551765",
+     "player": "Elmarko Jackson",
+     "team": "GU",
+     "proj": {
+      "US": 36.7,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 0.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45551873",
+     "player": "Logan Duncomb",
+     "team": "ND",
+     "proj": {
+      "US": 26.3,
+      "GJ": 27.0,
+      "RW": "no file"
+     },
+     "actual": 7.0,
+     "cats": [
+      {
+       "cat": "start_short",
+       "sources": [
         "GJ"
        ]
       }
