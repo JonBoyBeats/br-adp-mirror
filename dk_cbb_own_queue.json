@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:27:02Z",
+ "generated_at": "2026-12-31T22:25:30Z",
  "since": "2026-12-10",
  "miss_min": 15.0,
  "about": "Ownership-miss review queue (battle-royale-research scripts/dk_own_queue.py). Every player whose real ownership in the night's biggest-field contest was 15+ points from our projection at lock. Per-player Gajewski / RotoWire FP and minutes are published for this queue only (the owner's override, 2026-12-09). Our projection: from 2026-12-10 the page's live ownership at lock (VA + the 12-10 stack, capped at 80, rebuilt from the mirror at lock); before, the night record's (the field file's); each slate's our_own says which.",
@@ -10,8 +10,8 @@
  },
  "pending": [
   "2026-12-23_158520",
-  "2026-12-30_158965",
-  "2026-12-31_158969"
+  "2026-12-31_158969",
+  "2027-01-01_158971"
  ],
  "slates": [
   {
@@ -2144,6 +2144,209 @@
      "act_min": 34.0,
      "gj_value": 4.43,
      "cause": "teammate out; minutes role change; newcomer / few games; stale DK avg; salary-value spot; chalk concentration"
+    }
+   ]
+  },
+  {
+   "slate": "2026-12-30_158965",
+   "date": "2026-12-30",
+   "contest": "$1.25K And-One",
+   "entries": 1380,
+   "puj": "$6K Pull Up Jumper [$2K to 1st]",
+   "sources": [
+    "ours",
+    "Gajewski"
+   ],
+   "our_own": "the night record's ownership (the field file's)",
+   "players": [
+    {
+     "dk_id": "45551885",
+     "player": "Cameron Williams",
+     "team": "DUKE",
+     "game": "DUKE@GT",
+     "salary": 5300.0,
+     "status": "",
+     "our_own": 0.0,
+     "real_own": 42.61,
+     "miss": 42.61,
+     "puj_real_own": 62.72,
+     "offset": null,
+     "team_net_miss": 49.9,
+     "fp": {
+      "US": 16.4,
+      "GJ": 29.57,
+      "RW": null
+     },
+     "min": {
+      "US": 15.5,
+      "GJ": 26.0,
+      "RW": null
+     },
+     "act_min": 23.0,
+     "gj_value": 5.58,
+     "cause": "teammate out; newcomer / few games; blowout; chalk concentration"
+    },
+    {
+     "dk_id": "45551803",
+     "player": "Chance Westry",
+     "team": "XAV",
+     "game": "XAV@GU",
+     "salary": 6800.0,
+     "status": "",
+     "our_own": 6.45,
+     "real_own": 32.68,
+     "miss": 26.23,
+     "puj_real_own": 45.5,
+     "offset": null,
+     "team_net_miss": 36.7,
+     "fp": {
+      "US": 22.4,
+      "GJ": 31.88,
+      "RW": null
+     },
+     "min": {
+      "US": 24.9,
+      "GJ": 30.0,
+      "RW": null
+     },
+     "act_min": 34.0,
+     "gj_value": 4.69,
+     "cause": "teammate out; minutes role change; stale DK avg; chalk concentration"
+    },
+    {
+     "dk_id": "45551739",
+     "player": "Jaland Lowe",
+     "team": "GU",
+     "game": "XAV@GU",
+     "salary": 9000.0,
+     "status": "",
+     "our_own": 12.98,
+     "real_own": 38.12,
+     "miss": 25.14,
+     "puj_real_own": 48.84,
+     "offset": null,
+     "team_net_miss": 67.8,
+     "fp": {
+      "US": 33.1,
+      "GJ": 41.26,
+      "RW": null
+     },
+     "min": {
+      "US": 38.5,
+      "GJ": 40.0,
+      "RW": null
+     },
+     "act_min": 36.0,
+     "gj_value": 4.58,
+     "cause": "teammate out; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45551963",
+     "player": "Josiah Parker",
+     "team": "GU",
+     "game": "XAV@GU",
+     "salary": 4300.0,
+     "status": "",
+     "our_own": 22.09,
+     "real_own": 46.67,
+     "miss": 24.58,
+     "puj_real_own": 57.33,
+     "offset": null,
+     "team_net_miss": 67.8,
+     "fp": {
+      "US": 17.6,
+      "GJ": 24.5,
+      "RW": null
+     },
+     "min": {
+      "US": 24.1,
+      "GJ": 26.0,
+      "RW": null
+     },
+     "act_min": 32.0,
+     "gj_value": 5.7,
+     "cause": "teammate out; salary-value spot; chalk concentration"
+    },
+    {
+     "dk_id": "45551916",
+     "player": "Ian Jackson",
+     "team": "STJN",
+     "game": "STJN@PROV",
+     "salary": 4900.0,
+     "status": "",
+     "our_own": 45.18,
+     "real_own": 24.93,
+     "miss": -20.25,
+     "puj_real_own": 31.62,
+     "offset": null,
+     "team_net_miss": -24.2,
+     "fp": {
+      "US": 20.3,
+      "GJ": 25.14,
+      "RW": null
+     },
+     "min": {
+      "US": 28.3,
+      "GJ": 28.0,
+      "RW": null
+     },
+     "act_min": 19.0,
+     "gj_value": 5.13,
+     "cause": ""
+    },
+    {
+     "dk_id": "45551863",
+     "player": "Tylis Jordan",
+     "team": "GT",
+     "game": "DUKE@GT",
+     "salary": 5600.0,
+     "status": "",
+     "our_own": 23.19,
+     "real_own": 4.28,
+     "miss": -18.91,
+     "puj_real_own": 1.8,
+     "offset": null,
+     "team_net_miss": -17.8,
+     "fp": {
+      "US": 16.7,
+      "GJ": 22.72,
+      "RW": null
+     },
+     "min": {
+      "US": 26.4,
+      "GJ": 28.0,
+      "RW": null
+     },
+     "act_min": 27.0,
+     "gj_value": 4.06,
+     "cause": "teammate out; newcomer / few games; blowout; stale DK avg"
+    },
+    {
+     "dk_id": "45551813",
+     "player": "Justin Pippen",
+     "team": "OSU",
+     "game": "ORE@OSU",
+     "salary": 6500.0,
+     "status": "",
+     "our_own": 23.9,
+     "real_own": 41.74,
+     "miss": 17.84,
+     "puj_real_own": 39.85,
+     "offset": null,
+     "team_net_miss": 6.3,
+     "fp": {
+      "US": 24.9,
+      "GJ": 30.43,
+      "RW": null
+     },
+     "min": {
+      "US": 31.1,
+      "GJ": 31.0,
+      "RW": null
+     },
+     "act_min": 30.0,
+     "gj_value": 4.68,
+     "cause": ""
     }
    ]
   }

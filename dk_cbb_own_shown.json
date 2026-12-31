@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:27:12Z",
+ "generated_at": "2026-12-31T22:27:38Z",
  "about": "Our projected ownership as the DK page (dk.html) shows it with Gajewski's file loaded: VA + the 12-10 stack, capped at 80 (own); VA previous capped at 85 (own_prev, what Ownership: VA (previous) shows). Our ownership only: no source's points, minutes or value. battle-royale-research scripts/dk_own_shown.py.",
  "schema": "slates[<date>_<draft group>].players[dk_id] = {name, team, own, own_prev}",
  "heavy_runs_utc": [
@@ -15,7 +15,7 @@
    "date": "2026-12-31",
    "draft_group": "158969",
    "start": "2026-12-31T22:00:00+00:00",
-   "locked": false,
+   "locked": true,
    "model": "V0",
    "version": "field file (no Gajewski file)",
    "coef_version": null,
@@ -746,6 +746,374 @@
     "45567416": {
      "name": "Mitchell Holmes",
      "team": "UNT",
+     "own": 0.0,
+     "own_prev": null
+    }
+   }
+  },
+  "2027-01-01_158971": {
+   "date": "2027-01-01",
+   "draft_group": "158971",
+   "start": "2027-01-01T21:00:00+00:00",
+   "locked": false,
+   "model": "V0",
+   "version": "field file (no Gajewski file)",
+   "coef_version": null,
+   "coef_fitted_at": null,
+   "cap": null,
+   "gj_file": null,
+   "gj_file_at": null,
+   "gj_file_at_from": null,
+   "statuses_at": "2026-12-31T22:23:53Z",
+   "field_at": "2026-12-31T22:24:06Z",
+   "as_of": "2026-12-31T22:27:38Z",
+   "stale_note": "a later heavy run (23:00Z) comes before lock (21:00Z); this is refreshed then",
+   "players": {
+    "45579032": {
+     "name": "Roman Domon",
+     "team": "MURR",
+     "own": 80.9,
+     "own_prev": null
+    },
+    "45579053": {
+     "name": "Rashund Washington Jr.",
+     "team": "UIC",
+     "own": 72.55,
+     "own_prev": null
+    },
+    "45579051": {
+     "name": "Mekhi Lowery",
+     "team": "UIC",
+     "own": 65.45,
+     "own_prev": null
+    },
+    "45579035": {
+     "name": "Jon Carroll",
+     "team": "DRA",
+     "own": 64.91,
+     "own_prev": null
+    },
+    "45579049": {
+     "name": "Owen Larson",
+     "team": "DRA",
+     "own": 45.72,
+     "own_prev": null
+    },
+    "45579065": {
+     "name": "Christian Jones",
+     "team": "MURR",
+     "own": 43.96,
+     "own_prev": null
+    },
+    "45579043": {
+     "name": "Jack Smiley",
+     "team": "BEL",
+     "own": 43.4,
+     "own_prev": null
+    },
+    "45579073": {
+     "name": "Brayden Shorter",
+     "team": "MURR",
+     "own": 41.52,
+     "own_prev": null
+    },
+    "45579069": {
+     "name": "Jayce Nathaniel",
+     "team": "UIC",
+     "own": 34.04,
+     "own_prev": null
+    },
+    "45579057": {
+     "name": "Gabe Oldham",
+     "team": "DRA",
+     "own": 27.02,
+     "own_prev": null
+    },
+    "45579083": {
+     "name": "Pavle Nikolic",
+     "team": "MURR",
+     "own": 25.76,
+     "own_prev": null
+    },
+    "45579055": {
+     "name": "DJ Hudson",
+     "team": "UIC",
+     "own": 23.32,
+     "own_prev": null
+    },
+    "45579061": {
+     "name": "Gabe Cupps",
+     "team": "UIC",
+     "own": 23.07,
+     "own_prev": null
+    },
+    "45579094": {
+     "name": "Lachlan Crate",
+     "team": "MURR",
+     "own": 22.15,
+     "own_prev": null
+    },
+    "45579037": {
+     "name": "Dre Kindell",
+     "team": "DRA",
+     "own": 22.04,
+     "own_prev": null
+    },
+    "45579079": {
+     "name": "Kaden Magwood",
+     "team": "MURR",
+     "own": 20.78,
+     "own_prev": null
+    },
+    "45579087": {
+     "name": "Andrew Alia",
+     "team": "DRA",
+     "own": 18.3,
+     "own_prev": null
+    },
+    "45579041": {
+     "name": "Vincent Neugebauer",
+     "team": "BEL",
+     "own": 17.23,
+     "own_prev": null
+    },
+    "45579059": {
+     "name": "Eoin Dillon",
+     "team": "BEL",
+     "own": 16.98,
+     "own_prev": null
+    },
+    "45579045": {
+     "name": "Brigham Rogers",
+     "team": "MURR",
+     "own": 12.8,
+     "own_prev": null
+    },
+    "45579039": {
+     "name": "Benny Gealer",
+     "team": "UIC",
+     "own": 11.6,
+     "own_prev": null
+    },
+    "45579107": {
+     "name": "Lucas Scroggins",
+     "team": "UIC",
+     "own": 11.34,
+     "own_prev": null
+    },
+    "45579063": {
+     "name": "Talis Soulhac",
+     "team": "MURR",
+     "own": 11.3,
+     "own_prev": null
+    },
+    "45579067": {
+     "name": "Jabez Jenkins",
+     "team": "BEL",
+     "own": 9.6,
+     "own_prev": null
+    },
+    "45579105": {
+     "name": "Aleksa Ristic",
+     "team": "BEL",
+     "own": 8.1,
+     "own_prev": null
+    },
+    "45579071": {
+     "name": "Eli Shetlar",
+     "team": "DRA",
+     "own": 6.11,
+     "own_prev": null
+    },
+    "45579077": {
+     "name": "Ahmad Henderson II",
+     "team": "UIC",
+     "own": 5.87,
+     "own_prev": null
+    },
+    "45579103": {
+     "name": "Jonas Boulefaa",
+     "team": "MURR",
+     "own": 4.2,
+     "own_prev": null
+    },
+    "45579047": {
+     "name": "Isaiah West",
+     "team": "BEL",
+     "own": 3.86,
+     "own_prev": null
+    },
+    "45579109": {
+     "name": "Ben Shtolzberg",
+     "team": "MURR",
+     "own": 2.87,
+     "own_prev": null
+    },
+    "45579097": {
+     "name": "Cooper Haynes",
+     "team": "BEL",
+     "own": 1.37,
+     "own_prev": null
+    },
+    "45579092": {
+     "name": "Kayden Fish",
+     "team": "BEL",
+     "own": 0.75,
+     "own_prev": null
+    },
+    "45579111": {
+     "name": "Matthew Zobrist",
+     "team": "BEL",
+     "own": 0.5,
+     "own_prev": null
+    },
+    "45579089": {
+     "name": "Ethan Sage",
+     "team": "BEL",
+     "own": 0.25,
+     "own_prev": null
+    },
+    "45579118": {
+     "name": "Justin Burns",
+     "team": "DRA",
+     "own": 0.25,
+     "own_prev": null
+    },
+    "45579115": {
+     "name": "Mathis Courbon",
+     "team": "MURR",
+     "own": 0.12,
+     "own_prev": null
+    },
+    "45579075": {
+     "name": "Asa Thomas",
+     "team": "UIC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579081": {
+     "name": "Bryson Bahl",
+     "team": "DRA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579085": {
+     "name": "Andy Johnson",
+     "team": "UIC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579099": {
+     "name": "Griffen Goodbary",
+     "team": "DRA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579101": {
+     "name": "Shon Tupuola",
+     "team": "MURR",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579113": {
+     "name": "Nano Barrantes",
+     "team": "UIC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579120": {
+     "name": "Mark Padjen",
+     "team": "MURR",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579122": {
+     "name": "Elijah Garrett",
+     "team": "UIC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579124": {
+     "name": "Navon Shabazz",
+     "team": "MURR",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579126": {
+     "name": "Dillon Butler",
+     "team": "MURR",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579128": {
+     "name": "Eli Brown",
+     "team": "BEL",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579130": {
+     "name": "Charlie Gersmehl",
+     "team": "BEL",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579132": {
+     "name": "Cooper Knowles",
+     "team": "BEL",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579134": {
+     "name": "Graydon Lemke",
+     "team": "BEL",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579136": {
+     "name": "Gio Quiles",
+     "team": "DRA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579138": {
+     "name": "Miles Flemons",
+     "team": "DRA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579140": {
+     "name": "Mason Matulis",
+     "team": "DRA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579142": {
+     "name": "Dothan Ijadimbola",
+     "team": "DRA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579144": {
+     "name": "LJ Rush",
+     "team": "DRA",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579146": {
+     "name": "Mario Wooden Jr.",
+     "team": "UIC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579148": {
+     "name": "Rocco Pagliocca",
+     "team": "UIC",
+     "own": 0.0,
+     "own_prev": null
+    },
+    "45579150": {
+     "name": "Dikembe Shaw",
+     "team": "UIC",
      "own": 0.0,
      "own_prev": null
     }
