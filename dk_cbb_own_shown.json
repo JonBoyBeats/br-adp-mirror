@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:25:20Z",
+ "generated_at": "2027-01-01T17:25:50Z",
  "about": "Our projected ownership as the DK page (dk.html) shows it with Gajewski's file loaded: VA + the 12-10 stack, capped at 80 (own); VA previous capped at 85 (own_prev, what Ownership: VA (previous) shows). Our ownership only: no source's points, minutes or value. battle-royale-research scripts/dk_own_shown.py.",
  "schema": "slates[<date>_<draft group>].players[dk_id] = {name, team, own, own_prev}",
  "heavy_runs_utc": [
@@ -764,10 +764,10 @@
    "gj_file": null,
    "gj_file_at": null,
    "gj_file_at_from": null,
-   "statuses_at": "2027-01-01T16:23:46Z",
-   "field_at": "2027-01-01T16:24:03Z",
-   "as_of": "2027-01-01T16:25:20Z",
-   "stale_note": "the last heavy run before lock (2027-01-01 21:00Z): news after 16:25Z is not in this file (heavy runs 11/14/16/22/23 UTC)",
+   "statuses_at": "2027-01-01T17:24:14Z",
+   "field_at": "2027-01-01T17:24:27Z",
+   "as_of": "2027-01-01T17:25:50Z",
+   "stale_note": "the last heavy run before lock (2027-01-01 21:00Z): news after 17:25Z is not in this file (heavy runs 11/14/16/22/23 UTC)",
    "players": {
     "45579032": {
      "name": "Roman Domon",
@@ -1118,6 +1118,25 @@
      "own_prev": null
     }
    }
+  },
+  "2027-01-02_158973": {
+   "date": "2027-01-02",
+   "draft_group": "158973",
+   "start": "2027-01-02T17:00:00+00:00",
+   "locked": false,
+   "model": "V0",
+   "version": "field file (no Gajewski file)",
+   "coef_version": null,
+   "coef_fitted_at": null,
+   "cap": null,
+   "gj_file": null,
+   "gj_file_at": null,
+   "gj_file_at_from": null,
+   "statuses_at": "2027-01-01T17:24:14Z",
+   "field_at": "2027-01-01T17:24:27Z",
+   "as_of": "2027-01-01T17:25:50Z",
+   "stale_note": "a later heavy run (22:00Z) comes before lock (17:00Z); this is refreshed then",
+   "players": {}
   }
  }
 }
