@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:25:17Z",
+ "generated_at": "2027-01-01T11:25:24Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -14,12 +14,11 @@
  },
  "counts": {
   "start_short": 32,
-  "out_played": 42,
-  "low_played": 53,
+  "out_played": 44,
+  "low_played": 54,
   "rw_not_listed": 39
  },
  "pending": [
-  "2026-12-31_158969",
   "2027-01-01_158971"
  ],
  "slates": [
@@ -2700,6 +2699,76 @@
        "cat": "start_short",
        "sources": [
         "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours",
+    "Gajewski"
+   ]
+  },
+  {
+   "slate": "2026-12-31_158969",
+   "date": "2026-12-31",
+   "players": [
+    {
+     "dk_id": "45567271",
+     "player": "Fredrick King",
+     "team": "CRE",
+     "proj": {
+      "US": "Out",
+      "GJ": 16.0,
+      "RW": "no file"
+     },
+     "actual": 18.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45567275",
+     "player": "Braeden Speed",
+     "team": "FAU",
+     "proj": {
+      "US": 14.6,
+      "GJ": 0.0,
+      "RW": "no file"
+     },
+     "actual": 22.0,
+     "cats": [
+      {
+       "cat": "out_played",
+       "sources": [
+        "GJ"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    },
+    {
+     "dk_id": "45567319",
+     "player": "Nils Machowski",
+     "team": "UCONN",
+     "proj": {
+      "US": 6.3,
+      "GJ": 18.0,
+      "RW": "no file"
+     },
+     "actual": 19.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
        ]
       }
      ],

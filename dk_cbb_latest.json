@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:23:54Z",
+ "generated_at": "2027-01-01T11:23:51Z",
  "slates": [
   {
    "draft_group_id": 158969,
@@ -5288,7 +5288,7 @@
      "name": "CBB $3K Pull Up Jumper [$1K to 1st]",
      "entry_fee": 15,
      "size": 235,
-     "entries": 3,
+     "entries": 50,
      "prizes": 3000.0,
      "max_per_user": 7,
      "payouts": [
@@ -5364,7 +5364,7 @@
      "name": "CBB $750 And-One",
      "entry_fee": 1,
      "size": 891,
-     "entries": 7,
+     "entries": 205,
      "prizes": 750.0,
      "max_per_user": 20,
      "payouts": [
@@ -5468,7 +5468,7 @@
      "name": "CBB $5 Double Up",
      "entry_fee": 5,
      "size": 46,
-     "entries": 0,
+     "entries": 2,
      "prizes": 200.0,
      "max_per_user": 3
     },
@@ -5585,7 +5585,7 @@
      "name": "CBB Satellite to 1-21 $25 PGA Season Tee Off",
      "entry_fee": 4,
      "size": 7,
-     "entries": 0,
+     "entries": 1,
      "prizes": 25.0,
      "max_per_user": 1,
      "payouts": [
@@ -5636,7 +5636,7 @@
      "name": "CBB $300 High Five [Single Entry]",
      "entry_fee": 5,
      "size": 71,
-     "entries": 0,
+     "entries": 15,
      "prizes": 300.0,
      "max_per_user": 1,
      "payouts": [
@@ -5745,7 +5745,7 @@
      "name": "CBB $150 Quarter Jukebox [Just $0.25!] ",
      "entry_fee": 0.25,
      "size": 713,
-     "entries": 5,
+     "entries": 183,
      "prizes": 150.0,
      "max_per_user": 20,
      "payouts": [
@@ -5806,7 +5806,7 @@
      "name": "CBB $50 Dime Time [Just $0.10!]",
      "entry_fee": 0.1,
      "size": 594,
-     "entries": 24,
+     "entries": 287,
      "prizes": 50.0,
      "max_per_user": 17,
      "payouts": [
@@ -5901,7 +5901,7 @@
      "name": "CBB SUPERSatellite to CBB 2-20 $20 Shootaround Special [2x]",
      "entry_fee": 2,
      "size": 23,
-     "entries": 0,
+     "entries": 1,
      "prizes": 40.0,
      "max_per_user": 2,
      "payouts": [
@@ -5935,7 +5935,7 @@
      "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special",
      "entry_fee": 1,
      "size": 23,
-     "entries": 0,
+     "entries": 1,
      "prizes": 20.0,
      "max_per_user": 2,
      "payouts": [
@@ -5952,7 +5952,7 @@
      "name": "CBB Satellite to CBB 2-20 $20 Shootaround Special",
      "entry_fee": 0.5,
      "size": 47,
-     "entries": 1,
+     "entries": 4,
      "prizes": 20.0,
      "max_per_user": 3,
      "payouts": [
@@ -6003,7 +6003,7 @@
      "name": "CBB $30 King of the Bracket Qualifier Satellite",
      "entry_fee": 5,
      "size": 7,
-     "entries": 0,
+     "entries": 1,
      "prizes": 30.0,
      "max_per_user": 1,
      "payouts": [
@@ -6020,7 +6020,7 @@
      "name": "CBB $10 Double Up",
      "entry_fee": 10,
      "size": 11,
-     "entries": 0,
+     "entries": 2,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -6029,7 +6029,7 @@
      "name": "CBB $5 Double Up",
      "entry_fee": 5,
      "size": 23,
-     "entries": 0,
+     "entries": 2,
      "prizes": 100.0,
      "max_per_user": 1
     },
@@ -6038,7 +6038,7 @@
      "name": "CBB $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 0,
+     "entries": 6,
      "prizes": 20.0,
      "max_per_user": 1
     },
@@ -6047,8 +6047,64 @@
      "name": "CBB $1 Double Up",
      "entry_fee": 1,
      "size": 23,
-     "entries": 0,
+     "entries": 6,
      "prizes": 20.0,
+     "max_per_user": 1
+    },
+    {
+     "id": 199385200,
+     "name": "CBB FREE 200-Player",
+     "entry_fee": 0,
+     "size": 200,
+     "entries": 14,
+     "prizes": 0,
+     "max_per_user": 1,
+     "payouts": null
+    },
+    {
+     "id": 199375949,
+     "name": "CBB $10 5-Player",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 1,
+     "prizes": 45.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ]
+     ]
+    },
+    {
+     "id": 199375913,
+     "name": "CBB $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 1,
+     "prizes": 13.5,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       13.5
+      ]
+     ]
+    },
+    {
+     "id": 199375941,
+     "name": "CBB $1 5-Player",
+     "entry_fee": 1,
+     "size": 5,
+     "entries": 1,
+     "prizes": 4.5,
      "max_per_user": 1
     },
     {
@@ -6985,27 +7041,6 @@
      "max_per_user": 1
     },
     {
-     "id": 199375949,
-     "name": "CBB $10 5-Player",
-     "entry_fee": 10,
-     "size": 5,
-     "entries": 0,
-     "prizes": 45.0,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       30.0
-      ],
-      [
-       2,
-       2,
-       15.0
-      ]
-     ]
-    },
-    {
      "id": 199375950,
      "name": "CBB $10 5-Player",
      "entry_fee": 10,
@@ -7028,6 +7063,27 @@
     },
     {
      "id": 199375951,
+     "name": "CBB $10 5-Player",
+     "entry_fee": 10,
+     "size": 5,
+     "entries": 0,
+     "prizes": 45.0,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       30.0
+      ],
+      [
+       2,
+       2,
+       15.0
+      ]
+     ]
+    },
+    {
+     "id": 199386218,
      "name": "CBB $10 5-Player",
      "entry_fee": 10,
      "size": 5,
@@ -7195,22 +7251,6 @@
      ]
     },
     {
-     "id": 199375913,
-     "name": "CBB $5 3-Player",
-     "entry_fee": 5,
-     "size": 3,
-     "entries": 0,
-     "prizes": 13.5,
-     "max_per_user": 1,
-     "payouts": [
-      [
-       1,
-       1,
-       13.5
-      ]
-     ]
-    },
-    {
      "id": 199375914,
      "name": "CBB $5 3-Player",
      "entry_fee": 5,
@@ -7228,6 +7268,22 @@
     },
     {
      "id": 199375915,
+     "name": "CBB $5 3-Player",
+     "entry_fee": 5,
+     "size": 3,
+     "entries": 0,
+     "prizes": 13.5,
+     "max_per_user": 1,
+     "payouts": [
+      [
+       1,
+       1,
+       13.5
+      ]
+     ]
+    },
+    {
+     "id": 199388417,
      "name": "CBB $5 3-Player",
      "entry_fee": 5,
      "size": 3,
@@ -7387,7 +7443,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199375941,
+     "id": 199375942,
      "name": "CBB $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -7396,7 +7452,7 @@
      "max_per_user": 1
     },
     {
-     "id": 199375942,
+     "id": 199388197,
      "name": "CBB $1 5-Player",
      "entry_fee": 1,
      "size": 5,
@@ -7432,7 +7488,7 @@
      "max_per_user": 1
     }
    ],
-   "contests_at": "2026-12-31T21:23:27+00:00"
+   "contests_at": "2027-01-01T11:23:51+00:00"
   }
  ]
 }
