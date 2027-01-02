@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:35:10Z",
+ "generated_at": "2027-01-02T11:34:39Z",
  "since": "2026-12-10",
  "about": "Lock-miss review queue (battle-royale-research scripts/dk_blend.py lock_queue). Projected minutes at lock (ours: the lock file, frozen at first tip; Gajewski / RotoWire: the owner's banked files) against the box score. Per-player source minutes are published for this queue only (the owner's override, 2026-12-09).",
  "categories": {
@@ -15,11 +15,10 @@
  "counts": {
   "start_short": 32,
   "out_played": 44,
-  "low_played": 54,
+  "low_played": 55,
   "rw_not_listed": 39
  },
  "pending": [
-  "2027-01-01_158971",
   "2027-01-02_158973",
   "2027-01-02_158976",
   "2027-01-02_158977"
@@ -2781,6 +2780,35 @@
    "sources": [
     "ours",
     "Gajewski"
+   ]
+  },
+  {
+   "slate": "2027-01-01_158971",
+   "date": "2027-01-01",
+   "players": [
+    {
+     "dk_id": "45579085",
+     "player": "Andy Johnson",
+     "team": "UIC",
+     "proj": {
+      "US": 0.1,
+      "GJ": "no file",
+      "RW": "no file"
+     },
+     "actual": 17.0,
+     "cats": [
+      {
+       "cat": "low_played",
+       "sources": [
+        "US"
+       ]
+      }
+     ],
+     "rw_not_listed": false
+    }
+   ],
+   "sources": [
+    "ours"
    ]
   }
  ]
